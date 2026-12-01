@@ -1,0 +1,694 @@
+{
+  "batch": 46,
+  "exerciseCount": 10,
+  "exercises": [
+    {
+      "exerciseId": "db-Leg_Press",
+      "title": "Leg Press",
+      "equipment": "Machine",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Quads"
+      ],
+      "catalogSecondaryGroups": [
+        "Calves",
+        "Glutes",
+        "Hamstrings"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Quads"
+        ],
+        "secondary": [
+          "Calves",
+          "Glutes",
+          "Hamstrings"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Leg_Press",
+        "imageReferences": [
+          "exercise-images/Leg_Press/0.webp",
+          "exercise-images/Leg_Press/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a medium (shoulder width) foot stance. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances described in the foot positioning section).",
+          "Lower the safety bars holding the weighted platform in place and press the platform all the way up until your legs are fully extended in front of you. Tip: Make sure that you do not lock your knees. Your torso and the legs should make a perfect 90-degree angle. This will be your starting position.",
+          "As you inhale, slowly lower the platform until your upper and lower legs make a 90-degree angle.",
+          "Pushing mainly with the heels of your feet and using the quadriceps go back to the starting position as you exhale.",
+          "Repeat for the recommended amount of repetitions and ensure to lock the safety pins properly once you are done. You do not want that platform falling on you fully loaded."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Leg_Press--front.mp4",
+        "side": "db-Leg_Press--side.mp4",
+        "poster": "db-Leg_Press--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Leg_Press:front",
+        "side": "prompts.jsonl#db-Leg_Press:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Leg_Press:front",
+          "exerciseId": "db-Leg_Press",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leg_Press / Leg Press / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a medium (shoulder width) foot stance. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances described in the foot positioning section).\n2. Lower the safety bars holding the weighted platform in place and press the platform all the way up until your legs are fully extended in front of you. Tip: Make sure that you do not lock your knees. Your torso and the legs should make a perfect 90-degree angle. This will be your starting position.\n3. As you inhale, slowly lower the platform until your upper and lower legs make a 90-degree angle.\n4. Pushing mainly with the heels of your feet and using the quadriceps go back to the starting position as you exhale.\n5. Repeat for the recommended amount of repetitions and ensure to lock the safety pins properly once you are done. You do not want that platform falling on you fully loaded.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Calves, Glutes, Hamstrings. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Leg_Press:side",
+          "exerciseId": "db-Leg_Press",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leg_Press / Leg Press / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a medium (shoulder width) foot stance. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances described in the foot positioning section).\n2. Lower the safety bars holding the weighted platform in place and press the platform all the way up until your legs are fully extended in front of you. Tip: Make sure that you do not lock your knees. Your torso and the legs should make a perfect 90-degree angle. This will be your starting position.\n3. As you inhale, slowly lower the platform until your upper and lower legs make a 90-degree angle.\n4. Pushing mainly with the heels of your feet and using the quadriceps go back to the starting position as you exhale.\n5. Repeat for the recommended amount of repetitions and ensure to lock the safety pins properly once you are done. You do not want that platform falling on you fully loaded.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Calves, Glutes, Hamstrings. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Leg_Pull-In",
+      "title": "Leg Pull-In",
+      "equipment": "Bodyweight",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Core"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Core"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Leg_Pull-In",
+        "imageReferences": [
+          "exercise-images/Leg_Pull-In/0.webp",
+          "exercise-images/Leg_Pull-In/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Lie on an exercise mat with your legs extended and your hands either palms facing down next to you or under your glutes. Tip: My preference is with the hands next to me. This will be your starting position.",
+          "Bend your knees and pull your upper thighs into your midsection as you breathe out. Continue the motion until your knees are around chest level. Contract your abs as you execute this movement and hold for a second at the top. Tip: As you perform the motion, the lower legs (calves) should always remain parallel to the floor.",
+          "Return to the starting position as you inhale.",
+          "Repeat for the recommended amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Leg_Pull-In--front.mp4",
+        "side": "db-Leg_Pull-In--side.mp4",
+        "poster": "db-Leg_Pull-In--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Leg_Pull-In:front",
+        "side": "prompts.jsonl#db-Leg_Pull-In:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Leg_Pull-In:front",
+          "exerciseId": "db-Leg_Pull-In",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leg_Pull-In / Leg Pull-In / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Bodyweight. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie on an exercise mat with your legs extended and your hands either palms facing down next to you or under your glutes. Tip: My preference is with the hands next to me. This will be your starting position.\n2. Bend your knees and pull your upper thighs into your midsection as you breathe out. Continue the motion until your knees are around chest level. Contract your abs as you execute this movement and hold for a second at the top. Tip: As you perform the motion, the lower legs (calves) should always remain parallel to the floor.\n3. Return to the starting position as you inhale.\n4. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Core; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Leg_Pull-In:side",
+          "exerciseId": "db-Leg_Pull-In",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leg_Pull-In / Leg Pull-In / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Bodyweight. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie on an exercise mat with your legs extended and your hands either palms facing down next to you or under your glutes. Tip: My preference is with the hands next to me. This will be your starting position.\n2. Bend your knees and pull your upper thighs into your midsection as you breathe out. Continue the motion until your knees are around chest level. Contract your abs as you execute this movement and hold for a second at the top. Tip: As you perform the motion, the lower legs (calves) should always remain parallel to the floor.\n3. Return to the starting position as you inhale.\n4. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Core; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Leverage_Chest_Press",
+      "title": "Leverage Chest Press",
+      "equipment": "Machine",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Chest"
+      ],
+      "catalogSecondaryGroups": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Chest"
+        ],
+        "secondary": [
+          "Shoulders",
+          "Triceps"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Leverage_Chest_Press",
+        "imageReferences": [
+          "exercise-images/Leverage_Chest_Press/0.webp",
+          "exercise-images/Leverage_Chest_Press/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the bottom or middle of the pectorals at the beginning of the motion.",
+          "Your chest and head should be up and your shoulder blades retracted. This will be your starting position.",
+          "Press the handles forward by extending through the elbow.",
+          "After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Leverage_Chest_Press--front.mp4",
+        "side": "db-Leverage_Chest_Press--side.mp4",
+        "poster": "db-Leverage_Chest_Press--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Leverage_Chest_Press:front",
+        "side": "prompts.jsonl#db-Leverage_Chest_Press:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Leverage_Chest_Press:front",
+          "exerciseId": "db-Leverage_Chest_Press",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Chest_Press / Leverage Chest Press / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the bottom or middle of the pectorals at the beginning of the motion.\n2. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.\n3. Press the handles forward by extending through the elbow.\n4. After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Leverage_Chest_Press:side",
+          "exerciseId": "db-Leverage_Chest_Press",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Chest_Press / Leverage Chest Press / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the bottom or middle of the pectorals at the beginning of the motion.\n2. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.\n3. Press the handles forward by extending through the elbow.\n4. After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Leverage_Deadlift",
+      "title": "Leverage Deadlift",
+      "equipment": "Machine",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Quads"
+      ],
+      "catalogSecondaryGroups": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Quads"
+        ],
+        "secondary": [
+          "Glutes",
+          "Hamstrings"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Leverage_Deadlift",
+        "imageReferences": [
+          "exercise-images/Leverage_Deadlift/0.webp",
+          "exercise-images/Leverage_Deadlift/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Load the pins to an appropriate weight. Position yourself directly between the handles. Grasp the bottom handles with a comfortable grip, and then lower your hips as you take a breath. Look forward with your head and keep your chest up. This will be your starting position.",
+          "Return the weight to the starting position."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Leverage_Deadlift--front.mp4",
+        "side": "db-Leverage_Deadlift--side.mp4",
+        "poster": "db-Leverage_Deadlift--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Leverage_Deadlift:front",
+        "side": "prompts.jsonl#db-Leverage_Deadlift:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Leverage_Deadlift:front",
+          "exerciseId": "db-Leverage_Deadlift",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Deadlift / Leverage Deadlift / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load the pins to an appropriate weight. Position yourself directly between the handles. Grasp the bottom handles with a comfortable grip, and then lower your hips as you take a breath. Look forward with your head and keep your chest up. This will be your starting position.\n2. Return the weight to the starting position.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Glutes, Hamstrings. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Leverage_Deadlift:side",
+          "exerciseId": "db-Leverage_Deadlift",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Deadlift / Leverage Deadlift / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load the pins to an appropriate weight. Position yourself directly between the handles. Grasp the bottom handles with a comfortable grip, and then lower your hips as you take a breath. Look forward with your head and keep your chest up. This will be your starting position.\n2. Return the weight to the starting position.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Glutes, Hamstrings. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Leverage_Decline_Chest_Press",
+      "title": "Leverage Decline Chest Press",
+      "equipment": "Machine",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Chest"
+      ],
+      "catalogSecondaryGroups": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Chest"
+        ],
+        "secondary": [
+          "Shoulders",
+          "Triceps"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Leverage_Decline_Chest_Press",
+        "imageReferences": [
+          "exercise-images/Leverage_Decline_Chest_Press/0.webp",
+          "exercise-images/Leverage_Decline_Chest_Press/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the bottom of the pectorals at the beginning of the motion. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.",
+          "Press the handles forward by extending through the elbow.",
+          "After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Leverage_Decline_Chest_Press--front.mp4",
+        "side": "db-Leverage_Decline_Chest_Press--side.mp4",
+        "poster": "db-Leverage_Decline_Chest_Press--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Leverage_Decline_Chest_Press:front",
+        "side": "prompts.jsonl#db-Leverage_Decline_Chest_Press:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Leverage_Decline_Chest_Press:front",
+          "exerciseId": "db-Leverage_Decline_Chest_Press",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Decline_Chest_Press / Leverage Decline Chest Press / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the bottom of the pectorals at the beginning of the motion. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.\n2. Press the handles forward by extending through the elbow.\n3. After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Leverage_Decline_Chest_Press:side",
+          "exerciseId": "db-Leverage_Decline_Chest_Press",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Decline_Chest_Press / Leverage Decline Chest Press / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the bottom of the pectorals at the beginning of the motion. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.\n2. Press the handles forward by extending through the elbow.\n3. After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Leverage_High_Row",
+      "title": "Leverage High Row",
+      "equipment": "Machine",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Back"
+      ],
+      "catalogSecondaryGroups": [
+        "Back"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Back"
+        ],
+        "secondary": [
+          "Back"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Leverage_High_Row",
+        "imageReferences": [
+          "exercise-images/Leverage_High_Row/0.webp",
+          "exercise-images/Leverage_High_Row/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Load an appropriate weight onto the pins and adjust the seat height so that you can just reach the handles above you. Adjust the knee pad to help keep you down. Grasp the handles with a pronated grip. This will be your starting position.",
+          "Pull the handles towards your torso, retracting your shoulder blades as you flex the elbow.",
+          "Pause at the bottom of the motion, and then slowly return the handles to the starting position.",
+          "For multiple repetitions, avoid completely returning the weight to the stops to keep tension on the muscles being worked."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Leverage_High_Row--front.mp4",
+        "side": "db-Leverage_High_Row--side.mp4",
+        "poster": "db-Leverage_High_Row--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Leverage_High_Row:front",
+        "side": "prompts.jsonl#db-Leverage_High_Row:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Leverage_High_Row:front",
+          "exerciseId": "db-Leverage_High_Row",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_High_Row / Leverage High Row / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat height so that you can just reach the handles above you. Adjust the knee pad to help keep you down. Grasp the handles with a pronated grip. This will be your starting position.\n2. Pull the handles towards your torso, retracting your shoulder blades as you flex the elbow.\n3. Pause at the bottom of the motion, and then slowly return the handles to the starting position.\n4. For multiple repetitions, avoid completely returning the weight to the stops to keep tension on the muscles being worked.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Leverage_High_Row:side",
+          "exerciseId": "db-Leverage_High_Row",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_High_Row / Leverage High Row / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat height so that you can just reach the handles above you. Adjust the knee pad to help keep you down. Grasp the handles with a pronated grip. This will be your starting position.\n2. Pull the handles towards your torso, retracting your shoulder blades as you flex the elbow.\n3. Pause at the bottom of the motion, and then slowly return the handles to the starting position.\n4. For multiple repetitions, avoid completely returning the weight to the stops to keep tension on the muscles being worked.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Leverage_Incline_Chest_Press",
+      "title": "Leverage Incline Chest Press",
+      "equipment": "Machine",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Chest"
+      ],
+      "catalogSecondaryGroups": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Chest"
+        ],
+        "secondary": [
+          "Shoulders",
+          "Triceps"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Leverage_Incline_Chest_Press",
+        "imageReferences": [
+          "exercise-images/Leverage_Incline_Chest_Press/0.webp",
+          "exercise-images/Leverage_Incline_Chest_Press/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the top of the pectorals at the beginning of the motion. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.",
+          "Press the handles forward by extending through the elbow.",
+          "After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Leverage_Incline_Chest_Press--front.mp4",
+        "side": "db-Leverage_Incline_Chest_Press--side.mp4",
+        "poster": "db-Leverage_Incline_Chest_Press--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Leverage_Incline_Chest_Press:front",
+        "side": "prompts.jsonl#db-Leverage_Incline_Chest_Press:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Leverage_Incline_Chest_Press:front",
+          "exerciseId": "db-Leverage_Incline_Chest_Press",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Incline_Chest_Press / Leverage Incline Chest Press / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the top of the pectorals at the beginning of the motion. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.\n2. Press the handles forward by extending through the elbow.\n3. After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Leverage_Incline_Chest_Press:side",
+          "exerciseId": "db-Leverage_Incline_Chest_Press",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Incline_Chest_Press / Leverage Incline Chest Press / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the top of the pectorals at the beginning of the motion. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.\n2. Press the handles forward by extending through the elbow.\n3. After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Leverage_Iso_Row",
+      "title": "Leverage Iso Row",
+      "equipment": "Machine",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Back"
+      ],
+      "catalogSecondaryGroups": [
+        "Biceps",
+        "Back"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Back"
+        ],
+        "secondary": [
+          "Biceps",
+          "Back"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Leverage_Iso_Row",
+        "imageReferences": [
+          "exercise-images/Leverage_Iso_Row/0.webp",
+          "exercise-images/Leverage_Iso_Row/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Load an appropriate weight onto the pins and adjust the seat height so that the handles are at chest level. Grasp the handles with either a neutral or pronated grip. This will be your starting position.",
+          "Pull the handles towards your torso, retracting your shoulder blades as you flex the elbow.",
+          "Pause at the bottom of the motion, and then slowly return the handles to the starting position. For multiple repetitions, avoid completely returning the weight to the stops to keep tension on the muscles being worked."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Leverage_Iso_Row--front.mp4",
+        "side": "db-Leverage_Iso_Row--side.mp4",
+        "poster": "db-Leverage_Iso_Row--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Leverage_Iso_Row:front",
+        "side": "prompts.jsonl#db-Leverage_Iso_Row:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Leverage_Iso_Row:front",
+          "exerciseId": "db-Leverage_Iso_Row",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Iso_Row / Leverage Iso Row / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat height so that the handles are at chest level. Grasp the handles with either a neutral or pronated grip. This will be your starting position.\n2. Pull the handles towards your torso, retracting your shoulder blades as you flex the elbow.\n3. Pause at the bottom of the motion, and then slowly return the handles to the starting position. For multiple repetitions, avoid completely returning the weight to the stops to keep tension on the muscles being worked.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Biceps, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Leverage_Iso_Row:side",
+          "exerciseId": "db-Leverage_Iso_Row",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Iso_Row / Leverage Iso Row / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat height so that the handles are at chest level. Grasp the handles with either a neutral or pronated grip. This will be your starting position.\n2. Pull the handles towards your torso, retracting your shoulder blades as you flex the elbow.\n3. Pause at the bottom of the motion, and then slowly return the handles to the starting position. For multiple repetitions, avoid completely returning the weight to the stops to keep tension on the muscles being worked.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Biceps, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Leverage_Shoulder_Press",
+      "title": "Leverage Shoulder Press",
+      "equipment": "Machine",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Shoulders"
+      ],
+      "catalogSecondaryGroups": [
+        "Triceps"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Shoulders"
+        ],
+        "secondary": [
+          "Triceps"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Leverage_Shoulder_Press",
+        "imageReferences": [
+          "exercise-images/Leverage_Shoulder_Press/0.webp",
+          "exercise-images/Leverage_Shoulder_Press/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the top of the shoulders at the beginning of the motion. Your chest and head should be up and handles held with a pronated grip. This will be your starting position.",
+          "Press the handles upward by extending through the elbow.",
+          "After a brief pause at the top, return the weight to just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Leverage_Shoulder_Press--front.mp4",
+        "side": "db-Leverage_Shoulder_Press--side.mp4",
+        "poster": "db-Leverage_Shoulder_Press--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Leverage_Shoulder_Press:front",
+        "side": "prompts.jsonl#db-Leverage_Shoulder_Press:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Leverage_Shoulder_Press:front",
+          "exerciseId": "db-Leverage_Shoulder_Press",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Shoulder_Press / Leverage Shoulder Press / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the top of the shoulders at the beginning of the motion. Your chest and head should be up and handles held with a pronated grip. This will be your starting position.\n2. Press the handles upward by extending through the elbow.\n3. After a brief pause at the top, return the weight to just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Shoulders; supporting Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Leverage_Shoulder_Press:side",
+          "exerciseId": "db-Leverage_Shoulder_Press",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Shoulder_Press / Leverage Shoulder Press / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the top of the shoulders at the beginning of the motion. Your chest and head should be up and handles held with a pronated grip. This will be your starting position.\n2. Press the handles upward by extending through the elbow.\n3. After a brief pause at the top, return the weight to just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Shoulders; supporting Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Leverage_Shrug",
+      "title": "Leverage Shrug",
+      "equipment": "Machine",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Back"
+      ],
+      "catalogSecondaryGroups": [
+        "Forearms"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Back"
+        ],
+        "secondary": [
+          "Forearms"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Leverage_Shrug",
+        "imageReferences": [
+          "exercise-images/Leverage_Shrug/0.webp",
+          "exercise-images/Leverage_Shrug/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Load the pins to an appropriate weight. Position yourself directly between the handles.",
+          "Grasp the top handles with a comfortable grip, and then lower your hips as you take a breath. Look forward with your head and keep your chest up.",
+          "Drive through the floor with your heels, extending your hips and knees as you rise to a standing position. Keep your arms straight throughout the movement, finishing with your shoulders back. This will be your starting position.",
+          "Raise the weight by shrugging the shoulders towards your ears, moving straight up and down.",
+          "Pause at the top of the motion, and then return the weight to the starting position."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Leverage_Shrug--front.mp4",
+        "side": "db-Leverage_Shrug--side.mp4",
+        "poster": "db-Leverage_Shrug--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Leverage_Shrug:front",
+        "side": "prompts.jsonl#db-Leverage_Shrug:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Leverage_Shrug:front",
+          "exerciseId": "db-Leverage_Shrug",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Shrug / Leverage Shrug / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load the pins to an appropriate weight. Position yourself directly between the handles.\n2. Grasp the top handles with a comfortable grip, and then lower your hips as you take a breath. Look forward with your head and keep your chest up.\n3. Drive through the floor with your heels, extending your hips and knees as you rise to a standing position. Keep your arms straight throughout the movement, finishing with your shoulders back. This will be your starting position.\n4. Raise the weight by shrugging the shoulders towards your ears, moving straight up and down.\n5. Pause at the top of the motion, and then return the weight to the starting position.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Forearms. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Leverage_Shrug:side",
+          "exerciseId": "db-Leverage_Shrug",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Leverage_Shrug / Leverage Shrug / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Load the pins to an appropriate weight. Position yourself directly between the handles.\n2. Grasp the top handles with a comfortable grip, and then lower your hips as you take a breath. Look forward with your head and keep your chest up.\n3. Drive through the floor with your heels, extending your hips and knees as you rise to a standing position. Keep your arms straight throughout the movement, finishing with your shoulders back. This will be your starting position.\n4. Raise the weight by shrugging the shoulders towards your ears, moving straight up and down.\n5. Pause at the top of the motion, and then return the weight to the starting position.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Forearms. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,911 @@
+exerciseId,title,equipment,level,category,catalogGroups,catalogSecondaryGroups,referenceImages
+squat,Bodyweight squat,Bodyweight,beginner,strength,Quads | Glutes | Core,,exercise-images/Bodyweight_Squat/0.webp | exercise-images/Bodyweight_Squat/1.webp
+goblet,Goblet squat,Kettlebells,beginner,strength,Quads | Glutes | Core,,exercise-images/Goblet_Squat/0.webp | exercise-images/Goblet_Squat/1.webp
+split,Split squat,Bodyweight,beginner,strength,Quads | Glutes,,
+reverse-lunge,Reverse lunge,Bodyweight,beginner,strength,Quads | Glutes | Hamstrings,,
+forward-lunge,Forward lunge,Bodyweight,beginner,strength,Quads | Glutes,,
+rdl,Romanian deadlift,Barbell,intermediate,strength,Hamstrings | Glutes | Back,,exercise-images/Romanian_Deadlift/0.webp | exercise-images/Romanian_Deadlift/1.webp
+good-morning,Bodyweight good morning,Bodyweight,beginner,strength,Hamstrings | Glutes | Back,,
+bridge,Glute bridge,Bodyweight,beginner,strength,Glutes | Hamstrings,,
+calf,Standing calf raise,Bodyweight,beginner,strength,Calves,,
+dbcalf,Weighted calf raise,Dumbbells,beginner,strength,Calves,,
+pushup,Push-up,Bodyweight,beginner,strength,Chest | Triceps | Core,,
+knee-pushup,Kneeling push-up,Bodyweight,beginner,strength,Chest | Triceps | Core,,
+floorpress,Dumbbell floor press,Dumbbells,intermediate,strength,Chest | Triceps,,exercise-images/Dumbbell_Floor_Press/0.webp | exercise-images/Dumbbell_Floor_Press/1.webp
+fly,Standing band chest fly,Resistance band,beginner,strength,Chest | Shoulders,,
+row,Bent-over dumbbell row,Dumbbells,beginner,strength,Back | Biceps,,
+bandrow,Standing band row,Resistance band,beginner,strength,Back | Biceps,,
+reversefly,Reverse fly,Dumbbells,beginner,strength,Back | Shoulders,,
+pulldown,Band lat pulldown,Resistance band,beginner,strength,Back | Biceps,,
+press,Overhead press,Dumbbells,beginner,strength,Shoulders | Triceps,,
+lateral,Lateral raise,Dumbbells,beginner,strength,Shoulders,,
+front,Front raise,Dumbbells,beginner,strength,Shoulders,,
+curl,Biceps curl,Dumbbells,beginner,strength,Biceps,,
+hammer,Hammer curl,Dumbbells,beginner,strength,Biceps,,
+bandcurl,Band curl,Resistance band,beginner,strength,Biceps,,
+extension,Overhead triceps extension,Dumbbells,beginner,strength,Triceps,,
+kickback,Triceps kickback,Dumbbells,beginner,strength,Triceps,,
+plank,High plank,Bodyweight,beginner,strength,Core | Shoulders,,
+mountain,Mountain climber,Bodyweight,beginner,strength,Core | Shoulders | Quads,,
+deadbug,Dead bug,Bodyweight,beginner,strength,Core,,exercise-images/Dead_Bug/0.webp | exercise-images/Dead_Bug/1.webp
+bird,Bird dog,Bodyweight,beginner,strength,Core | Back | Glutes,,
+crunch,Controlled crunch,Bodyweight,beginner,strength,Core,,
+jack,Jumping jack,Bodyweight,beginner,strength,Calves | Shoulders | Quads,,
+march,Standing march,Bodyweight,beginner,strength,Quads | Core,,
+walk,Walk in place,Bodyweight,beginner,strength,Quads | Calves,,
+shouldercircle,Shoulder circles,Other,beginner,strength,Shoulders,,exercise-images/Shoulder_Circles/0.webp | exercise-images/Shoulder_Circles/1.webp
+hiphinge,Hip hinge practice,Bodyweight,beginner,strength,Glutes | Hamstrings,,
+sumosquat,Wide-stance squat,Bodyweight,beginner,strength,Quads | Glutes,,
+bandpress,Band overhead press,Resistance band,beginner,strength,Shoulders | Triceps,,
+sitstand,Squat to chair,Chair,beginner,strength,Quads | Glutes,,
+wallpush,Wall push-up,Wall,beginner,strength,Chest | Triceps,,
+db-3_4_Sit-Up,3/4 Sit-Up,Bodyweight,beginner,strength,Core,,exercise-images/3_4_Sit-Up/0.webp | exercise-images/3_4_Sit-Up/1.webp
+db-90_90_Hamstring,90/90 Hamstring,Bodyweight,beginner,stretching,Hamstrings,Calves,exercise-images/90_90_Hamstring/0.webp | exercise-images/90_90_Hamstring/1.webp
+db-Ab_Crunch_Machine,Ab Crunch Machine,Machine,intermediate,strength,Core,,exercise-images/Ab_Crunch_Machine/0.webp | exercise-images/Ab_Crunch_Machine/1.webp
+db-Ab_Roller,Ab Roller,Other,intermediate,strength,Core,Shoulders,exercise-images/Ab_Roller/0.webp | exercise-images/Ab_Roller/1.webp
+db-Adductor,Adductor,Foam roller,intermediate,stretching,Adductors,,exercise-images/Adductor/0.webp | exercise-images/Adductor/1.webp
+db-Adductor_Groin,Adductor/Groin,Other,intermediate,stretching,Adductors,,exercise-images/Adductor_Groin/0.webp | exercise-images/Adductor_Groin/1.webp
+db-Advanced_Kettlebell_Windmill,Advanced Kettlebell Windmill,Kettlebells,intermediate,strength,Core,Glutes | Hamstrings | Shoulders,exercise-images/Advanced_Kettlebell_Windmill/0.webp | exercise-images/Advanced_Kettlebell_Windmill/1.webp
+db-Air_Bike,Air Bike,Bodyweight,beginner,strength,Core,,exercise-images/Air_Bike/0.webp | exercise-images/Air_Bike/1.webp
+db-All_Fours_Quad_Stretch,All Fours Quad Stretch,Bodyweight,intermediate,stretching,Quads,Quads,exercise-images/All_Fours_Quad_Stretch/0.webp | exercise-images/All_Fours_Quad_Stretch/1.webp
+db-Alternate_Hammer_Curl,Alternate Hammer Curl,Dumbbells,beginner,strength,Biceps,Forearms,exercise-images/Alternate_Hammer_Curl/0.webp | exercise-images/Alternate_Hammer_Curl/1.webp
+db-Alternate_Heel_Touchers,Alternate Heel Touchers,Bodyweight,beginner,strength,Core,,exercise-images/Alternate_Heel_Touchers/0.webp | exercise-images/Alternate_Heel_Touchers/1.webp
+db-Alternate_Incline_Dumbbell_Curl,Alternate Incline Dumbbell Curl,Dumbbells,beginner,strength,Biceps,Forearms,exercise-images/Alternate_Incline_Dumbbell_Curl/0.webp | exercise-images/Alternate_Incline_Dumbbell_Curl/1.webp
+db-Alternate_Leg_Diagonal_Bound,Alternate Leg Diagonal Bound,Other,beginner,plyometrics,Quads,Abductors | Adductors | Calves | Glutes | Hamstrings,exercise-images/Alternate_Leg_Diagonal_Bound/0.webp | exercise-images/Alternate_Leg_Diagonal_Bound/1.webp
+db-Alternating_Cable_Shoulder_Press,Alternating Cable Shoulder Press,Cable,beginner,strength,Shoulders,Triceps,exercise-images/Alternating_Cable_Shoulder_Press/0.webp | exercise-images/Alternating_Cable_Shoulder_Press/1.webp
+db-Alternating_Deltoid_Raise,Alternating Deltoid Raise,Dumbbells,beginner,strength,Shoulders,,exercise-images/Alternating_Deltoid_Raise/0.webp | exercise-images/Alternating_Deltoid_Raise/1.webp
+db-Alternating_Floor_Press,Alternating Floor Press,Kettlebells,beginner,strength,Chest,Core | Shoulders | Triceps,exercise-images/Alternating_Floor_Press/0.webp | exercise-images/Alternating_Floor_Press/1.webp
+db-Alternating_Hang_Clean,Alternating Hang Clean,Kettlebells,intermediate,strength,Hamstrings,Biceps | Calves | Forearms | Glutes | Back,exercise-images/Alternating_Hang_Clean/0.webp | exercise-images/Alternating_Hang_Clean/1.webp
+db-Alternating_Kettlebell_Press,Alternating Kettlebell Press,Kettlebells,intermediate,strength,Shoulders,Triceps,exercise-images/Alternating_Kettlebell_Press/0.webp | exercise-images/Alternating_Kettlebell_Press/1.webp
+db-Alternating_Kettlebell_Row,Alternating Kettlebell Row,Kettlebells,intermediate,strength,Back,Biceps | Back,exercise-images/Alternating_Kettlebell_Row/0.webp | exercise-images/Alternating_Kettlebell_Row/1.webp
+db-Alternating_Renegade_Row,Alternating Renegade Row,Kettlebells,expert,strength,Back,Core | Biceps | Chest | Back | Triceps,exercise-images/Alternating_Renegade_Row/0.webp | exercise-images/Alternating_Renegade_Row/1.webp
+db-Ankle_Circles,Ankle Circles,Other,beginner,stretching,Calves,,exercise-images/Ankle_Circles/0.webp | exercise-images/Ankle_Circles/1.webp
+db-Ankle_On_The_Knee,Ankle On The Knee,Other,beginner,stretching,Glutes,,exercise-images/Ankle_On_The_Knee/0.webp | exercise-images/Ankle_On_The_Knee/1.webp
+db-Anterior_Tibialis-SMR,Anterior Tibialis-SMR,Other,intermediate,stretching,Calves,,exercise-images/Anterior_Tibialis-SMR/0.webp | exercise-images/Anterior_Tibialis-SMR/1.webp
+db-Anti-Gravity_Press,Anti-Gravity Press,Barbell,beginner,strength,Shoulders,Back | Triceps,exercise-images/Anti-Gravity_Press/0.webp | exercise-images/Anti-Gravity_Press/1.webp
+db-Arm_Circles,Arm Circles,Other,beginner,stretching,Shoulders,Back,exercise-images/Arm_Circles/0.webp | exercise-images/Arm_Circles/1.webp
+db-Arnold_Dumbbell_Press,Arnold Dumbbell Press,Dumbbells,intermediate,strength,Shoulders,Triceps,exercise-images/Arnold_Dumbbell_Press/0.webp | exercise-images/Arnold_Dumbbell_Press/1.webp
+db-Around_The_Worlds,Around The Worlds,Dumbbells,intermediate,strength,Chest,Shoulders,exercise-images/Around_The_Worlds/0.webp | exercise-images/Around_The_Worlds/1.webp
+db-Atlas_Stone_Trainer,Atlas Stone Trainer,Other,intermediate,strongman,Back,Biceps | Forearms | Glutes | Hamstrings | Quads,exercise-images/Atlas_Stone_Trainer/0.webp | exercise-images/Atlas_Stone_Trainer/1.webp
+db-Atlas_Stones,Atlas Stones,Other,expert,strongman,Back,Core | Adductors | Biceps | Calves | Forearms | Glutes | Hamstrings | Back | Quads,exercise-images/Atlas_Stones/0.webp | exercise-images/Atlas_Stones/1.webp
+db-Axle_Deadlift,Axle Deadlift,Other,intermediate,strongman,Back,Forearms | Glutes | Hamstrings | Back | Quads,exercise-images/Axle_Deadlift/0.webp | exercise-images/Axle_Deadlift/1.webp
+db-Back_Flyes_-_With_Bands,Back Flyes - With Bands,Resistance band,beginner,strength,Shoulders,Back | Triceps,exercise-images/Back_Flyes_-_With_Bands/0.webp | exercise-images/Back_Flyes_-_With_Bands/1.webp
+db-Backward_Drag,Backward Drag,Other,beginner,strongman,Quads,Calves | Forearms | Glutes | Hamstrings | Back,exercise-images/Backward_Drag/0.webp | exercise-images/Backward_Drag/1.webp
+db-Backward_Medicine_Ball_Throw,Backward Medicine Ball Throw,Medicine ball,beginner,plyometrics,Shoulders,,exercise-images/Backward_Medicine_Ball_Throw/0.webp | exercise-images/Backward_Medicine_Ball_Throw/1.webp
+db-Balance_Board,Balance Board,Other,beginner,strength,Calves,Hamstrings | Quads,exercise-images/Balance_Board/0.webp | exercise-images/Balance_Board/1.webp
+db-Ball_Leg_Curl,Ball Leg Curl,Exercise ball,beginner,strength,Hamstrings,Calves | Glutes,exercise-images/Ball_Leg_Curl/0.webp | exercise-images/Ball_Leg_Curl/1.webp
+db-Band_Assisted_Pull-Up,Band Assisted Pull-Up,Other,beginner,strength,Back,Core | Forearms | Back,exercise-images/Band_Assisted_Pull-Up/0.webp | exercise-images/Band_Assisted_Pull-Up/1.webp
+db-Band_Good_Morning,Band Good Morning,Resistance band,beginner,powerlifting,Hamstrings,Glutes | Back,exercise-images/Band_Good_Morning/0.webp | exercise-images/Band_Good_Morning/1.webp
+db-Band_Good_Morning_Pull_Through,Band Good Morning (Pull Through),Resistance band,beginner,powerlifting,Hamstrings,Glutes | Back,exercise-images/Band_Good_Morning_Pull_Through/0.webp | exercise-images/Band_Good_Morning_Pull_Through/1.webp
+db-Band_Hip_Adductions,Band Hip Adductions,Resistance band,beginner,strength,Adductors,,exercise-images/Band_Hip_Adductions/0.webp | exercise-images/Band_Hip_Adductions/1.webp
+db-Band_Pull_Apart,Band Pull Apart,Resistance band,beginner,strength,Shoulders,Back,exercise-images/Band_Pull_Apart/0.webp | exercise-images/Band_Pull_Apart/1.webp
+db-Band_Skull_Crusher,Band Skull Crusher,Resistance band,beginner,strength,Triceps,,exercise-images/Band_Skull_Crusher/0.webp | exercise-images/Band_Skull_Crusher/1.webp
+db-Barbell_Ab_Rollout,Barbell Ab Rollout,Barbell,intermediate,strength,Core,Back | Shoulders,exercise-images/Barbell_Ab_Rollout/0.webp | exercise-images/Barbell_Ab_Rollout/1.webp
+db-Barbell_Ab_Rollout_-_On_Knees,Barbell Ab Rollout - On Knees,Barbell,expert,strength,Core,Back | Shoulders,exercise-images/Barbell_Ab_Rollout_-_On_Knees/0.webp | exercise-images/Barbell_Ab_Rollout_-_On_Knees/1.webp
+db-Barbell_Bench_Press_-_Medium_Grip,Barbell Bench Press - Medium Grip,Barbell,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Barbell_Bench_Press_-_Medium_Grip/0.webp | exercise-images/Barbell_Bench_Press_-_Medium_Grip/1.webp
+db-Barbell_Curl,Barbell Curl,Barbell,beginner,strength,Biceps,Forearms,exercise-images/Barbell_Curl/0.webp | exercise-images/Barbell_Curl/1.webp
+db-Barbell_Curls_Lying_Against_An_Incline,Barbell Curls Lying Against An Incline,Barbell,beginner,strength,Biceps,,exercise-images/Barbell_Curls_Lying_Against_An_Incline/0.webp | exercise-images/Barbell_Curls_Lying_Against_An_Incline/1.webp
+db-Barbell_Deadlift,Barbell Deadlift,Barbell,intermediate,strength,Back,Calves | Forearms | Glutes | Hamstrings | Back | Quads,exercise-images/Barbell_Deadlift/0.webp | exercise-images/Barbell_Deadlift/1.webp
+db-Barbell_Full_Squat,Barbell Full Squat,Barbell,intermediate,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Barbell_Full_Squat/0.webp | exercise-images/Barbell_Full_Squat/1.webp
+db-Barbell_Glute_Bridge,Barbell Glute Bridge,Barbell,intermediate,powerlifting,Glutes,Calves | Hamstrings,exercise-images/Barbell_Glute_Bridge/0.webp | exercise-images/Barbell_Glute_Bridge/1.webp
+db-Barbell_Guillotine_Bench_Press,Barbell Guillotine Bench Press,Barbell,intermediate,strength,Chest,Shoulders | Triceps,exercise-images/Barbell_Guillotine_Bench_Press/0.webp | exercise-images/Barbell_Guillotine_Bench_Press/1.webp
+db-Barbell_Hack_Squat,Barbell Hack Squat,Barbell,intermediate,strength,Quads,Calves | Forearms | Hamstrings,exercise-images/Barbell_Hack_Squat/0.webp | exercise-images/Barbell_Hack_Squat/1.webp
+db-Barbell_Hip_Thrust,Barbell Hip Thrust,Barbell,intermediate,powerlifting,Glutes,Calves | Hamstrings,exercise-images/Barbell_Hip_Thrust/0.webp | exercise-images/Barbell_Hip_Thrust/1.webp
+db-Barbell_Incline_Bench_Press_-_Medium_Grip,Barbell Incline Bench Press - Medium Grip,Barbell,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Barbell_Incline_Bench_Press_-_Medium_Grip/0.webp | exercise-images/Barbell_Incline_Bench_Press_-_Medium_Grip/1.webp
+db-Barbell_Incline_Shoulder_Raise,Barbell Incline Shoulder Raise,Barbell,beginner,strength,Shoulders,Chest,exercise-images/Barbell_Incline_Shoulder_Raise/0.webp | exercise-images/Barbell_Incline_Shoulder_Raise/1.webp
+db-Barbell_Lunge,Barbell Lunge,Barbell,intermediate,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Barbell_Lunge/0.webp | exercise-images/Barbell_Lunge/1.webp
+db-Barbell_Rear_Delt_Row,Barbell Rear Delt Row,Barbell,beginner,strength,Shoulders,Biceps | Back,exercise-images/Barbell_Rear_Delt_Row/0.webp | exercise-images/Barbell_Rear_Delt_Row/1.webp
+db-Barbell_Rollout_from_Bench,Barbell Rollout from Bench,Barbell,intermediate,strength,Core,Glutes | Hamstrings | Back | Shoulders,exercise-images/Barbell_Rollout_from_Bench/0.webp | exercise-images/Barbell_Rollout_from_Bench/1.webp
+db-Barbell_Seated_Calf_Raise,Barbell Seated Calf Raise,Barbell,beginner,strength,Calves,,exercise-images/Barbell_Seated_Calf_Raise/0.webp | exercise-images/Barbell_Seated_Calf_Raise/1.webp
+db-Barbell_Shoulder_Press,Barbell Shoulder Press,Barbell,intermediate,strength,Shoulders,Chest | Triceps,exercise-images/Barbell_Shoulder_Press/0.webp | exercise-images/Barbell_Shoulder_Press/1.webp
+db-Barbell_Shrug,Barbell Shrug,Barbell,beginner,strength,Back,,exercise-images/Barbell_Shrug/0.webp | exercise-images/Barbell_Shrug/1.webp
+db-Barbell_Shrug_Behind_The_Back,Barbell Shrug Behind The Back,Barbell,beginner,strength,Back,Forearms | Back,exercise-images/Barbell_Shrug_Behind_The_Back/0.webp | exercise-images/Barbell_Shrug_Behind_The_Back/1.webp
+db-Barbell_Side_Bend,Barbell Side Bend,Barbell,beginner,strength,Core,Back,exercise-images/Barbell_Side_Bend/0.webp | exercise-images/Barbell_Side_Bend/1.webp
+db-Barbell_Side_Split_Squat,Barbell Side Split Squat,Barbell,beginner,strength,Quads,Calves | Hamstrings | Back,exercise-images/Barbell_Side_Split_Squat/0.webp | exercise-images/Barbell_Side_Split_Squat/1.webp
+db-Barbell_Squat,Barbell Squat,Barbell,beginner,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Barbell_Squat/0.webp | exercise-images/Barbell_Squat/1.webp
+db-Barbell_Squat_To_A_Bench,Barbell Squat To A Bench,Barbell,expert,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Barbell_Squat_To_A_Bench/0.webp | exercise-images/Barbell_Squat_To_A_Bench/1.webp
+db-Barbell_Step_Ups,Barbell Step Ups,Barbell,intermediate,strength,Quads,Calves | Glutes | Hamstrings | Quads,exercise-images/Barbell_Step_Ups/0.webp | exercise-images/Barbell_Step_Ups/1.webp
+db-Barbell_Walking_Lunge,Barbell Walking Lunge,Barbell,beginner,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Barbell_Walking_Lunge/0.webp | exercise-images/Barbell_Walking_Lunge/1.webp
+db-Battling_Ropes,Battling Ropes,Other,beginner,strength,Shoulders,Chest | Forearms,exercise-images/Battling_Ropes/0.webp | exercise-images/Battling_Ropes/1.webp
+db-Bear_Crawl_Sled_Drags,Bear Crawl Sled Drags,Other,beginner,strongman,Quads,Calves | Glutes | Hamstrings,exercise-images/Bear_Crawl_Sled_Drags/0.webp | exercise-images/Bear_Crawl_Sled_Drags/1.webp
+db-Behind_Head_Chest_Stretch,Behind Head Chest Stretch,Other,expert,stretching,Chest,Shoulders,exercise-images/Behind_Head_Chest_Stretch/0.webp | exercise-images/Behind_Head_Chest_Stretch/1.webp
+db-Bench_Dips,Bench Dips,Bodyweight,beginner,strength,Triceps,Chest | Shoulders,exercise-images/Bench_Dips/0.webp | exercise-images/Bench_Dips/1.webp
+db-Bench_Jump,Bench Jump,Bodyweight,intermediate,plyometrics,Quads,Calves | Glutes | Hamstrings,exercise-images/Bench_Jump/0.webp | exercise-images/Bench_Jump/1.webp
+db-Bench_Press_-_Powerlifting,Bench Press - Powerlifting,Barbell,intermediate,powerlifting,Triceps,Chest | Forearms | Back | Shoulders,exercise-images/Bench_Press_-_Powerlifting/0.webp | exercise-images/Bench_Press_-_Powerlifting/1.webp
+db-Bench_Press_-_With_Bands,Bench Press - With Bands,Resistance band,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Bench_Press_-_With_Bands/0.webp | exercise-images/Bench_Press_-_With_Bands/1.webp
+db-Bench_Press_with_Chains,Bench Press with Chains,Barbell,expert,powerlifting,Triceps,Chest | Back | Shoulders,exercise-images/Bench_Press_with_Chains/0.webp | exercise-images/Bench_Press_with_Chains/1.webp
+db-Bench_Sprint,Bench Sprint,Other,beginner,plyometrics,Quads,Calves | Glutes | Hamstrings,exercise-images/Bench_Sprint/0.webp | exercise-images/Bench_Sprint/1.webp
+db-Bent-Arm_Barbell_Pullover,Bent-Arm Barbell Pullover,Barbell,intermediate,strength,Back,Chest | Back | Shoulders | Triceps,exercise-images/Bent-Arm_Barbell_Pullover/0.webp | exercise-images/Bent-Arm_Barbell_Pullover/1.webp
+db-Bent-Arm_Dumbbell_Pullover,Bent-Arm Dumbbell Pullover,Dumbbells,intermediate,strength,Chest,Back | Shoulders | Triceps,exercise-images/Bent-Arm_Dumbbell_Pullover/0.webp | exercise-images/Bent-Arm_Dumbbell_Pullover/1.webp
+db-Bent-Knee_Hip_Raise,Bent-Knee Hip Raise,Bodyweight,beginner,strength,Core,,exercise-images/Bent-Knee_Hip_Raise/0.webp | exercise-images/Bent-Knee_Hip_Raise/1.webp
+db-Bent_Over_Barbell_Row,Bent Over Barbell Row,Barbell,beginner,strength,Back,Biceps | Back | Shoulders,exercise-images/Bent_Over_Barbell_Row/0.webp | exercise-images/Bent_Over_Barbell_Row/1.webp
+db-Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench,Bent Over Dumbbell Rear Delt Raise With Head On Bench,Dumbbells,beginner,strength,Shoulders,,exercise-images/Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench/0.webp | exercise-images/Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench/1.webp
+db-Bent_Over_Low-Pulley_Side_Lateral,Bent Over Low-Pulley Side Lateral,Cable,beginner,strength,Shoulders,Back,exercise-images/Bent_Over_Low-Pulley_Side_Lateral/0.webp | exercise-images/Bent_Over_Low-Pulley_Side_Lateral/1.webp
+db-Bent_Over_One-Arm_Long_Bar_Row,Bent Over One-Arm Long Bar Row,Barbell,beginner,strength,Back,Biceps | Back,exercise-images/Bent_Over_One-Arm_Long_Bar_Row/0.webp | exercise-images/Bent_Over_One-Arm_Long_Bar_Row/1.webp
+db-Bent_Over_Two-Arm_Long_Bar_Row,Bent Over Two-Arm Long Bar Row,Barbell,intermediate,strength,Back,Biceps | Back,exercise-images/Bent_Over_Two-Arm_Long_Bar_Row/0.webp | exercise-images/Bent_Over_Two-Arm_Long_Bar_Row/1.webp
+db-Bent_Over_Two-Dumbbell_Row,Bent Over Two-Dumbbell Row,Dumbbells,beginner,strength,Back,Biceps | Back | Shoulders,exercise-images/Bent_Over_Two-Dumbbell_Row/0.webp | exercise-images/Bent_Over_Two-Dumbbell_Row/1.webp
+db-Bent_Over_Two-Dumbbell_Row_With_Palms_In,Bent Over Two-Dumbbell Row With Palms In,Dumbbells,beginner,strength,Back,Biceps | Back,exercise-images/Bent_Over_Two-Dumbbell_Row_With_Palms_In/0.webp | exercise-images/Bent_Over_Two-Dumbbell_Row_With_Palms_In/1.webp
+db-Bent_Press,Bent Press,Kettlebells,expert,strength,Core,Glutes | Hamstrings | Back | Quads | Shoulders | Triceps,exercise-images/Bent_Press/0.webp | exercise-images/Bent_Press/1.webp
+db-Bicycling,Bicycling,Other,beginner,cardio,Quads,Calves | Glutes | Hamstrings,exercise-images/Bicycling/0.webp | exercise-images/Bicycling/1.webp
+db-Bicycling_Stationary,"Bicycling, Stationary",Machine,beginner,cardio,Quads,Calves | Glutes | Hamstrings,exercise-images/Bicycling_Stationary/0.webp | exercise-images/Bicycling_Stationary/1.webp
+db-Board_Press,Board Press,Barbell,intermediate,powerlifting,Triceps,Chest | Forearms | Back | Shoulders,exercise-images/Board_Press/0.webp | exercise-images/Board_Press/1.webp
+db-Body-Up,Body-Up,Bodyweight,intermediate,strength,Triceps,Core | Forearms,exercise-images/Body-Up/0.webp | exercise-images/Body-Up/1.webp
+db-Body_Tricep_Press,Body Tricep Press,Bodyweight,beginner,strength,Triceps,,exercise-images/Body_Tricep_Press/0.webp | exercise-images/Body_Tricep_Press/1.webp
+db-Bodyweight_Flyes,Bodyweight Flyes,EZ bar,intermediate,strength,Chest,Core | Shoulders | Triceps,exercise-images/Bodyweight_Flyes/0.webp | exercise-images/Bodyweight_Flyes/1.webp
+db-Bodyweight_Mid_Row,Bodyweight Mid Row,Other,intermediate,strength,Back,Biceps | Back,exercise-images/Bodyweight_Mid_Row/0.webp | exercise-images/Bodyweight_Mid_Row/1.webp
+db-Bodyweight_Walking_Lunge,Bodyweight Walking Lunge,Other,beginner,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Bodyweight_Walking_Lunge/0.webp | exercise-images/Bodyweight_Walking_Lunge/1.webp
+db-Bosu_Ball_Cable_Crunch_With_Side_Bends,Bosu Ball Cable Crunch With Side Bends,Cable,beginner,strength,Core,,exercise-images/Bosu_Ball_Cable_Crunch_With_Side_Bends/0.webp | exercise-images/Bosu_Ball_Cable_Crunch_With_Side_Bends/1.webp
+db-Bottoms-Up_Clean_From_The_Hang_Position,Bottoms-Up Clean From The Hang Position,Kettlebells,intermediate,strength,Forearms,Biceps | Shoulders,exercise-images/Bottoms-Up_Clean_From_The_Hang_Position/0.webp | exercise-images/Bottoms-Up_Clean_From_The_Hang_Position/1.webp
+db-Bottoms_Up,Bottoms Up,Bodyweight,beginner,strength,Core,,exercise-images/Bottoms_Up/0.webp | exercise-images/Bottoms_Up/1.webp
+db-Box_Jump_Multiple_Response,Box Jump (Multiple Response),Other,beginner,plyometrics,Hamstrings,Abductors | Adductors | Calves | Glutes | Quads,exercise-images/Box_Jump_Multiple_Response/0.webp | exercise-images/Box_Jump_Multiple_Response/1.webp
+db-Box_Skip,Box Skip,Other,beginner,plyometrics,Hamstrings,Abductors | Adductors | Calves | Glutes | Quads,exercise-images/Box_Skip/0.webp | exercise-images/Box_Skip/1.webp
+db-Box_Squat,Box Squat,Barbell,intermediate,powerlifting,Quads,Adductors | Calves | Glutes | Hamstrings | Back,exercise-images/Box_Squat/0.webp | exercise-images/Box_Squat/1.webp
+db-Box_Squat_with_Bands,Box Squat with Bands,Barbell,expert,powerlifting,Quads,Abductors | Adductors | Calves | Glutes | Hamstrings | Back,exercise-images/Box_Squat_with_Bands/0.webp | exercise-images/Box_Squat_with_Bands/1.webp
+db-Box_Squat_with_Chains,Box Squat with Chains,Barbell,expert,strength,Quads,Abductors | Adductors | Calves | Glutes | Hamstrings | Back,exercise-images/Box_Squat_with_Chains/0.webp | exercise-images/Box_Squat_with_Chains/1.webp
+db-Brachialis-SMR,Brachialis-SMR,Foam roller,intermediate,stretching,Biceps,,exercise-images/Brachialis-SMR/0.webp | exercise-images/Brachialis-SMR/1.webp
+db-Bradford_Rocky_Presses,Bradford/Rocky Presses,Barbell,beginner,strength,Shoulders,Triceps,exercise-images/Bradford_Rocky_Presses/0.webp | exercise-images/Bradford_Rocky_Presses/1.webp
+db-Butt-Ups,Butt-Ups,Bodyweight,beginner,strength,Core,,exercise-images/Butt-Ups/0.webp | exercise-images/Butt-Ups/1.webp
+db-Butt_Lift_Bridge,Butt Lift (Bridge),Bodyweight,beginner,strength,Glutes,Hamstrings,exercise-images/Butt_Lift_Bridge/0.webp | exercise-images/Butt_Lift_Bridge/1.webp
+db-Butterfly,Butterfly,Machine,beginner,strength,Chest,,exercise-images/Butterfly/0.webp | exercise-images/Butterfly/1.webp
+db-Cable_Chest_Press,Cable Chest Press,Cable,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Cable_Chest_Press/0.webp | exercise-images/Cable_Chest_Press/1.webp
+db-Cable_Crossover,Cable Crossover,Cable,beginner,strength,Chest,Shoulders,exercise-images/Cable_Crossover/0.webp | exercise-images/Cable_Crossover/1.webp
+db-Cable_Crunch,Cable Crunch,Cable,beginner,strength,Core,,exercise-images/Cable_Crunch/0.webp | exercise-images/Cable_Crunch/1.webp
+db-Cable_Deadlifts,Cable Deadlifts,Cable,beginner,strength,Quads,Forearms | Glutes | Hamstrings | Back,exercise-images/Cable_Deadlifts/0.webp | exercise-images/Cable_Deadlifts/1.webp
+db-Cable_Hammer_Curls_-_Rope_Attachment,Cable Hammer Curls - Rope Attachment,Cable,beginner,strength,Biceps,,exercise-images/Cable_Hammer_Curls_-_Rope_Attachment/0.webp | exercise-images/Cable_Hammer_Curls_-_Rope_Attachment/1.webp
+db-Cable_Hip_Adduction,Cable Hip Adduction,Cable,beginner,strength,Quads,,exercise-images/Cable_Hip_Adduction/0.webp | exercise-images/Cable_Hip_Adduction/1.webp
+db-Cable_Incline_Pushdown,Cable Incline Pushdown,Cable,beginner,strength,Back,,exercise-images/Cable_Incline_Pushdown/0.webp | exercise-images/Cable_Incline_Pushdown/1.webp
+db-Cable_Incline_Triceps_Extension,Cable Incline Triceps Extension,Cable,beginner,strength,Triceps,,exercise-images/Cable_Incline_Triceps_Extension/0.webp | exercise-images/Cable_Incline_Triceps_Extension/1.webp
+db-Cable_Internal_Rotation,Cable Internal Rotation,Cable,beginner,strength,Shoulders,,exercise-images/Cable_Internal_Rotation/0.webp | exercise-images/Cable_Internal_Rotation/1.webp
+db-Cable_Iron_Cross,Cable Iron Cross,Cable,beginner,strength,Chest,,exercise-images/Cable_Iron_Cross/0.webp | exercise-images/Cable_Iron_Cross/1.webp
+db-Cable_Judo_Flip,Cable Judo Flip,Cable,beginner,strength,Core,,exercise-images/Cable_Judo_Flip/0.webp | exercise-images/Cable_Judo_Flip/1.webp
+db-Cable_Lying_Triceps_Extension,Cable Lying Triceps Extension,Cable,beginner,strength,Triceps,,exercise-images/Cable_Lying_Triceps_Extension/0.webp | exercise-images/Cable_Lying_Triceps_Extension/1.webp
+db-Cable_One_Arm_Tricep_Extension,Cable One Arm Tricep Extension,Cable,beginner,strength,Triceps,,exercise-images/Cable_One_Arm_Tricep_Extension/0.webp | exercise-images/Cable_One_Arm_Tricep_Extension/1.webp
+db-Cable_Preacher_Curl,Cable Preacher Curl,Cable,beginner,strength,Biceps,Forearms,exercise-images/Cable_Preacher_Curl/0.webp | exercise-images/Cable_Preacher_Curl/1.webp
+db-Cable_Rear_Delt_Fly,Cable Rear Delt Fly,Cable,beginner,strength,Shoulders,,exercise-images/Cable_Rear_Delt_Fly/0.webp | exercise-images/Cable_Rear_Delt_Fly/1.webp
+db-Cable_Reverse_Crunch,Cable Reverse Crunch,Cable,beginner,strength,Core,,exercise-images/Cable_Reverse_Crunch/0.webp | exercise-images/Cable_Reverse_Crunch/1.webp
+db-Cable_Rope_Overhead_Triceps_Extension,Cable Rope Overhead Triceps Extension,Cable,beginner,strength,Triceps,,exercise-images/Cable_Rope_Overhead_Triceps_Extension/0.webp | exercise-images/Cable_Rope_Overhead_Triceps_Extension/1.webp
+db-Cable_Rope_Rear-Delt_Rows,Cable Rope Rear-Delt Rows,Cable,beginner,strength,Shoulders,Biceps | Back,exercise-images/Cable_Rope_Rear-Delt_Rows/0.webp | exercise-images/Cable_Rope_Rear-Delt_Rows/1.webp
+db-Cable_Russian_Twists,Cable Russian Twists,Cable,beginner,strength,Core,,exercise-images/Cable_Russian_Twists/0.webp | exercise-images/Cable_Russian_Twists/1.webp
+db-Cable_Seated_Crunch,Cable Seated Crunch,Cable,beginner,strength,Core,,exercise-images/Cable_Seated_Crunch/0.webp | exercise-images/Cable_Seated_Crunch/1.webp
+db-Cable_Seated_Lateral_Raise,Cable Seated Lateral Raise,Cable,beginner,strength,Shoulders,Back,exercise-images/Cable_Seated_Lateral_Raise/0.webp | exercise-images/Cable_Seated_Lateral_Raise/1.webp
+db-Cable_Shoulder_Press,Cable Shoulder Press,Cable,beginner,strength,Shoulders,Triceps,exercise-images/Cable_Shoulder_Press/0.webp | exercise-images/Cable_Shoulder_Press/1.webp
+db-Cable_Shrugs,Cable Shrugs,Cable,beginner,strength,Back,,exercise-images/Cable_Shrugs/0.webp | exercise-images/Cable_Shrugs/1.webp
+db-Cable_Wrist_Curl,Cable Wrist Curl,Cable,beginner,strength,Forearms,,exercise-images/Cable_Wrist_Curl/0.webp | exercise-images/Cable_Wrist_Curl/1.webp
+db-Calf-Machine_Shoulder_Shrug,Calf-Machine Shoulder Shrug,Machine,beginner,strength,Back,,exercise-images/Calf-Machine_Shoulder_Shrug/0.webp | exercise-images/Calf-Machine_Shoulder_Shrug/1.webp
+db-Calf_Press,Calf Press,Machine,beginner,strength,Calves,,exercise-images/Calf_Press/0.webp | exercise-images/Calf_Press/1.webp
+db-Calf_Press_On_The_Leg_Press_Machine,Calf Press On The Leg Press Machine,Machine,beginner,strength,Calves,,exercise-images/Calf_Press_On_The_Leg_Press_Machine/0.webp | exercise-images/Calf_Press_On_The_Leg_Press_Machine/1.webp
+db-Calf_Raise_On_A_Dumbbell,Calf Raise On A Dumbbell,Dumbbells,intermediate,strength,Calves,,exercise-images/Calf_Raise_On_A_Dumbbell/0.webp | exercise-images/Calf_Raise_On_A_Dumbbell/1.webp
+db-Calf_Raises_-_With_Bands,Calf Raises - With Bands,Resistance band,beginner,strength,Calves,,exercise-images/Calf_Raises_-_With_Bands/0.webp | exercise-images/Calf_Raises_-_With_Bands/1.webp
+db-Calf_Stretch_Elbows_Against_Wall,Calf Stretch Elbows Against Wall,Other,beginner,stretching,Calves,,exercise-images/Calf_Stretch_Elbows_Against_Wall/0.webp | exercise-images/Calf_Stretch_Elbows_Against_Wall/1.webp
+db-Calf_Stretch_Hands_Against_Wall,Calf Stretch Hands Against Wall,Other,beginner,stretching,Calves,,exercise-images/Calf_Stretch_Hands_Against_Wall/0.webp | exercise-images/Calf_Stretch_Hands_Against_Wall/1.webp
+db-Calves-SMR,Calves-SMR,Foam roller,intermediate,stretching,Calves,,exercise-images/Calves-SMR/0.webp | exercise-images/Calves-SMR/1.webp
+db-Car_Deadlift,Car Deadlift,Other,intermediate,strongman,Quads,Forearms | Glutes | Hamstrings | Back,exercise-images/Car_Deadlift/0.webp | exercise-images/Car_Deadlift/1.webp
+db-Car_Drivers,Car Drivers,Barbell,beginner,strength,Shoulders,Forearms,exercise-images/Car_Drivers/0.webp | exercise-images/Car_Drivers/1.webp
+db-Carioca_Quick_Step,Carioca Quick Step,Other,beginner,plyometrics,Adductors,Core | Abductors | Calves | Glutes | Hamstrings | Quads,exercise-images/Carioca_Quick_Step/0.webp | exercise-images/Carioca_Quick_Step/1.webp
+db-Cat_Stretch,Cat Stretch,Other,beginner,stretching,Back,Back,exercise-images/Cat_Stretch/0.webp | exercise-images/Cat_Stretch/1.webp
+db-Catch_and_Overhead_Throw,Catch and Overhead Throw,Medicine ball,beginner,plyometrics,Back,Core | Chest | Shoulders,exercise-images/Catch_and_Overhead_Throw/0.webp | exercise-images/Catch_and_Overhead_Throw/1.webp
+db-Chain_Handle_Extension,Chain Handle Extension,Other,intermediate,powerlifting,Triceps,,exercise-images/Chain_Handle_Extension/0.webp | exercise-images/Chain_Handle_Extension/1.webp
+db-Chain_Press,Chain Press,Other,intermediate,powerlifting,Chest,Shoulders | Triceps,exercise-images/Chain_Press/0.webp | exercise-images/Chain_Press/1.webp
+db-Chair_Leg_Extended_Stretch,Chair Leg Extended Stretch,Other,beginner,stretching,Hamstrings,Adductors,exercise-images/Chair_Leg_Extended_Stretch/0.webp | exercise-images/Chair_Leg_Extended_Stretch/1.webp
+db-Chair_Lower_Back_Stretch,Chair Lower Back Stretch,Other,beginner,stretching,Back,Back,exercise-images/Chair_Lower_Back_Stretch/0.webp | exercise-images/Chair_Lower_Back_Stretch/1.webp
+db-Chair_Squat,Chair Squat,Machine,beginner,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Chair_Squat/0.webp | exercise-images/Chair_Squat/1.webp
+db-Chair_Upper_Body_Stretch,Chair Upper Body Stretch,Other,beginner,stretching,Shoulders,Biceps | Chest,exercise-images/Chair_Upper_Body_Stretch/0.webp | exercise-images/Chair_Upper_Body_Stretch/1.webp
+db-Chest_And_Front_Of_Shoulder_Stretch,Chest And Front Of Shoulder Stretch,Other,beginner,stretching,Chest,Shoulders,exercise-images/Chest_And_Front_Of_Shoulder_Stretch/0.webp | exercise-images/Chest_And_Front_Of_Shoulder_Stretch/1.webp
+db-Chest_Push_from_3_point_stance,Chest Push from 3 point stance,Medicine ball,beginner,plyometrics,Chest,Core | Shoulders | Triceps,exercise-images/Chest_Push_from_3_point_stance/0.webp | exercise-images/Chest_Push_from_3_point_stance/1.webp
+db-Chest_Push_multiple_response,Chest Push (multiple response),Medicine ball,beginner,plyometrics,Chest,Core | Shoulders | Triceps,exercise-images/Chest_Push_multiple_response/0.webp | exercise-images/Chest_Push_multiple_response/1.webp
+db-Chest_Push_single_response,Chest Push (single response),Medicine ball,beginner,plyometrics,Chest,Core | Shoulders | Triceps,exercise-images/Chest_Push_single_response/0.webp | exercise-images/Chest_Push_single_response/1.webp
+db-Chest_Push_with_Run_Release,Chest Push with Run Release,Medicine ball,beginner,plyometrics,Chest,Core | Shoulders | Triceps,exercise-images/Chest_Push_with_Run_Release/0.webp | exercise-images/Chest_Push_with_Run_Release/1.webp
+db-Chest_Stretch_on_Stability_Ball,Chest Stretch on Stability Ball,Exercise ball,beginner,stretching,Chest,,exercise-images/Chest_Stretch_on_Stability_Ball/0.webp | exercise-images/Chest_Stretch_on_Stability_Ball/1.webp
+db-Childs_Pose,Child's Pose,Other,beginner,stretching,Back,Glutes | Back,exercise-images/Childs_Pose/0.webp | exercise-images/Childs_Pose/1.webp
+db-Chin-Up,Chin-Up,Bodyweight,beginner,strength,Back,Biceps | Forearms | Back,exercise-images/Chin-Up/0.webp | exercise-images/Chin-Up/1.webp
+db-Chin_To_Chest_Stretch,Chin To Chest Stretch,Other,beginner,stretching,Neck,Back,exercise-images/Chin_To_Chest_Stretch/0.webp | exercise-images/Chin_To_Chest_Stretch/1.webp
+db-Circus_Bell,Circus Bell,Other,expert,strongman,Shoulders,Forearms | Glutes | Hamstrings | Back | Triceps,exercise-images/Circus_Bell/0.webp | exercise-images/Circus_Bell/1.webp
+db-Clean,Clean,Barbell,intermediate,olympic weightlifting,Hamstrings,Calves | Forearms | Glutes | Back | Quads | Shoulders,exercise-images/Clean/0.webp | exercise-images/Clean/1.webp
+db-Clean_Deadlift,Clean Deadlift,Barbell,beginner,olympic weightlifting,Hamstrings,Forearms | Glutes | Back | Quads,exercise-images/Clean_Deadlift/0.webp | exercise-images/Clean_Deadlift/1.webp
+db-Clean_Pull,Clean Pull,Barbell,intermediate,olympic weightlifting,Quads,Forearms | Glutes | Hamstrings | Back,exercise-images/Clean_Pull/0.webp | exercise-images/Clean_Pull/1.webp
+db-Clean_Shrug,Clean Shrug,Barbell,beginner,olympic weightlifting,Back,Forearms | Shoulders,exercise-images/Clean_Shrug/0.webp | exercise-images/Clean_Shrug/1.webp
+db-Clean_and_Jerk,Clean and Jerk,Barbell,expert,olympic weightlifting,Shoulders,Core | Glutes | Hamstrings | Back | Quads | Triceps,exercise-images/Clean_and_Jerk/0.webp | exercise-images/Clean_and_Jerk/1.webp
+db-Clean_and_Press,Clean and Press,Barbell,intermediate,strength,Shoulders,Core | Calves | Glutes | Hamstrings | Back | Quads | Shoulders | Triceps,exercise-images/Clean_and_Press/0.webp | exercise-images/Clean_and_Press/1.webp
+db-Clean_from_Blocks,Clean from Blocks,Barbell,intermediate,olympic weightlifting,Quads,Calves | Glutes | Hamstrings | Shoulders | Back,exercise-images/Clean_from_Blocks/0.webp | exercise-images/Clean_from_Blocks/1.webp
+db-Clock_Push-Up,Clock Push-Up,Bodyweight,intermediate,strength,Chest,Shoulders | Triceps,exercise-images/Clock_Push-Up/0.webp | exercise-images/Clock_Push-Up/1.webp
+db-Close-Grip_Barbell_Bench_Press,Close-Grip Barbell Bench Press,Barbell,beginner,strength,Triceps,Chest | Shoulders,exercise-images/Close-Grip_Barbell_Bench_Press/0.webp | exercise-images/Close-Grip_Barbell_Bench_Press/1.webp
+db-Close-Grip_Dumbbell_Press,Close-Grip Dumbbell Press,Dumbbells,beginner,strength,Triceps,Chest | Shoulders,exercise-images/Close-Grip_Dumbbell_Press/0.webp | exercise-images/Close-Grip_Dumbbell_Press/1.webp
+db-Close-Grip_EZ-Bar_Curl_with_Band,Close-Grip EZ-Bar Curl with Band,EZ bar,beginner,strength,Biceps,Forearms,exercise-images/Close-Grip_EZ-Bar_Curl_with_Band/0.webp | exercise-images/Close-Grip_EZ-Bar_Curl_with_Band/1.webp
+db-Close-Grip_EZ-Bar_Press,Close-Grip EZ-Bar Press,EZ bar,beginner,strength,Triceps,Chest | Shoulders,exercise-images/Close-Grip_EZ-Bar_Press/0.webp | exercise-images/Close-Grip_EZ-Bar_Press/1.webp
+db-Close-Grip_EZ_Bar_Curl,Close-Grip EZ Bar Curl,Barbell,beginner,strength,Biceps,Forearms,exercise-images/Close-Grip_EZ_Bar_Curl/0.webp | exercise-images/Close-Grip_EZ_Bar_Curl/1.webp
+db-Close-Grip_Front_Lat_Pulldown,Close-Grip Front Lat Pulldown,Cable,beginner,strength,Back,Biceps | Back | Shoulders,exercise-images/Close-Grip_Front_Lat_Pulldown/0.webp | exercise-images/Close-Grip_Front_Lat_Pulldown/1.webp
+db-Close-Grip_Push-Up_off_of_a_Dumbbell,Close-Grip Push-Up off of a Dumbbell,Bodyweight,intermediate,strength,Triceps,Core | Chest | Shoulders,exercise-images/Close-Grip_Push-Up_off_of_a_Dumbbell/0.webp | exercise-images/Close-Grip_Push-Up_off_of_a_Dumbbell/1.webp
+db-Close-Grip_Standing_Barbell_Curl,Close-Grip Standing Barbell Curl,Barbell,beginner,strength,Biceps,Forearms,exercise-images/Close-Grip_Standing_Barbell_Curl/0.webp | exercise-images/Close-Grip_Standing_Barbell_Curl/1.webp
+db-Cocoons,Cocoons,Bodyweight,beginner,strength,Core,,exercise-images/Cocoons/0.webp | exercise-images/Cocoons/1.webp
+db-Conans_Wheel,Conan's Wheel,Other,intermediate,strongman,Quads,Core | Biceps | Calves | Forearms | Back | Shoulders,exercise-images/Conans_Wheel/0.webp | exercise-images/Conans_Wheel/1.webp
+db-Concentration_Curls,Concentration Curls,Dumbbells,beginner,strength,Biceps,Forearms,exercise-images/Concentration_Curls/0.webp | exercise-images/Concentration_Curls/1.webp
+db-Cross-Body_Crunch,Cross-Body Crunch,Bodyweight,beginner,strength,Core,,exercise-images/Cross-Body_Crunch/0.webp | exercise-images/Cross-Body_Crunch/1.webp
+db-Cross_Body_Hammer_Curl,Cross Body Hammer Curl,Dumbbells,beginner,strength,Biceps,Forearms,exercise-images/Cross_Body_Hammer_Curl/0.webp | exercise-images/Cross_Body_Hammer_Curl/1.webp
+db-Cross_Over_-_With_Bands,Cross Over - With Bands,Resistance band,beginner,strength,Chest,Biceps | Shoulders,exercise-images/Cross_Over_-_With_Bands/0.webp | exercise-images/Cross_Over_-_With_Bands/1.webp
+db-Crossover_Reverse_Lunge,Crossover Reverse Lunge,Other,intermediate,stretching,Back,Core | Abductors | Glutes | Hamstrings | Quads,exercise-images/Crossover_Reverse_Lunge/0.webp | exercise-images/Crossover_Reverse_Lunge/1.webp
+db-Crucifix,Crucifix,Other,beginner,strongman,Shoulders,Forearms,exercise-images/Crucifix/0.webp | exercise-images/Crucifix/1.webp
+db-Crunch_-_Hands_Overhead,Crunch - Hands Overhead,Bodyweight,beginner,strength,Core,,exercise-images/Crunch_-_Hands_Overhead/0.webp | exercise-images/Crunch_-_Hands_Overhead/1.webp
+db-Crunch_-_Legs_On_Exercise_Ball,Crunch - Legs On Exercise Ball,Bodyweight,beginner,strength,Core,,exercise-images/Crunch_-_Legs_On_Exercise_Ball/0.webp | exercise-images/Crunch_-_Legs_On_Exercise_Ball/1.webp
+db-Crunches,Crunches,Bodyweight,beginner,strength,Core,,exercise-images/Crunches/0.webp | exercise-images/Crunches/1.webp
+db-Cuban_Press,Cuban Press,Dumbbells,intermediate,strength,Shoulders,Back,exercise-images/Cuban_Press/0.webp | exercise-images/Cuban_Press/1.webp
+db-Dancers_Stretch,Dancer's Stretch,Other,beginner,stretching,Back,Abductors | Glutes,exercise-images/Dancers_Stretch/0.webp | exercise-images/Dancers_Stretch/1.webp
+db-Deadlift_with_Bands,Deadlift with Bands,Barbell,expert,powerlifting,Back,Forearms | Glutes | Hamstrings | Back | Quads,exercise-images/Deadlift_with_Bands/0.webp | exercise-images/Deadlift_with_Bands/1.webp
+db-Deadlift_with_Chains,Deadlift with Chains,Barbell,expert,powerlifting,Back,Forearms | Glutes | Hamstrings | Back | Quads,exercise-images/Deadlift_with_Chains/0.webp | exercise-images/Deadlift_with_Chains/1.webp
+db-Decline_Barbell_Bench_Press,Decline Barbell Bench Press,Barbell,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Decline_Barbell_Bench_Press/0.webp | exercise-images/Decline_Barbell_Bench_Press/1.webp
+db-Decline_Close-Grip_Bench_To_Skull_Crusher,Decline Close-Grip Bench To Skull Crusher,Barbell,intermediate,strength,Triceps,Chest | Shoulders,exercise-images/Decline_Close-Grip_Bench_To_Skull_Crusher/0.webp | exercise-images/Decline_Close-Grip_Bench_To_Skull_Crusher/1.webp
+db-Decline_Crunch,Decline Crunch,Bodyweight,intermediate,strength,Core,,exercise-images/Decline_Crunch/0.webp | exercise-images/Decline_Crunch/1.webp
+db-Decline_Dumbbell_Bench_Press,Decline Dumbbell Bench Press,Dumbbells,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Decline_Dumbbell_Bench_Press/0.webp | exercise-images/Decline_Dumbbell_Bench_Press/1.webp
+db-Decline_Dumbbell_Flyes,Decline Dumbbell Flyes,Dumbbells,beginner,strength,Chest,,exercise-images/Decline_Dumbbell_Flyes/0.webp | exercise-images/Decline_Dumbbell_Flyes/1.webp
+db-Decline_Dumbbell_Triceps_Extension,Decline Dumbbell Triceps Extension,Dumbbells,beginner,strength,Triceps,,exercise-images/Decline_Dumbbell_Triceps_Extension/0.webp | exercise-images/Decline_Dumbbell_Triceps_Extension/1.webp
+db-Decline_EZ_Bar_Triceps_Extension,Decline EZ Bar Triceps Extension,Barbell,beginner,strength,Triceps,,exercise-images/Decline_EZ_Bar_Triceps_Extension/0.webp | exercise-images/Decline_EZ_Bar_Triceps_Extension/1.webp
+db-Decline_Oblique_Crunch,Decline Oblique Crunch,Bodyweight,beginner,strength,Core,,exercise-images/Decline_Oblique_Crunch/0.webp | exercise-images/Decline_Oblique_Crunch/1.webp
+db-Decline_Push-Up,Decline Push-Up,Other,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Decline_Push-Up/0.webp | exercise-images/Decline_Push-Up/1.webp
+db-Decline_Reverse_Crunch,Decline Reverse Crunch,Bodyweight,beginner,strength,Core,,exercise-images/Decline_Reverse_Crunch/0.webp | exercise-images/Decline_Reverse_Crunch/1.webp
+db-Decline_Smith_Press,Decline Smith Press,Machine,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Decline_Smith_Press/0.webp | exercise-images/Decline_Smith_Press/1.webp
+db-Deficit_Deadlift,Deficit Deadlift,Barbell,intermediate,powerlifting,Back,Forearms | Glutes | Hamstrings | Back | Quads,exercise-images/Deficit_Deadlift/0.webp | exercise-images/Deficit_Deadlift/1.webp
+db-Depth_Jump_Leap,Depth Jump Leap,Other,beginner,plyometrics,Quads,Abductors | Adductors | Calves | Glutes | Hamstrings,exercise-images/Depth_Jump_Leap/0.webp | exercise-images/Depth_Jump_Leap/1.webp
+db-Dip_Machine,Dip Machine,Machine,beginner,strength,Triceps,Chest | Shoulders,exercise-images/Dip_Machine/0.webp | exercise-images/Dip_Machine/1.webp
+db-Dips_-_Chest_Version,Dips - Chest Version,Other,intermediate,strength,Chest,Shoulders | Triceps,exercise-images/Dips_-_Chest_Version/0.webp | exercise-images/Dips_-_Chest_Version/1.webp
+db-Dips_-_Triceps_Version,Dips - Triceps Version,Bodyweight,beginner,strength,Triceps,Chest | Shoulders,exercise-images/Dips_-_Triceps_Version/0.webp | exercise-images/Dips_-_Triceps_Version/1.webp
+db-Donkey_Calf_Raises,Donkey Calf Raises,Other,intermediate,strength,Calves,,exercise-images/Donkey_Calf_Raises/0.webp | exercise-images/Donkey_Calf_Raises/1.webp
+db-Double_Kettlebell_Alternating_Hang_Clean,Double Kettlebell Alternating Hang Clean,Kettlebells,intermediate,strength,Hamstrings,Biceps | Calves | Forearms | Glutes | Back | Quads,exercise-images/Double_Kettlebell_Alternating_Hang_Clean/0.webp | exercise-images/Double_Kettlebell_Alternating_Hang_Clean/1.webp
+db-Double_Kettlebell_Jerk,Double Kettlebell Jerk,Kettlebells,intermediate,strength,Shoulders,Calves | Quads | Triceps,exercise-images/Double_Kettlebell_Jerk/0.webp | exercise-images/Double_Kettlebell_Jerk/1.webp
+db-Double_Kettlebell_Push_Press,Double Kettlebell Push Press,Kettlebells,intermediate,strength,Shoulders,Calves | Quads | Triceps,exercise-images/Double_Kettlebell_Push_Press/0.webp | exercise-images/Double_Kettlebell_Push_Press/1.webp
+db-Double_Kettlebell_Snatch,Double Kettlebell Snatch,Kettlebells,expert,strength,Shoulders,Glutes | Hamstrings | Quads,exercise-images/Double_Kettlebell_Snatch/0.webp | exercise-images/Double_Kettlebell_Snatch/1.webp
+db-Double_Kettlebell_Windmill,Double Kettlebell Windmill,Kettlebells,intermediate,strength,Core,Glutes | Hamstrings | Shoulders | Triceps,exercise-images/Double_Kettlebell_Windmill/0.webp | exercise-images/Double_Kettlebell_Windmill/1.webp
+db-Double_Leg_Butt_Kick,Double Leg Butt Kick,Bodyweight,beginner,plyometrics,Quads,Abductors | Adductors | Calves | Glutes | Hamstrings,exercise-images/Double_Leg_Butt_Kick/0.webp | exercise-images/Double_Leg_Butt_Kick/1.webp
+db-Downward_Facing_Balance,Downward Facing Balance,Exercise ball,intermediate,strength,Glutes,Core | Hamstrings,exercise-images/Downward_Facing_Balance/0.webp | exercise-images/Downward_Facing_Balance/1.webp
+db-Drag_Curl,Drag Curl,Barbell,intermediate,strength,Biceps,Forearms,exercise-images/Drag_Curl/0.webp | exercise-images/Drag_Curl/1.webp
+db-Drop_Push,Drop Push,Other,intermediate,plyometrics,Chest,Shoulders | Triceps,exercise-images/Drop_Push/0.webp | exercise-images/Drop_Push/1.webp
+db-Dumbbell_Alternate_Bicep_Curl,Dumbbell Alternate Bicep Curl,Dumbbells,beginner,strength,Biceps,Forearms,exercise-images/Dumbbell_Alternate_Bicep_Curl/0.webp | exercise-images/Dumbbell_Alternate_Bicep_Curl/1.webp
+db-Dumbbell_Bench_Press,Dumbbell Bench Press,Dumbbells,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Dumbbell_Bench_Press/0.webp | exercise-images/Dumbbell_Bench_Press/1.webp
+db-Dumbbell_Bench_Press_with_Neutral_Grip,Dumbbell Bench Press with Neutral Grip,Dumbbells,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Dumbbell_Bench_Press_with_Neutral_Grip/0.webp | exercise-images/Dumbbell_Bench_Press_with_Neutral_Grip/1.webp
+db-Dumbbell_Bicep_Curl,Dumbbell Bicep Curl,Dumbbells,beginner,strength,Biceps,Forearms,exercise-images/Dumbbell_Bicep_Curl/0.webp | exercise-images/Dumbbell_Bicep_Curl/1.webp
+db-Dumbbell_Clean,Dumbbell Clean,Dumbbells,intermediate,strength,Hamstrings,Calves | Forearms | Glutes | Back | Quads | Shoulders,exercise-images/Dumbbell_Clean/0.webp | exercise-images/Dumbbell_Clean/1.webp
+db-Dumbbell_Flyes,Dumbbell Flyes,Dumbbells,beginner,strength,Chest,,exercise-images/Dumbbell_Flyes/0.webp | exercise-images/Dumbbell_Flyes/1.webp
+db-Dumbbell_Incline_Row,Dumbbell Incline Row,Dumbbells,beginner,strength,Back,Biceps | Forearms | Back | Shoulders,exercise-images/Dumbbell_Incline_Row/0.webp | exercise-images/Dumbbell_Incline_Row/1.webp
+db-Dumbbell_Incline_Shoulder_Raise,Dumbbell Incline Shoulder Raise,Dumbbells,beginner,strength,Shoulders,Triceps,exercise-images/Dumbbell_Incline_Shoulder_Raise/0.webp | exercise-images/Dumbbell_Incline_Shoulder_Raise/1.webp
+db-Dumbbell_Lunges,Dumbbell Lunges,Dumbbells,beginner,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Dumbbell_Lunges/0.webp | exercise-images/Dumbbell_Lunges/1.webp
+db-Dumbbell_Lying_One-Arm_Rear_Lateral_Raise,Dumbbell Lying One-Arm Rear Lateral Raise,Dumbbells,intermediate,strength,Shoulders,Back,exercise-images/Dumbbell_Lying_One-Arm_Rear_Lateral_Raise/0.webp | exercise-images/Dumbbell_Lying_One-Arm_Rear_Lateral_Raise/1.webp
+db-Dumbbell_Lying_Pronation,Dumbbell Lying Pronation,Dumbbells,intermediate,strength,Forearms,,exercise-images/Dumbbell_Lying_Pronation/0.webp | exercise-images/Dumbbell_Lying_Pronation/1.webp
+db-Dumbbell_Lying_Rear_Lateral_Raise,Dumbbell Lying Rear Lateral Raise,Dumbbells,intermediate,strength,Shoulders,,exercise-images/Dumbbell_Lying_Rear_Lateral_Raise/0.webp | exercise-images/Dumbbell_Lying_Rear_Lateral_Raise/1.webp
+db-Dumbbell_Lying_Supination,Dumbbell Lying Supination,Dumbbells,intermediate,strength,Forearms,,exercise-images/Dumbbell_Lying_Supination/0.webp | exercise-images/Dumbbell_Lying_Supination/1.webp
+db-Dumbbell_One-Arm_Shoulder_Press,Dumbbell One-Arm Shoulder Press,Dumbbells,intermediate,strength,Shoulders,Triceps,exercise-images/Dumbbell_One-Arm_Shoulder_Press/0.webp | exercise-images/Dumbbell_One-Arm_Shoulder_Press/1.webp
+db-Dumbbell_One-Arm_Triceps_Extension,Dumbbell One-Arm Triceps Extension,Dumbbells,intermediate,strength,Triceps,,exercise-images/Dumbbell_One-Arm_Triceps_Extension/0.webp | exercise-images/Dumbbell_One-Arm_Triceps_Extension/1.webp
+db-Dumbbell_One-Arm_Upright_Row,Dumbbell One-Arm Upright Row,Dumbbells,intermediate,strength,Shoulders,Biceps | Back,exercise-images/Dumbbell_One-Arm_Upright_Row/0.webp | exercise-images/Dumbbell_One-Arm_Upright_Row/1.webp
+db-Dumbbell_Prone_Incline_Curl,Dumbbell Prone Incline Curl,Dumbbells,intermediate,strength,Biceps,,exercise-images/Dumbbell_Prone_Incline_Curl/0.webp | exercise-images/Dumbbell_Prone_Incline_Curl/1.webp
+db-Dumbbell_Raise,Dumbbell Raise,Dumbbells,beginner,strength,Shoulders,Biceps,exercise-images/Dumbbell_Raise/0.webp | exercise-images/Dumbbell_Raise/1.webp
+db-Dumbbell_Rear_Lunge,Dumbbell Rear Lunge,Dumbbells,intermediate,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Dumbbell_Rear_Lunge/0.webp | exercise-images/Dumbbell_Rear_Lunge/1.webp
+db-Dumbbell_Scaption,Dumbbell Scaption,Dumbbells,beginner,strength,Shoulders,Back,exercise-images/Dumbbell_Scaption/0.webp | exercise-images/Dumbbell_Scaption/1.webp
+db-Dumbbell_Seated_Box_Jump,Dumbbell Seated Box Jump,Dumbbells,intermediate,plyometrics,Quads,Calves | Glutes | Hamstrings,exercise-images/Dumbbell_Seated_Box_Jump/0.webp | exercise-images/Dumbbell_Seated_Box_Jump/1.webp
+db-Dumbbell_Seated_One-Leg_Calf_Raise,Dumbbell Seated One-Leg Calf Raise,Dumbbells,beginner,strength,Calves,,exercise-images/Dumbbell_Seated_One-Leg_Calf_Raise/0.webp | exercise-images/Dumbbell_Seated_One-Leg_Calf_Raise/1.webp
+db-Dumbbell_Shoulder_Press,Dumbbell Shoulder Press,Dumbbells,intermediate,strength,Shoulders,Triceps,exercise-images/Dumbbell_Shoulder_Press/0.webp | exercise-images/Dumbbell_Shoulder_Press/1.webp
+db-Dumbbell_Shrug,Dumbbell Shrug,Dumbbells,beginner,strength,Back,,exercise-images/Dumbbell_Shrug/0.webp | exercise-images/Dumbbell_Shrug/1.webp
+db-Dumbbell_Side_Bend,Dumbbell Side Bend,Dumbbells,beginner,strength,Core,,exercise-images/Dumbbell_Side_Bend/0.webp | exercise-images/Dumbbell_Side_Bend/1.webp
+db-Dumbbell_Squat,Dumbbell Squat,Dumbbells,beginner,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Dumbbell_Squat/0.webp | exercise-images/Dumbbell_Squat/1.webp
+db-Dumbbell_Squat_To_A_Bench,Dumbbell Squat To A Bench,Dumbbells,intermediate,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Dumbbell_Squat_To_A_Bench/0.webp | exercise-images/Dumbbell_Squat_To_A_Bench/1.webp
+db-Dumbbell_Step_Ups,Dumbbell Step Ups,Dumbbells,intermediate,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Dumbbell_Step_Ups/0.webp | exercise-images/Dumbbell_Step_Ups/1.webp
+db-Dumbbell_Tricep_Extension_-Pronated_Grip,Dumbbell Tricep Extension -Pronated Grip,Dumbbells,beginner,strength,Triceps,,exercise-images/Dumbbell_Tricep_Extension_-Pronated_Grip/0.webp | exercise-images/Dumbbell_Tricep_Extension_-Pronated_Grip/1.webp
+db-Dynamic_Back_Stretch,Dynamic Back Stretch,Other,beginner,stretching,Back,,exercise-images/Dynamic_Back_Stretch/0.webp | exercise-images/Dynamic_Back_Stretch/1.webp
+db-Dynamic_Chest_Stretch,Dynamic Chest Stretch,Other,beginner,stretching,Chest,Back,exercise-images/Dynamic_Chest_Stretch/0.webp | exercise-images/Dynamic_Chest_Stretch/1.webp
+db-EZ-Bar_Curl,EZ-Bar Curl,EZ bar,beginner,strength,Biceps,,exercise-images/EZ-Bar_Curl/0.webp | exercise-images/EZ-Bar_Curl/1.webp
+db-EZ-Bar_Skullcrusher,EZ-Bar Skullcrusher,EZ bar,beginner,strength,Triceps,Forearms,exercise-images/EZ-Bar_Skullcrusher/0.webp | exercise-images/EZ-Bar_Skullcrusher/1.webp
+db-Elbow_Circles,Elbow Circles,Other,beginner,stretching,Shoulders,Back,exercise-images/Elbow_Circles/0.webp | exercise-images/Elbow_Circles/1.webp
+db-Elbow_to_Knee,Elbow to Knee,Bodyweight,beginner,strength,Core,,exercise-images/Elbow_to_Knee/0.webp | exercise-images/Elbow_to_Knee/1.webp
+db-Elbows_Back,Elbows Back,Other,beginner,stretching,Chest,Shoulders,exercise-images/Elbows_Back/0.webp | exercise-images/Elbows_Back/1.webp
+db-Elevated_Back_Lunge,Elevated Back Lunge,Barbell,intermediate,strength,Quads,Glutes | Hamstrings,exercise-images/Elevated_Back_Lunge/0.webp | exercise-images/Elevated_Back_Lunge/1.webp
+db-Elevated_Cable_Rows,Elevated Cable Rows,Cable,intermediate,strength,Back,Back,exercise-images/Elevated_Cable_Rows/0.webp | exercise-images/Elevated_Cable_Rows/1.webp
+db-Elliptical_Trainer,Elliptical Trainer,Machine,intermediate,cardio,Quads,Calves | Glutes | Hamstrings,exercise-images/Elliptical_Trainer/0.webp | exercise-images/Elliptical_Trainer/1.webp
+db-Exercise_Ball_Crunch,Exercise Ball Crunch,Exercise ball,beginner,strength,Core,,exercise-images/Exercise_Ball_Crunch/0.webp | exercise-images/Exercise_Ball_Crunch/1.webp
+db-Exercise_Ball_Pull-In,Exercise Ball Pull-In,Exercise ball,beginner,strength,Core,,exercise-images/Exercise_Ball_Pull-In/0.webp | exercise-images/Exercise_Ball_Pull-In/1.webp
+db-Extended_Range_One-Arm_Kettlebell_Floor_Press,Extended Range One-Arm Kettlebell Floor Press,Kettlebells,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Extended_Range_One-Arm_Kettlebell_Floor_Press/0.webp | exercise-images/Extended_Range_One-Arm_Kettlebell_Floor_Press/1.webp
+db-External_Rotation,External Rotation,Dumbbells,beginner,strength,Shoulders,,exercise-images/External_Rotation/0.webp | exercise-images/External_Rotation/1.webp
+db-External_Rotation_with_Band,External Rotation with Band,Resistance band,beginner,strength,Shoulders,,exercise-images/External_Rotation_with_Band/0.webp | exercise-images/External_Rotation_with_Band/1.webp
+db-External_Rotation_with_Cable,External Rotation with Cable,Cable,beginner,strength,Shoulders,,exercise-images/External_Rotation_with_Cable/0.webp | exercise-images/External_Rotation_with_Cable/1.webp
+db-Face_Pull,Face Pull,Cable,intermediate,strength,Shoulders,Back,exercise-images/Face_Pull/0.webp | exercise-images/Face_Pull/1.webp
+db-Farmers_Walk,Farmer's Walk,Other,intermediate,strongman,Forearms,Core | Glutes | Hamstrings | Back | Quads,exercise-images/Farmers_Walk/0.webp | exercise-images/Farmers_Walk/1.webp
+db-Fast_Skipping,Fast Skipping,Bodyweight,beginner,plyometrics,Quads,Abductors | Adductors | Calves | Glutes | Hamstrings,exercise-images/Fast_Skipping/0.webp | exercise-images/Fast_Skipping/1.webp
+db-Finger_Curls,Finger Curls,Barbell,beginner,strength,Forearms,,exercise-images/Finger_Curls/0.webp | exercise-images/Finger_Curls/1.webp
+db-Flat_Bench_Cable_Flyes,Flat Bench Cable Flyes,Cable,intermediate,strength,Chest,,exercise-images/Flat_Bench_Cable_Flyes/0.webp | exercise-images/Flat_Bench_Cable_Flyes/1.webp
+db-Flat_Bench_Leg_Pull-In,Flat Bench Leg Pull-In,Bodyweight,beginner,strength,Core,,exercise-images/Flat_Bench_Leg_Pull-In/0.webp | exercise-images/Flat_Bench_Leg_Pull-In/1.webp
+db-Flat_Bench_Lying_Leg_Raise,Flat Bench Lying Leg Raise,Bodyweight,beginner,strength,Core,,exercise-images/Flat_Bench_Lying_Leg_Raise/0.webp | exercise-images/Flat_Bench_Lying_Leg_Raise/1.webp
+db-Flexor_Incline_Dumbbell_Curls,Flexor Incline Dumbbell Curls,Dumbbells,beginner,strength,Biceps,,exercise-images/Flexor_Incline_Dumbbell_Curls/0.webp | exercise-images/Flexor_Incline_Dumbbell_Curls/1.webp
+db-Floor_Glute-Ham_Raise,Floor Glute-Ham Raise,Other,intermediate,strength,Hamstrings,Calves | Glutes,exercise-images/Floor_Glute-Ham_Raise/0.webp | exercise-images/Floor_Glute-Ham_Raise/1.webp
+db-Floor_Press,Floor Press,Barbell,intermediate,powerlifting,Triceps,Chest | Shoulders,exercise-images/Floor_Press/0.webp | exercise-images/Floor_Press/1.webp
+db-Floor_Press_with_Chains,Floor Press with Chains,Barbell,intermediate,powerlifting,Triceps,Chest | Shoulders,exercise-images/Floor_Press_with_Chains/0.webp | exercise-images/Floor_Press_with_Chains/1.webp
+db-Flutter_Kicks,Flutter Kicks,Bodyweight,beginner,strength,Glutes,Hamstrings,exercise-images/Flutter_Kicks/0.webp | exercise-images/Flutter_Kicks/1.webp
+db-Foot-SMR,Foot-SMR,Other,intermediate,stretching,Calves,,exercise-images/Foot-SMR/0.webp | exercise-images/Foot-SMR/1.webp
+db-Forward_Drag_with_Press,Forward Drag with Press,Other,intermediate,strongman,Chest,Calves | Glutes | Hamstrings | Quads | Shoulders | Triceps,exercise-images/Forward_Drag_with_Press/0.webp | exercise-images/Forward_Drag_with_Press/1.webp
+db-Frankenstein_Squat,Frankenstein Squat,Barbell,intermediate,olympic weightlifting,Quads,Core | Calves | Glutes | Hamstrings,exercise-images/Frankenstein_Squat/0.webp | exercise-images/Frankenstein_Squat/1.webp
+db-Freehand_Jump_Squat,Freehand Jump Squat,Bodyweight,intermediate,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Freehand_Jump_Squat/0.webp | exercise-images/Freehand_Jump_Squat/1.webp
+db-Frog_Hops,Frog Hops,Other,intermediate,stretching,Quads,Calves | Glutes | Hamstrings,exercise-images/Frog_Hops/0.webp | exercise-images/Frog_Hops/1.webp
+db-Frog_Sit-Ups,Frog Sit-Ups,Bodyweight,intermediate,strength,Core,,exercise-images/Frog_Sit-Ups/0.webp | exercise-images/Frog_Sit-Ups/1.webp
+db-Front_Barbell_Squat,Front Barbell Squat,Barbell,expert,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Front_Barbell_Squat/0.webp | exercise-images/Front_Barbell_Squat/1.webp
+db-Front_Barbell_Squat_To_A_Bench,Front Barbell Squat To A Bench,Barbell,expert,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Front_Barbell_Squat_To_A_Bench/0.webp | exercise-images/Front_Barbell_Squat_To_A_Bench/1.webp
+db-Front_Box_Jump,Front Box Jump,Other,beginner,plyometrics,Hamstrings,Abductors | Adductors | Calves | Glutes | Quads,exercise-images/Front_Box_Jump/0.webp | exercise-images/Front_Box_Jump/1.webp
+db-Front_Cable_Raise,Front Cable Raise,Cable,beginner,strength,Shoulders,,exercise-images/Front_Cable_Raise/0.webp | exercise-images/Front_Cable_Raise/1.webp
+db-Front_Cone_Hops_or_hurdle_hops,Front Cone Hops (or hurdle hops),Other,beginner,plyometrics,Quads,Abductors | Adductors | Calves | Glutes | Hamstrings,exercise-images/Front_Cone_Hops_or_hurdle_hops/0.webp | exercise-images/Front_Cone_Hops_or_hurdle_hops/1.webp
+db-Front_Dumbbell_Raise,Front Dumbbell Raise,Dumbbells,beginner,strength,Shoulders,,exercise-images/Front_Dumbbell_Raise/0.webp | exercise-images/Front_Dumbbell_Raise/1.webp
+db-Front_Incline_Dumbbell_Raise,Front Incline Dumbbell Raise,Dumbbells,beginner,strength,Shoulders,,exercise-images/Front_Incline_Dumbbell_Raise/0.webp | exercise-images/Front_Incline_Dumbbell_Raise/1.webp
+db-Front_Leg_Raises,Front Leg Raises,Bodyweight,beginner,stretching,Hamstrings,,exercise-images/Front_Leg_Raises/0.webp | exercise-images/Front_Leg_Raises/1.webp
+db-Front_Plate_Raise,Front Plate Raise,Other,intermediate,strength,Shoulders,,exercise-images/Front_Plate_Raise/0.webp | exercise-images/Front_Plate_Raise/1.webp
+db-Front_Raise_And_Pullover,Front Raise And Pullover,Barbell,beginner,strength,Chest,Back | Shoulders | Triceps,exercise-images/Front_Raise_And_Pullover/0.webp | exercise-images/Front_Raise_And_Pullover/1.webp
+db-Front_Squat_Clean_Grip,Front Squat (Clean Grip),Barbell,intermediate,strength,Quads,Core | Glutes | Hamstrings,exercise-images/Front_Squat_Clean_Grip/0.webp | exercise-images/Front_Squat_Clean_Grip/1.webp
+db-Front_Squats_With_Two_Kettlebells,Front Squats With Two Kettlebells,Kettlebells,intermediate,strength,Quads,Calves | Glutes,exercise-images/Front_Squats_With_Two_Kettlebells/0.webp | exercise-images/Front_Squats_With_Two_Kettlebells/1.webp
+db-Front_Two-Dumbbell_Raise,Front Two-Dumbbell Raise,Dumbbells,beginner,strength,Shoulders,,exercise-images/Front_Two-Dumbbell_Raise/0.webp | exercise-images/Front_Two-Dumbbell_Raise/1.webp
+db-Full_Range-Of-Motion_Lat_Pulldown,Full Range-Of-Motion Lat Pulldown,Cable,intermediate,strength,Back,Biceps | Back | Shoulders,exercise-images/Full_Range-Of-Motion_Lat_Pulldown/0.webp | exercise-images/Full_Range-Of-Motion_Lat_Pulldown/1.webp
+db-Gironda_Sternum_Chins,Gironda Sternum Chins,Other,intermediate,strength,Back,Biceps | Back,exercise-images/Gironda_Sternum_Chins/0.webp | exercise-images/Gironda_Sternum_Chins/1.webp
+db-Glute_Ham_Raise,Glute Ham Raise,Machine,intermediate,powerlifting,Hamstrings,Calves | Glutes,exercise-images/Glute_Ham_Raise/0.webp | exercise-images/Glute_Ham_Raise/1.webp
+db-Glute_Kickback,Glute Kickback,Bodyweight,beginner,strength,Glutes,Hamstrings,exercise-images/Glute_Kickback/0.webp | exercise-images/Glute_Kickback/1.webp
+db-Good_Morning,Good Morning,Barbell,intermediate,powerlifting,Hamstrings,Core | Glutes | Back,exercise-images/Good_Morning/0.webp | exercise-images/Good_Morning/1.webp
+db-Good_Morning_off_Pins,Good Morning off Pins,Barbell,intermediate,powerlifting,Hamstrings,Core | Glutes | Back,exercise-images/Good_Morning_off_Pins/0.webp | exercise-images/Good_Morning_off_Pins/1.webp
+db-Gorilla_Chin_Crunch,Gorilla Chin/Crunch,Bodyweight,intermediate,strength,Core,Biceps | Back,exercise-images/Gorilla_Chin_Crunch/0.webp | exercise-images/Gorilla_Chin_Crunch/1.webp
+db-Groin_and_Back_Stretch,Groin and Back Stretch,Other,intermediate,stretching,Adductors,,exercise-images/Groin_and_Back_Stretch/0.webp | exercise-images/Groin_and_Back_Stretch/1.webp
+db-Groiners,Groiners,Bodyweight,intermediate,stretching,Adductors,,exercise-images/Groiners/0.webp | exercise-images/Groiners/1.webp
+db-Hack_Squat,Hack Squat,Machine,beginner,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Hack_Squat/0.webp | exercise-images/Hack_Squat/1.webp
+db-Hammer_Curls,Hammer Curls,Dumbbells,beginner,strength,Biceps,,exercise-images/Hammer_Curls/0.webp | exercise-images/Hammer_Curls/1.webp
+db-Hammer_Grip_Incline_DB_Bench_Press,Hammer Grip Incline DB Bench Press,Dumbbells,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Hammer_Grip_Incline_DB_Bench_Press/0.webp | exercise-images/Hammer_Grip_Incline_DB_Bench_Press/1.webp
+db-Hamstring-SMR,Hamstring-SMR,Foam roller,beginner,stretching,Hamstrings,,exercise-images/Hamstring-SMR/0.webp | exercise-images/Hamstring-SMR/1.webp
+db-Hamstring_Stretch,Hamstring Stretch,Other,beginner,stretching,Hamstrings,,exercise-images/Hamstring_Stretch/0.webp | exercise-images/Hamstring_Stretch/1.webp
+db-Handstand_Push-Ups,Handstand Push-Ups,Bodyweight,expert,strength,Shoulders,Triceps,exercise-images/Handstand_Push-Ups/0.webp | exercise-images/Handstand_Push-Ups/1.webp
+db-Hang_Clean,Hang Clean,Barbell,intermediate,olympic weightlifting,Quads,Calves | Forearms | Glutes | Hamstrings | Back | Shoulders,exercise-images/Hang_Clean/0.webp | exercise-images/Hang_Clean/1.webp
+db-Hang_Clean_-_Below_the_Knees,Hang Clean - Below the Knees,Barbell,intermediate,olympic weightlifting,Quads,Calves | Forearms | Glutes | Hamstrings | Back | Shoulders,exercise-images/Hang_Clean_-_Below_the_Knees/0.webp | exercise-images/Hang_Clean_-_Below_the_Knees/1.webp
+db-Hang_Snatch,Hang Snatch,Barbell,expert,olympic weightlifting,Hamstrings,Core | Calves | Forearms | Glutes | Back | Quads | Shoulders,exercise-images/Hang_Snatch/0.webp | exercise-images/Hang_Snatch/1.webp
+db-Hang_Snatch_-_Below_Knees,Hang Snatch - Below Knees,Barbell,expert,olympic weightlifting,Hamstrings,Core | Calves | Forearms | Glutes | Back | Quads | Shoulders,exercise-images/Hang_Snatch_-_Below_Knees/0.webp | exercise-images/Hang_Snatch_-_Below_Knees/1.webp
+db-Hanging_Bar_Good_Morning,Hanging Bar Good Morning,Barbell,intermediate,powerlifting,Hamstrings,Core | Glutes | Back,exercise-images/Hanging_Bar_Good_Morning/0.webp | exercise-images/Hanging_Bar_Good_Morning/1.webp
+db-Hanging_Leg_Raise,Hanging Leg Raise,Bodyweight,expert,strength,Core,,exercise-images/Hanging_Leg_Raise/0.webp | exercise-images/Hanging_Leg_Raise/1.webp
+db-Hanging_Pike,Hanging Pike,Bodyweight,expert,strength,Core,,exercise-images/Hanging_Pike/0.webp | exercise-images/Hanging_Pike/1.webp
+db-Heaving_Snatch_Balance,Heaving Snatch Balance,Barbell,intermediate,olympic weightlifting,Quads,Core | Forearms | Glutes | Hamstrings | Shoulders | Triceps,exercise-images/Heaving_Snatch_Balance/0.webp | exercise-images/Heaving_Snatch_Balance/1.webp
+db-Heavy_Bag_Thrust,Heavy Bag Thrust,Other,beginner,plyometrics,Chest,Core | Shoulders | Triceps,exercise-images/Heavy_Bag_Thrust/0.webp | exercise-images/Heavy_Bag_Thrust/1.webp
+db-High_Cable_Curls,High Cable Curls,Cable,intermediate,strength,Biceps,,exercise-images/High_Cable_Curls/0.webp | exercise-images/High_Cable_Curls/1.webp
+db-Hip_Circles_prone,Hip Circles (prone),Bodyweight,beginner,stretching,Abductors,Adductors,exercise-images/Hip_Circles_prone/0.webp | exercise-images/Hip_Circles_prone/1.webp
+db-Hip_Extension_with_Bands,Hip Extension with Bands,Resistance band,beginner,strength,Glutes,Hamstrings,exercise-images/Hip_Extension_with_Bands/0.webp | exercise-images/Hip_Extension_with_Bands/1.webp
+db-Hip_Flexion_with_Band,Hip Flexion with Band,Resistance band,beginner,strength,Quads,,exercise-images/Hip_Flexion_with_Band/0.webp | exercise-images/Hip_Flexion_with_Band/1.webp
+db-Hip_Lift_with_Band,Hip Lift with Band,Resistance band,beginner,powerlifting,Glutes,Calves | Hamstrings,exercise-images/Hip_Lift_with_Band/0.webp | exercise-images/Hip_Lift_with_Band/1.webp
+db-Hug_A_Ball,Hug A Ball,Exercise ball,beginner,stretching,Back,Calves | Glutes,exercise-images/Hug_A_Ball/0.webp | exercise-images/Hug_A_Ball/1.webp
+db-Hug_Knees_To_Chest,Hug Knees To Chest,Other,beginner,stretching,Back,Glutes,exercise-images/Hug_Knees_To_Chest/0.webp | exercise-images/Hug_Knees_To_Chest/1.webp
+db-Hurdle_Hops,Hurdle Hops,Other,beginner,plyometrics,Hamstrings,Abductors | Adductors | Calves | Glutes | Hamstrings,exercise-images/Hurdle_Hops/0.webp | exercise-images/Hurdle_Hops/1.webp
+db-Hyperextensions_Back_Extensions,Hyperextensions (Back Extensions),Other,beginner,strength,Back,Glutes | Hamstrings,exercise-images/Hyperextensions_Back_Extensions/0.webp | exercise-images/Hyperextensions_Back_Extensions/1.webp
+db-Hyperextensions_With_No_Hyperextension_Bench,Hyperextensions With No Hyperextension Bench,Bodyweight,intermediate,strength,Back,Glutes | Hamstrings,exercise-images/Hyperextensions_With_No_Hyperextension_Bench/0.webp | exercise-images/Hyperextensions_With_No_Hyperextension_Bench/1.webp
+db-IT_Band_and_Glute_Stretch,IT Band and Glute Stretch,Other,intermediate,stretching,Abductors,,exercise-images/IT_Band_and_Glute_Stretch/0.webp | exercise-images/IT_Band_and_Glute_Stretch/1.webp
+db-Iliotibial_Tract-SMR,Iliotibial Tract-SMR,Foam roller,intermediate,stretching,Abductors,,exercise-images/Iliotibial_Tract-SMR/0.webp | exercise-images/Iliotibial_Tract-SMR/1.webp
+db-Inchworm,Inchworm,Bodyweight,beginner,stretching,Hamstrings,,exercise-images/Inchworm/0.webp | exercise-images/Inchworm/1.webp
+db-Incline_Barbell_Triceps_Extension,Incline Barbell Triceps Extension,Barbell,intermediate,strength,Triceps,Forearms,exercise-images/Incline_Barbell_Triceps_Extension/0.webp | exercise-images/Incline_Barbell_Triceps_Extension/1.webp
+db-Incline_Bench_Pull,Incline Bench Pull,Barbell,beginner,strength,Back,Back | Shoulders,exercise-images/Incline_Bench_Pull/0.webp | exercise-images/Incline_Bench_Pull/1.webp
+db-Incline_Cable_Chest_Press,Incline Cable Chest Press,Cable,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Incline_Cable_Chest_Press/0.webp | exercise-images/Incline_Cable_Chest_Press/1.webp
+db-Incline_Cable_Flye,Incline Cable Flye,Cable,intermediate,strength,Chest,Shoulders,exercise-images/Incline_Cable_Flye/0.webp | exercise-images/Incline_Cable_Flye/1.webp
+db-Incline_Dumbbell_Bench_With_Palms_Facing_In,Incline Dumbbell Bench With Palms Facing In,Dumbbells,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Incline_Dumbbell_Bench_With_Palms_Facing_In/0.webp | exercise-images/Incline_Dumbbell_Bench_With_Palms_Facing_In/1.webp
+db-Incline_Dumbbell_Curl,Incline Dumbbell Curl,Dumbbells,beginner,strength,Biceps,,exercise-images/Incline_Dumbbell_Curl/0.webp | exercise-images/Incline_Dumbbell_Curl/1.webp
+db-Incline_Dumbbell_Flyes,Incline Dumbbell Flyes,Dumbbells,beginner,strength,Chest,Shoulders,exercise-images/Incline_Dumbbell_Flyes/0.webp | exercise-images/Incline_Dumbbell_Flyes/1.webp
+db-Incline_Dumbbell_Flyes_-_With_A_Twist,Incline Dumbbell Flyes - With A Twist,Dumbbells,beginner,strength,Chest,Shoulders,exercise-images/Incline_Dumbbell_Flyes_-_With_A_Twist/0.webp | exercise-images/Incline_Dumbbell_Flyes_-_With_A_Twist/1.webp
+db-Incline_Dumbbell_Press,Incline Dumbbell Press,Dumbbells,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Incline_Dumbbell_Press/0.webp | exercise-images/Incline_Dumbbell_Press/1.webp
+db-Incline_Hammer_Curls,Incline Hammer Curls,Dumbbells,beginner,strength,Biceps,,exercise-images/Incline_Hammer_Curls/0.webp | exercise-images/Incline_Hammer_Curls/1.webp
+db-Incline_Inner_Biceps_Curl,Incline Inner Biceps Curl,Dumbbells,beginner,strength,Biceps,,exercise-images/Incline_Inner_Biceps_Curl/0.webp | exercise-images/Incline_Inner_Biceps_Curl/1.webp
+db-Incline_Push-Up,Incline Push-Up,Bodyweight,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Incline_Push-Up/0.webp | exercise-images/Incline_Push-Up/1.webp
+db-Incline_Push-Up_Close-Grip,Incline Push-Up Close-Grip,Bodyweight,beginner,strength,Triceps,Chest | Shoulders,exercise-images/Incline_Push-Up_Close-Grip/0.webp | exercise-images/Incline_Push-Up_Close-Grip/1.webp
+db-Incline_Push-Up_Depth_Jump,Incline Push-Up Depth Jump,Other,beginner,plyometrics,Chest,Shoulders | Triceps,exercise-images/Incline_Push-Up_Depth_Jump/0.webp | exercise-images/Incline_Push-Up_Depth_Jump/1.webp
+db-Incline_Push-Up_Medium,Incline Push-Up Medium,Bodyweight,beginner,strength,Chest,Core | Shoulders | Triceps,exercise-images/Incline_Push-Up_Medium/0.webp | exercise-images/Incline_Push-Up_Medium/1.webp
+db-Incline_Push-Up_Reverse_Grip,Incline Push-Up Reverse Grip,Bodyweight,beginner,strength,Chest,Core | Shoulders | Triceps,exercise-images/Incline_Push-Up_Reverse_Grip/0.webp | exercise-images/Incline_Push-Up_Reverse_Grip/1.webp
+db-Incline_Push-Up_Wide,Incline Push-Up Wide,Bodyweight,beginner,strength,Chest,Core | Shoulders | Triceps,exercise-images/Incline_Push-Up_Wide/0.webp | exercise-images/Incline_Push-Up_Wide/1.webp
+db-Intermediate_Groin_Stretch,Intermediate Groin Stretch,Other,intermediate,stretching,Hamstrings,,exercise-images/Intermediate_Groin_Stretch/0.webp | exercise-images/Intermediate_Groin_Stretch/1.webp
+db-Intermediate_Hip_Flexor_and_Quad_Stretch,Intermediate Hip Flexor and Quad Stretch,Other,intermediate,stretching,Quads,,exercise-images/Intermediate_Hip_Flexor_and_Quad_Stretch/0.webp | exercise-images/Intermediate_Hip_Flexor_and_Quad_Stretch/1.webp
+db-Internal_Rotation_with_Band,Internal Rotation with Band,Resistance band,beginner,strength,Shoulders,,exercise-images/Internal_Rotation_with_Band/0.webp | exercise-images/Internal_Rotation_with_Band/1.webp
+db-Inverted_Row,Inverted Row,Other,beginner,strength,Back,Back,exercise-images/Inverted_Row/0.webp | exercise-images/Inverted_Row/1.webp
+db-Inverted_Row_with_Straps,Inverted Row with Straps,Other,beginner,strength,Back,Biceps | Back,exercise-images/Inverted_Row_with_Straps/0.webp | exercise-images/Inverted_Row_with_Straps/1.webp
+db-Iron_Cross,Iron Cross,Dumbbells,intermediate,strength,Shoulders,Chest | Glutes | Hamstrings | Back | Quads,exercise-images/Iron_Cross/0.webp | exercise-images/Iron_Cross/1.webp
+db-Iron_Crosses_stretch,Iron Crosses (stretch),Other,intermediate,stretching,Quads,,exercise-images/Iron_Crosses_stretch/0.webp | exercise-images/Iron_Crosses_stretch/1.webp
+db-Isometric_Chest_Squeezes,Isometric Chest Squeezes,Bodyweight,beginner,plyometrics,Chest,Shoulders | Triceps,exercise-images/Isometric_Chest_Squeezes/0.webp | exercise-images/Isometric_Chest_Squeezes/1.webp
+db-Isometric_Neck_Exercise_-_Front_And_Back,Isometric Neck Exercise - Front And Back,Bodyweight,beginner,strength,Neck,,exercise-images/Isometric_Neck_Exercise_-_Front_And_Back/0.webp | exercise-images/Isometric_Neck_Exercise_-_Front_And_Back/1.webp
+db-Isometric_Neck_Exercise_-_Sides,Isometric Neck Exercise - Sides,Bodyweight,beginner,strength,Neck,,exercise-images/Isometric_Neck_Exercise_-_Sides/0.webp | exercise-images/Isometric_Neck_Exercise_-_Sides/1.webp
+db-Isometric_Wipers,Isometric Wipers,Bodyweight,beginner,strength,Chest,Core | Shoulders | Triceps,exercise-images/Isometric_Wipers/0.webp | exercise-images/Isometric_Wipers/1.webp
+db-JM_Press,JM Press,Barbell,beginner,strength,Triceps,Chest | Shoulders,exercise-images/JM_Press/0.webp | exercise-images/JM_Press/1.webp
+db-Jackknife_Sit-Up,Jackknife Sit-Up,Bodyweight,beginner,strength,Core,,exercise-images/Jackknife_Sit-Up/0.webp | exercise-images/Jackknife_Sit-Up/1.webp
+db-Janda_Sit-Up,Janda Sit-Up,Bodyweight,beginner,strength,Core,,exercise-images/Janda_Sit-Up/0.webp | exercise-images/Janda_Sit-Up/1.webp
+db-Jefferson_Squats,Jefferson Squats,Barbell,intermediate,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Jefferson_Squats/0.webp | exercise-images/Jefferson_Squats/1.webp
+db-Jerk_Balance,Jerk Balance,Barbell,intermediate,olympic weightlifting,Shoulders,Glutes | Hamstrings | Quads | Triceps,exercise-images/Jerk_Balance/0.webp | exercise-images/Jerk_Balance/1.webp
+db-Jerk_Dip_Squat,Jerk Dip Squat,Barbell,intermediate,olympic weightlifting,Quads,Core | Calves,exercise-images/Jerk_Dip_Squat/0.webp | exercise-images/Jerk_Dip_Squat/1.webp
+db-Jogging_Treadmill,"Jogging, Treadmill",Machine,beginner,cardio,Quads,Glutes | Hamstrings,exercise-images/Jogging_Treadmill/0.webp | exercise-images/Jogging_Treadmill/1.webp
+db-Keg_Load,Keg Load,Other,intermediate,strongman,Back,Core | Biceps | Calves | Forearms | Glutes | Hamstrings | Back | Quads | Shoulders,exercise-images/Keg_Load/0.webp | exercise-images/Keg_Load/1.webp
+db-Kettlebell_Arnold_Press,Kettlebell Arnold Press,Kettlebells,intermediate,strength,Shoulders,Triceps,exercise-images/Kettlebell_Arnold_Press/0.webp | exercise-images/Kettlebell_Arnold_Press/1.webp
+db-Kettlebell_Dead_Clean,Kettlebell Dead Clean,Kettlebells,intermediate,strength,Hamstrings,Calves | Glutes | Back | Quads,exercise-images/Kettlebell_Dead_Clean/0.webp | exercise-images/Kettlebell_Dead_Clean/1.webp
+db-Kettlebell_Figure_8,Kettlebell Figure 8,Kettlebells,intermediate,strength,Core,Hamstrings | Shoulders,exercise-images/Kettlebell_Figure_8/0.webp | exercise-images/Kettlebell_Figure_8/1.webp
+db-Kettlebell_Halo,Kettlebell Halo,Kettlebells,beginner,strength,Shoulders,Back | Core | Triceps,
+db-Kettlebell_Halo_With_Overhead_Extension,Kettlebell Halo with Overhead Extension,Kettlebells,intermediate,strength,Shoulders | Triceps,Back | Core,
+db-Kettlebell_Hang_Clean,Kettlebell Hang Clean,Kettlebells,intermediate,strength,Hamstrings,Calves | Glutes | Back | Shoulders,exercise-images/Kettlebell_Hang_Clean/0.webp | exercise-images/Kettlebell_Hang_Clean/1.webp
+db-Kettlebell_One-Legged_Deadlift,Kettlebell One-Legged Deadlift,Kettlebells,intermediate,strength,Hamstrings,Glutes | Back,exercise-images/Kettlebell_One-Legged_Deadlift/0.webp | exercise-images/Kettlebell_One-Legged_Deadlift/1.webp
+db-Kettlebell_Overhead_Triceps_Extension,Kettlebell Overhead Triceps Extension,Kettlebells,beginner,strength,Triceps,Shoulders | Core,
+db-Kettlebell_Pass_Between_The_Legs,Kettlebell Pass Between The Legs,Kettlebells,intermediate,strength,Core,Glutes | Hamstrings | Shoulders,exercise-images/Kettlebell_Pass_Between_The_Legs/0.webp | exercise-images/Kettlebell_Pass_Between_The_Legs/1.webp
+db-Kettlebell_Pirate_Ships,Kettlebell Pirate Ships,Kettlebells,beginner,strength,Shoulders,Core,exercise-images/Kettlebell_Pirate_Ships/0.webp | exercise-images/Kettlebell_Pirate_Ships/1.webp
+db-Kettlebell_Pistol_Squat,Kettlebell Pistol Squat,Kettlebells,expert,strength,Quads,Calves | Glutes | Hamstrings | Shoulders,exercise-images/Kettlebell_Pistol_Squat/0.webp | exercise-images/Kettlebell_Pistol_Squat/1.webp
+db-Kettlebell_Seated_Press,Kettlebell Seated Press,Kettlebells,intermediate,strength,Shoulders,Triceps,exercise-images/Kettlebell_Seated_Press/0.webp | exercise-images/Kettlebell_Seated_Press/1.webp
+db-Kettlebell_Seesaw_Press,Kettlebell Seesaw Press,Kettlebells,intermediate,strength,Shoulders,Triceps,exercise-images/Kettlebell_Seesaw_Press/0.webp | exercise-images/Kettlebell_Seesaw_Press/1.webp
+db-Kettlebell_Sumo_High_Pull,Kettlebell Sumo High Pull,Kettlebells,intermediate,strength,Back,Adductors | Glutes | Hamstrings | Quads | Shoulders,exercise-images/Kettlebell_Sumo_High_Pull/0.webp | exercise-images/Kettlebell_Sumo_High_Pull/1.webp
+db-Kettlebell_Thruster,Kettlebell Thruster,Kettlebells,intermediate,strength,Shoulders,Quads | Triceps,exercise-images/Kettlebell_Thruster/0.webp | exercise-images/Kettlebell_Thruster/1.webp
+db-Kettlebell_Turkish_Get-Up_Lunge_style,Kettlebell Turkish Get-Up (Lunge style),Kettlebells,intermediate,strength,Shoulders,Core | Hamstrings | Quads | Triceps,exercise-images/Kettlebell_Turkish_Get-Up_Lunge_style/0.webp | exercise-images/Kettlebell_Turkish_Get-Up_Lunge_style/1.webp
+db-Kettlebell_Turkish_Get-Up_Squat_style,Kettlebell Turkish Get-Up (Squat style),Kettlebells,intermediate,strength,Shoulders,Core | Calves | Hamstrings | Quads | Triceps,exercise-images/Kettlebell_Turkish_Get-Up_Squat_style/0.webp | exercise-images/Kettlebell_Turkish_Get-Up_Squat_style/1.webp
+db-Kettlebell_Windmill,Kettlebell Windmill,Kettlebells,intermediate,strength,Core,Glutes | Hamstrings | Shoulders | Triceps,exercise-images/Kettlebell_Windmill/0.webp | exercise-images/Kettlebell_Windmill/1.webp
+db-Kipping_Muscle_Up,Kipping Muscle Up,Other,intermediate,strength,Back,Core | Biceps | Forearms | Back | Shoulders | Triceps,exercise-images/Kipping_Muscle_Up/0.webp | exercise-images/Kipping_Muscle_Up/1.webp
+db-Knee_Across_The_Body,Knee Across The Body,Other,beginner,stretching,Glutes,Abductors | Back,exercise-images/Knee_Across_The_Body/0.webp | exercise-images/Knee_Across_The_Body/1.webp
+db-Knee_Circles,Knee Circles,Bodyweight,beginner,stretching,Calves,Hamstrings | Quads,exercise-images/Knee_Circles/0.webp | exercise-images/Knee_Circles/1.webp
+db-Knee_Hip_Raise_On_Parallel_Bars,Knee/Hip Raise On Parallel Bars,Other,beginner,strength,Core,,exercise-images/Knee_Hip_Raise_On_Parallel_Bars/0.webp | exercise-images/Knee_Hip_Raise_On_Parallel_Bars/1.webp
+db-Knee_Tuck_Jump,Knee Tuck Jump,Bodyweight,beginner,plyometrics,Hamstrings,Abductors | Adductors | Calves | Glutes | Quads,exercise-images/Knee_Tuck_Jump/0.webp | exercise-images/Knee_Tuck_Jump/1.webp
+db-Kneeling_Arm_Drill,Kneeling Arm Drill,Other,beginner,plyometrics,Shoulders,Core,exercise-images/Kneeling_Arm_Drill/0.webp | exercise-images/Kneeling_Arm_Drill/1.webp
+db-Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists,Kneeling Cable Crunch With Alternating Oblique Twists,Cable,beginner,strength,Core,,exercise-images/Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists/0.webp | exercise-images/Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists/1.webp
+db-Kneeling_Cable_Triceps_Extension,Kneeling Cable Triceps Extension,Cable,intermediate,strength,Triceps,,exercise-images/Kneeling_Cable_Triceps_Extension/0.webp | exercise-images/Kneeling_Cable_Triceps_Extension/1.webp
+db-Kneeling_Forearm_Stretch,Kneeling Forearm Stretch,Other,beginner,stretching,Forearms,,exercise-images/Kneeling_Forearm_Stretch/0.webp | exercise-images/Kneeling_Forearm_Stretch/1.webp
+db-Kneeling_High_Pulley_Row,Kneeling High Pulley Row,Cable,beginner,strength,Back,Biceps | Back,exercise-images/Kneeling_High_Pulley_Row/0.webp | exercise-images/Kneeling_High_Pulley_Row/1.webp
+db-Kneeling_Hip_Flexor,Kneeling Hip Flexor,Other,beginner,stretching,Quads,Quads,exercise-images/Kneeling_Hip_Flexor/0.webp | exercise-images/Kneeling_Hip_Flexor/1.webp
+db-Kneeling_Jump_Squat,Kneeling Jump Squat,Barbell,expert,olympic weightlifting,Glutes,Calves | Hamstrings | Quads,exercise-images/Kneeling_Jump_Squat/0.webp | exercise-images/Kneeling_Jump_Squat/1.webp
+db-Kneeling_Single-Arm_High_Pulley_Row,Kneeling Single-Arm High Pulley Row,Cable,beginner,strength,Back,Biceps | Back,exercise-images/Kneeling_Single-Arm_High_Pulley_Row/0.webp | exercise-images/Kneeling_Single-Arm_High_Pulley_Row/1.webp
+db-Kneeling_Squat,Kneeling Squat,Barbell,intermediate,powerlifting,Glutes,Core | Hamstrings | Back,exercise-images/Kneeling_Squat/0.webp | exercise-images/Kneeling_Squat/1.webp
+db-Landmine_180s,Landmine 180's,Barbell,beginner,strength,Core,Glutes | Back | Shoulders,exercise-images/Landmine_180s/0.webp | exercise-images/Landmine_180s/1.webp
+db-Landmine_Linear_Jammer,Landmine Linear Jammer,Barbell,intermediate,strength,Shoulders,Core | Calves | Chest | Hamstrings | Quads | Triceps,exercise-images/Landmine_Linear_Jammer/0.webp | exercise-images/Landmine_Linear_Jammer/1.webp
+db-Lateral_Bound,Lateral Bound,Bodyweight,beginner,plyometrics,Adductors,Abductors | Calves | Glutes | Hamstrings | Quads,exercise-images/Lateral_Bound/0.webp | exercise-images/Lateral_Bound/1.webp
+db-Lateral_Box_Jump,Lateral Box Jump,Other,beginner,plyometrics,Adductors,Abductors | Calves | Glutes | Hamstrings | Quads,exercise-images/Lateral_Box_Jump/0.webp | exercise-images/Lateral_Box_Jump/1.webp
+db-Lateral_Cone_Hops,Lateral Cone Hops,Other,beginner,plyometrics,Adductors,Abductors | Calves | Glutes | Hamstrings | Quads,exercise-images/Lateral_Cone_Hops/0.webp | exercise-images/Lateral_Cone_Hops/1.webp
+db-Lateral_Raise_-_With_Bands,Lateral Raise - With Bands,Resistance band,beginner,strength,Shoulders,,exercise-images/Lateral_Raise_-_With_Bands/0.webp | exercise-images/Lateral_Raise_-_With_Bands/1.webp
+db-Latissimus_Dorsi-SMR,Latissimus Dorsi-SMR,Foam roller,beginner,stretching,Back,,exercise-images/Latissimus_Dorsi-SMR/0.webp | exercise-images/Latissimus_Dorsi-SMR/1.webp
+db-Leg-Over_Floor_Press,Leg-Over Floor Press,Kettlebells,intermediate,strength,Chest,Shoulders | Triceps,exercise-images/Leg-Over_Floor_Press/0.webp | exercise-images/Leg-Over_Floor_Press/1.webp
+db-Leg-Up_Hamstring_Stretch,Leg-Up Hamstring Stretch,Other,beginner,stretching,Hamstrings,,exercise-images/Leg-Up_Hamstring_Stretch/0.webp | exercise-images/Leg-Up_Hamstring_Stretch/1.webp
+db-Leg_Extensions,Leg Extensions,Machine,beginner,strength,Quads,,exercise-images/Leg_Extensions/0.webp | exercise-images/Leg_Extensions/1.webp
+db-Leg_Lift,Leg Lift,Bodyweight,beginner,strength,Glutes,Hamstrings,exercise-images/Leg_Lift/0.webp | exercise-images/Leg_Lift/1.webp
+db-Leg_Press,Leg Press,Machine,beginner,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Leg_Press/0.webp | exercise-images/Leg_Press/1.webp
+db-Leg_Pull-In,Leg Pull-In,Bodyweight,beginner,strength,Core,,exercise-images/Leg_Pull-In/0.webp | exercise-images/Leg_Pull-In/1.webp
+db-Leverage_Chest_Press,Leverage Chest Press,Machine,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Leverage_Chest_Press/0.webp | exercise-images/Leverage_Chest_Press/1.webp
+db-Leverage_Deadlift,Leverage Deadlift,Machine,beginner,strength,Quads,Glutes | Hamstrings,exercise-images/Leverage_Deadlift/0.webp | exercise-images/Leverage_Deadlift/1.webp
+db-Leverage_Decline_Chest_Press,Leverage Decline Chest Press,Machine,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Leverage_Decline_Chest_Press/0.webp | exercise-images/Leverage_Decline_Chest_Press/1.webp
+db-Leverage_High_Row,Leverage High Row,Machine,beginner,strength,Back,Back,exercise-images/Leverage_High_Row/0.webp | exercise-images/Leverage_High_Row/1.webp
+db-Leverage_Incline_Chest_Press,Leverage Incline Chest Press,Machine,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Leverage_Incline_Chest_Press/0.webp | exercise-images/Leverage_Incline_Chest_Press/1.webp
+db-Leverage_Iso_Row,Leverage Iso Row,Machine,beginner,strength,Back,Biceps | Back,exercise-images/Leverage_Iso_Row/0.webp | exercise-images/Leverage_Iso_Row/1.webp
+db-Leverage_Shoulder_Press,Leverage Shoulder Press,Machine,beginner,strength,Shoulders,Triceps,exercise-images/Leverage_Shoulder_Press/0.webp | exercise-images/Leverage_Shoulder_Press/1.webp
+db-Leverage_Shrug,Leverage Shrug,Machine,beginner,strength,Back,Forearms,exercise-images/Leverage_Shrug/0.webp | exercise-images/Leverage_Shrug/1.webp
+db-Linear_3-Part_Start_Technique,Linear 3-Part Start Technique,Other,beginner,plyometrics,Hamstrings,Calves | Quads,exercise-images/Linear_3-Part_Start_Technique/0.webp | exercise-images/Linear_3-Part_Start_Technique/1.webp
+db-Linear_Acceleration_Wall_Drill,Linear Acceleration Wall Drill,Other,beginner,plyometrics,Hamstrings,Calves | Glutes | Quads,exercise-images/Linear_Acceleration_Wall_Drill/0.webp | exercise-images/Linear_Acceleration_Wall_Drill/1.webp
+db-Linear_Depth_Jump,Linear Depth Jump,Other,intermediate,plyometrics,Quads,Calves | Glutes | Hamstrings,exercise-images/Linear_Depth_Jump/0.webp | exercise-images/Linear_Depth_Jump/1.webp
+db-Log_Lift,Log Lift,Other,intermediate,strongman,Shoulders,Core | Chest | Glutes | Hamstrings | Back | Quads | Triceps,exercise-images/Log_Lift/0.webp | exercise-images/Log_Lift/1.webp
+db-London_Bridges,London Bridges,Other,intermediate,strength,Back,Biceps | Forearms | Back,exercise-images/London_Bridges/0.webp | exercise-images/London_Bridges/1.webp
+db-Looking_At_Ceiling,Looking At Ceiling,Other,beginner,stretching,Quads,,exercise-images/Looking_At_Ceiling/0.webp | exercise-images/Looking_At_Ceiling/1.webp
+db-Low_Cable_Crossover,Low Cable Crossover,Cable,beginner,strength,Chest,Shoulders,exercise-images/Low_Cable_Crossover/0.webp | exercise-images/Low_Cable_Crossover/1.webp
+db-Low_Cable_Triceps_Extension,Low Cable Triceps Extension,Cable,beginner,strength,Triceps,,exercise-images/Low_Cable_Triceps_Extension/0.webp | exercise-images/Low_Cable_Triceps_Extension/1.webp
+db-Low_Pulley_Row_To_Neck,Low Pulley Row To Neck,Cable,beginner,strength,Shoulders,Biceps | Back,exercise-images/Low_Pulley_Row_To_Neck/0.webp | exercise-images/Low_Pulley_Row_To_Neck/1.webp
+db-Lower_Back-SMR,Lower Back-SMR,Foam roller,beginner,stretching,Back,,exercise-images/Lower_Back-SMR/0.webp | exercise-images/Lower_Back-SMR/1.webp
+db-Lower_Back_Curl,Lower Back Curl,Bodyweight,beginner,stretching,Core,,exercise-images/Lower_Back_Curl/0.webp | exercise-images/Lower_Back_Curl/1.webp
+db-Lunge_Pass_Through,Lunge Pass Through,Kettlebells,intermediate,strength,Hamstrings,Calves | Glutes | Quads,exercise-images/Lunge_Pass_Through/0.webp | exercise-images/Lunge_Pass_Through/1.webp
+db-Lunge_Sprint,Lunge Sprint,Machine,intermediate,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Lunge_Sprint/0.webp | exercise-images/Lunge_Sprint/1.webp
+db-Lying_Bent_Leg_Groin,Lying Bent Leg Groin,Other,expert,stretching,Adductors,,exercise-images/Lying_Bent_Leg_Groin/0.webp | exercise-images/Lying_Bent_Leg_Groin/1.webp
+db-Lying_Cable_Curl,Lying Cable Curl,Cable,intermediate,strength,Biceps,,exercise-images/Lying_Cable_Curl/0.webp | exercise-images/Lying_Cable_Curl/1.webp
+db-Lying_Cambered_Barbell_Row,Lying Cambered Barbell Row,Barbell,beginner,strength,Back,Biceps | Back,exercise-images/Lying_Cambered_Barbell_Row/0.webp | exercise-images/Lying_Cambered_Barbell_Row/1.webp
+db-Lying_Close-Grip_Bar_Curl_On_High_Pulley,Lying Close-Grip Bar Curl On High Pulley,Cable,beginner,strength,Biceps,,exercise-images/Lying_Close-Grip_Bar_Curl_On_High_Pulley/0.webp | exercise-images/Lying_Close-Grip_Bar_Curl_On_High_Pulley/1.webp
+db-Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head,Lying Close-Grip Barbell Triceps Extension Behind The Head,Barbell,intermediate,strength,Triceps,,exercise-images/Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head/0.webp | exercise-images/Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head/1.webp
+db-Lying_Close-Grip_Barbell_Triceps_Press_To_Chin,Lying Close-Grip Barbell Triceps Press To Chin,EZ bar,intermediate,strength,Triceps,,exercise-images/Lying_Close-Grip_Barbell_Triceps_Press_To_Chin/0.webp | exercise-images/Lying_Close-Grip_Barbell_Triceps_Press_To_Chin/1.webp
+db-Lying_Crossover,Lying Crossover,Bodyweight,expert,stretching,Abductors,,exercise-images/Lying_Crossover/0.webp | exercise-images/Lying_Crossover/1.webp
+db-Lying_Dumbbell_Tricep_Extension,Lying Dumbbell Tricep Extension,Dumbbells,intermediate,strength,Triceps,Chest | Shoulders,exercise-images/Lying_Dumbbell_Tricep_Extension/0.webp | exercise-images/Lying_Dumbbell_Tricep_Extension/1.webp
+db-Lying_Face_Down_Plate_Neck_Resistance,Lying Face Down Plate Neck Resistance,Other,intermediate,strength,Neck,,exercise-images/Lying_Face_Down_Plate_Neck_Resistance/0.webp | exercise-images/Lying_Face_Down_Plate_Neck_Resistance/1.webp
+db-Lying_Face_Up_Plate_Neck_Resistance,Lying Face Up Plate Neck Resistance,Other,intermediate,strength,Neck,,exercise-images/Lying_Face_Up_Plate_Neck_Resistance/0.webp | exercise-images/Lying_Face_Up_Plate_Neck_Resistance/1.webp
+db-Lying_Glute,Lying Glute,Bodyweight,expert,stretching,Glutes,Abductors,exercise-images/Lying_Glute/0.webp | exercise-images/Lying_Glute/1.webp
+db-Lying_Hamstring,Lying Hamstring,Other,expert,stretching,Hamstrings,Calves,exercise-images/Lying_Hamstring/0.webp | exercise-images/Lying_Hamstring/1.webp
+db-Lying_High_Bench_Barbell_Curl,Lying High Bench Barbell Curl,Barbell,intermediate,strength,Biceps,,exercise-images/Lying_High_Bench_Barbell_Curl/0.webp | exercise-images/Lying_High_Bench_Barbell_Curl/1.webp
+db-Lying_Leg_Curls,Lying Leg Curls,Machine,beginner,strength,Hamstrings,,exercise-images/Lying_Leg_Curls/0.webp | exercise-images/Lying_Leg_Curls/1.webp
+db-Lying_Machine_Squat,Lying Machine Squat,Machine,intermediate,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Lying_Machine_Squat/0.webp | exercise-images/Lying_Machine_Squat/1.webp
+db-Lying_One-Arm_Lateral_Raise,Lying One-Arm Lateral Raise,Dumbbells,intermediate,strength,Shoulders,,exercise-images/Lying_One-Arm_Lateral_Raise/0.webp | exercise-images/Lying_One-Arm_Lateral_Raise/1.webp
+db-Lying_Prone_Quadriceps,Lying Prone Quadriceps,Bodyweight,expert,stretching,Quads,,exercise-images/Lying_Prone_Quadriceps/0.webp | exercise-images/Lying_Prone_Quadriceps/1.webp
+db-Lying_Rear_Delt_Raise,Lying Rear Delt Raise,Dumbbells,intermediate,strength,Shoulders,,exercise-images/Lying_Rear_Delt_Raise/0.webp | exercise-images/Lying_Rear_Delt_Raise/1.webp
+db-Lying_Supine_Dumbbell_Curl,Lying Supine Dumbbell Curl,Dumbbells,beginner,strength,Biceps,,exercise-images/Lying_Supine_Dumbbell_Curl/0.webp | exercise-images/Lying_Supine_Dumbbell_Curl/1.webp
+db-Lying_T-Bar_Row,Lying T-Bar Row,Machine,intermediate,strength,Back,Biceps | Back,exercise-images/Lying_T-Bar_Row/0.webp | exercise-images/Lying_T-Bar_Row/1.webp
+db-Lying_Triceps_Press,Lying Triceps Press,EZ bar,intermediate,strength,Triceps,,exercise-images/Lying_Triceps_Press/0.webp | exercise-images/Lying_Triceps_Press/1.webp
+db-Machine_Bench_Press,Machine Bench Press,Machine,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Machine_Bench_Press/0.webp | exercise-images/Machine_Bench_Press/1.webp
+db-Machine_Bicep_Curl,Machine Bicep Curl,Machine,beginner,strength,Biceps,,exercise-images/Machine_Bicep_Curl/0.webp | exercise-images/Machine_Bicep_Curl/1.webp
+db-Machine_Preacher_Curls,Machine Preacher Curls,Machine,beginner,strength,Biceps,,exercise-images/Machine_Preacher_Curls/0.webp | exercise-images/Machine_Preacher_Curls/1.webp
+db-Machine_Shoulder_Military_Press,Machine Shoulder (Military) Press,Machine,beginner,strength,Shoulders,Triceps,exercise-images/Machine_Shoulder_Military_Press/0.webp | exercise-images/Machine_Shoulder_Military_Press/1.webp
+db-Machine_Triceps_Extension,Machine Triceps Extension,Machine,beginner,strength,Triceps,,exercise-images/Machine_Triceps_Extension/0.webp | exercise-images/Machine_Triceps_Extension/1.webp
+db-Medicine_Ball_Chest_Pass,Medicine Ball Chest Pass,Medicine ball,beginner,plyometrics,Chest,Shoulders | Triceps,exercise-images/Medicine_Ball_Chest_Pass/0.webp | exercise-images/Medicine_Ball_Chest_Pass/1.webp
+db-Medicine_Ball_Full_Twist,Medicine Ball Full Twist,Medicine ball,beginner,plyometrics,Core,Shoulders,exercise-images/Medicine_Ball_Full_Twist/0.webp | exercise-images/Medicine_Ball_Full_Twist/1.webp
+db-Medicine_Ball_Scoop_Throw,Medicine Ball Scoop Throw,Medicine ball,beginner,plyometrics,Shoulders,Core | Hamstrings | Quads,exercise-images/Medicine_Ball_Scoop_Throw/0.webp | exercise-images/Medicine_Ball_Scoop_Throw/1.webp
+db-Middle_Back_Shrug,Middle Back Shrug,Dumbbells,intermediate,strength,Back,,exercise-images/Middle_Back_Shrug/0.webp | exercise-images/Middle_Back_Shrug/1.webp
+db-Middle_Back_Stretch,Middle Back Stretch,Other,beginner,stretching,Back,Core | Back,exercise-images/Middle_Back_Stretch/0.webp | exercise-images/Middle_Back_Stretch/1.webp
+db-Mixed_Grip_Chin,Mixed Grip Chin,Other,expert,strength,Back,Biceps | Back,exercise-images/Mixed_Grip_Chin/0.webp | exercise-images/Mixed_Grip_Chin/1.webp
+db-Monster_Walk,Monster Walk,Resistance band,beginner,strength,Abductors,,exercise-images/Monster_Walk/0.webp | exercise-images/Monster_Walk/1.webp
+db-Mountain_Climbers,Mountain Climbers,Other,beginner,plyometrics,Quads,Chest | Hamstrings | Shoulders,exercise-images/Mountain_Climbers/0.webp | exercise-images/Mountain_Climbers/1.webp
+db-Moving_Claw_Series,Moving Claw Series,Other,beginner,plyometrics,Hamstrings,Calves | Quads,exercise-images/Moving_Claw_Series/0.webp | exercise-images/Moving_Claw_Series/1.webp
+db-Muscle_Snatch,Muscle Snatch,Barbell,intermediate,olympic weightlifting,Hamstrings,Glutes | Back | Quads | Shoulders | Triceps,exercise-images/Muscle_Snatch/0.webp | exercise-images/Muscle_Snatch/1.webp
+db-Muscle_Up,Muscle Up,Other,intermediate,strength,Back,Core | Biceps | Forearms | Back | Shoulders | Triceps,exercise-images/Muscle_Up/0.webp | exercise-images/Muscle_Up/1.webp
+db-Narrow_Stance_Hack_Squats,Narrow Stance Hack Squats,Machine,intermediate,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Narrow_Stance_Hack_Squats/0.webp | exercise-images/Narrow_Stance_Hack_Squats/1.webp
+db-Narrow_Stance_Leg_Press,Narrow Stance Leg Press,Machine,intermediate,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Narrow_Stance_Leg_Press/0.webp | exercise-images/Narrow_Stance_Leg_Press/1.webp
+db-Narrow_Stance_Squats,Narrow Stance Squats,Barbell,intermediate,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Narrow_Stance_Squats/0.webp | exercise-images/Narrow_Stance_Squats/1.webp
+db-Natural_Glute_Ham_Raise,Natural Glute Ham Raise,Bodyweight,intermediate,strength,Hamstrings,Calves | Glutes | Back,exercise-images/Natural_Glute_Ham_Raise/0.webp | exercise-images/Natural_Glute_Ham_Raise/1.webp
+db-Neck-SMR,Neck-SMR,Other,intermediate,stretching,Neck,,exercise-images/Neck-SMR/0.webp | exercise-images/Neck-SMR/1.webp
+db-Neck_Press,Neck Press,Barbell,intermediate,strength,Chest,Shoulders | Triceps,exercise-images/Neck_Press/0.webp | exercise-images/Neck_Press/1.webp
+db-Oblique_Crunches,Oblique Crunches,Bodyweight,beginner,strength,Core,,exercise-images/Oblique_Crunches/0.webp | exercise-images/Oblique_Crunches/1.webp
+db-Oblique_Crunches_-_On_The_Floor,Oblique Crunches - On The Floor,Bodyweight,beginner,strength,Core,,exercise-images/Oblique_Crunches_-_On_The_Floor/0.webp | exercise-images/Oblique_Crunches_-_On_The_Floor/1.webp
+db-Olympic_Squat,Olympic Squat,Barbell,intermediate,olympic weightlifting,Quads,Calves | Glutes | Hamstrings,exercise-images/Olympic_Squat/0.webp | exercise-images/Olympic_Squat/1.webp
+db-On-Your-Back_Quad_Stretch,On-Your-Back Quad Stretch,Other,beginner,stretching,Quads,,exercise-images/On-Your-Back_Quad_Stretch/0.webp | exercise-images/On-Your-Back_Quad_Stretch/1.webp
+db-On_Your_Side_Quad_Stretch,On Your Side Quad Stretch,Other,beginner,stretching,Quads,,exercise-images/On_Your_Side_Quad_Stretch/0.webp | exercise-images/On_Your_Side_Quad_Stretch/1.webp
+db-One-Arm_Dumbbell_Row,One-Arm Dumbbell Row,Dumbbells,beginner,strength,Back,Biceps | Back | Shoulders,exercise-images/One-Arm_Dumbbell_Row/0.webp | exercise-images/One-Arm_Dumbbell_Row/1.webp
+db-One-Arm_Flat_Bench_Dumbbell_Flye,One-Arm Flat Bench Dumbbell Flye,Dumbbells,beginner,strength,Chest,,exercise-images/One-Arm_Flat_Bench_Dumbbell_Flye/0.webp | exercise-images/One-Arm_Flat_Bench_Dumbbell_Flye/1.webp
+db-One-Arm_High-Pulley_Cable_Side_Bends,One-Arm High-Pulley Cable Side Bends,Cable,beginner,strength,Core,,exercise-images/One-Arm_High-Pulley_Cable_Side_Bends/0.webp | exercise-images/One-Arm_High-Pulley_Cable_Side_Bends/1.webp
+db-One-Arm_Incline_Lateral_Raise,One-Arm Incline Lateral Raise,Dumbbells,beginner,strength,Shoulders,,exercise-images/One-Arm_Incline_Lateral_Raise/0.webp | exercise-images/One-Arm_Incline_Lateral_Raise/1.webp
+db-One-Arm_Kettlebell_Clean,One-Arm Kettlebell Clean,Kettlebells,intermediate,strength,Hamstrings,Glutes | Back | Shoulders,exercise-images/One-Arm_Kettlebell_Clean/0.webp | exercise-images/One-Arm_Kettlebell_Clean/1.webp
+db-One-Arm_Kettlebell_Clean_and_Jerk,One-Arm Kettlebell Clean and Jerk,Kettlebells,intermediate,strength,Shoulders,,exercise-images/One-Arm_Kettlebell_Clean_and_Jerk/0.webp | exercise-images/One-Arm_Kettlebell_Clean_and_Jerk/1.webp
+db-One-Arm_Kettlebell_Floor_Press,One-Arm Kettlebell Floor Press,Kettlebells,intermediate,strength,Chest,Triceps,exercise-images/One-Arm_Kettlebell_Floor_Press/0.webp | exercise-images/One-Arm_Kettlebell_Floor_Press/1.webp
+db-One-Arm_Kettlebell_Jerk,One-Arm Kettlebell Jerk,Kettlebells,intermediate,strength,Shoulders,Calves | Quads | Triceps,exercise-images/One-Arm_Kettlebell_Jerk/0.webp | exercise-images/One-Arm_Kettlebell_Jerk/1.webp
+db-One-Arm_Kettlebell_Military_Press_To_The_Side,One-Arm Kettlebell Military Press To The Side,Kettlebells,intermediate,strength,Shoulders,Triceps,exercise-images/One-Arm_Kettlebell_Military_Press_To_The_Side/0.webp | exercise-images/One-Arm_Kettlebell_Military_Press_To_The_Side/1.webp
+db-One-Arm_Kettlebell_Para_Press,One-Arm Kettlebell Para Press,Kettlebells,intermediate,strength,Shoulders,Triceps,exercise-images/One-Arm_Kettlebell_Para_Press/0.webp | exercise-images/One-Arm_Kettlebell_Para_Press/1.webp
+db-One-Arm_Kettlebell_Push_Press,One-Arm Kettlebell Push Press,Kettlebells,intermediate,strength,Shoulders,Calves | Quads | Triceps,exercise-images/One-Arm_Kettlebell_Push_Press/0.webp | exercise-images/One-Arm_Kettlebell_Push_Press/1.webp
+db-One-Arm_Kettlebell_Row,One-Arm Kettlebell Row,Kettlebells,intermediate,strength,Back,Biceps | Back,exercise-images/One-Arm_Kettlebell_Row/0.webp | exercise-images/One-Arm_Kettlebell_Row/1.webp
+db-One-Arm_Kettlebell_Snatch,One-Arm Kettlebell Snatch,Kettlebells,expert,strength,Shoulders,Calves | Glutes | Hamstrings | Back | Triceps,exercise-images/One-Arm_Kettlebell_Snatch/0.webp | exercise-images/One-Arm_Kettlebell_Snatch/1.webp
+db-One-Arm_Kettlebell_Split_Jerk,One-Arm Kettlebell Split Jerk,Kettlebells,intermediate,strength,Shoulders,Glutes | Hamstrings | Quads | Triceps,exercise-images/One-Arm_Kettlebell_Split_Jerk/0.webp | exercise-images/One-Arm_Kettlebell_Split_Jerk/1.webp
+db-One-Arm_Kettlebell_Split_Snatch,One-Arm Kettlebell Split Snatch,Kettlebells,expert,strength,Shoulders,Hamstrings | Quads,exercise-images/One-Arm_Kettlebell_Split_Snatch/0.webp | exercise-images/One-Arm_Kettlebell_Split_Snatch/1.webp
+db-One-Arm_Kettlebell_Swings,One-Arm Kettlebell Swings,Kettlebells,intermediate,strength,Hamstrings,Calves | Glutes | Back | Shoulders,exercise-images/One-Arm_Kettlebell_Swings/0.webp | exercise-images/One-Arm_Kettlebell_Swings/1.webp
+db-One-Arm_Long_Bar_Row,One-Arm Long Bar Row,Barbell,beginner,strength,Back,Biceps | Back,exercise-images/One-Arm_Long_Bar_Row/0.webp | exercise-images/One-Arm_Long_Bar_Row/1.webp
+db-One-Arm_Medicine_Ball_Slam,One-Arm Medicine Ball Slam,Medicine ball,beginner,strength,Core,Back | Shoulders,exercise-images/One-Arm_Medicine_Ball_Slam/0.webp | exercise-images/One-Arm_Medicine_Ball_Slam/1.webp
+db-One-Arm_Open_Palm_Kettlebell_Clean,One-Arm Open Palm Kettlebell Clean,Kettlebells,intermediate,strength,Hamstrings,Forearms | Glutes | Back | Quads | Shoulders,exercise-images/One-Arm_Open_Palm_Kettlebell_Clean/0.webp | exercise-images/One-Arm_Open_Palm_Kettlebell_Clean/1.webp
+db-One-Arm_Overhead_Kettlebell_Squats,One-Arm Overhead Kettlebell Squats,Kettlebells,expert,strength,Quads,Calves | Glutes | Hamstrings | Shoulders,exercise-images/One-Arm_Overhead_Kettlebell_Squats/0.webp | exercise-images/One-Arm_Overhead_Kettlebell_Squats/1.webp
+db-One-Arm_Side_Deadlift,One-Arm Side Deadlift,Barbell,expert,strength,Quads,Core | Calves | Glutes | Hamstrings | Back,exercise-images/One-Arm_Side_Deadlift/0.webp | exercise-images/One-Arm_Side_Deadlift/1.webp
+db-One-Arm_Side_Laterals,One-Arm Side Laterals,Dumbbells,beginner,strength,Shoulders,,exercise-images/One-Arm_Side_Laterals/0.webp | exercise-images/One-Arm_Side_Laterals/1.webp
+db-One-Legged_Cable_Kickback,One-Legged Cable Kickback,Cable,intermediate,strength,Glutes,Hamstrings,exercise-images/One-Legged_Cable_Kickback/0.webp | exercise-images/One-Legged_Cable_Kickback/1.webp
+db-One_Arm_Against_Wall,One Arm Against Wall,Other,beginner,stretching,Back,,exercise-images/One_Arm_Against_Wall/0.webp | exercise-images/One_Arm_Against_Wall/1.webp
+db-One_Arm_Chin-Up,One Arm Chin-Up,Other,expert,strength,Back,Biceps | Forearms | Back,exercise-images/One_Arm_Chin-Up/0.webp | exercise-images/One_Arm_Chin-Up/1.webp
+db-One_Arm_Dumbbell_Bench_Press,One Arm Dumbbell Bench Press,Dumbbells,beginner,strength,Chest,Shoulders | Triceps,exercise-images/One_Arm_Dumbbell_Bench_Press/0.webp | exercise-images/One_Arm_Dumbbell_Bench_Press/1.webp
+db-One_Arm_Dumbbell_Preacher_Curl,One Arm Dumbbell Preacher Curl,Dumbbells,beginner,strength,Biceps,,exercise-images/One_Arm_Dumbbell_Preacher_Curl/0.webp | exercise-images/One_Arm_Dumbbell_Preacher_Curl/1.webp
+db-One_Arm_Floor_Press,One Arm Floor Press,Barbell,intermediate,strength,Triceps,Chest | Shoulders,exercise-images/One_Arm_Floor_Press/0.webp | exercise-images/One_Arm_Floor_Press/1.webp
+db-One_Arm_Lat_Pulldown,One Arm Lat Pulldown,Cable,beginner,strength,Back,Biceps | Back,exercise-images/One_Arm_Lat_Pulldown/0.webp | exercise-images/One_Arm_Lat_Pulldown/1.webp
+db-One_Arm_Pronated_Dumbbell_Triceps_Extension,One Arm Pronated Dumbbell Triceps Extension,Dumbbells,beginner,strength,Triceps,,exercise-images/One_Arm_Pronated_Dumbbell_Triceps_Extension/0.webp | exercise-images/One_Arm_Pronated_Dumbbell_Triceps_Extension/1.webp
+db-One_Arm_Supinated_Dumbbell_Triceps_Extension,One Arm Supinated Dumbbell Triceps Extension,Dumbbells,beginner,strength,Triceps,,exercise-images/One_Arm_Supinated_Dumbbell_Triceps_Extension/0.webp | exercise-images/One_Arm_Supinated_Dumbbell_Triceps_Extension/1.webp
+db-One_Half_Locust,One Half Locust,Other,beginner,stretching,Quads,Core | Biceps | Chest,exercise-images/One_Half_Locust/0.webp | exercise-images/One_Half_Locust/1.webp
+db-One_Handed_Hang,One Handed Hang,Other,beginner,stretching,Back,Biceps,exercise-images/One_Handed_Hang/0.webp | exercise-images/One_Handed_Hang/1.webp
+db-One_Knee_To_Chest,One Knee To Chest,Other,beginner,stretching,Glutes,Hamstrings | Back,exercise-images/One_Knee_To_Chest/0.webp | exercise-images/One_Knee_To_Chest/1.webp
+db-One_Leg_Barbell_Squat,One Leg Barbell Squat,Barbell,expert,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/One_Leg_Barbell_Squat/0.webp | exercise-images/One_Leg_Barbell_Squat/1.webp
+db-Open_Palm_Kettlebell_Clean,Open Palm Kettlebell Clean,Kettlebells,expert,strength,Hamstrings,Glutes | Back | Quads | Shoulders,exercise-images/Open_Palm_Kettlebell_Clean/0.webp | exercise-images/Open_Palm_Kettlebell_Clean/1.webp
+db-Otis-Up,Otis-Up,Other,beginner,strength,Core,Chest | Shoulders | Triceps,exercise-images/Otis-Up/0.webp | exercise-images/Otis-Up/1.webp
+db-Overhead_Cable_Curl,Overhead Cable Curl,Cable,intermediate,strength,Biceps,,exercise-images/Overhead_Cable_Curl/0.webp | exercise-images/Overhead_Cable_Curl/1.webp
+db-Overhead_Lat,Overhead Lat,Other,expert,stretching,Back,Triceps,exercise-images/Overhead_Lat/0.webp | exercise-images/Overhead_Lat/1.webp
+db-Overhead_Slam,Overhead Slam,Medicine ball,beginner,plyometrics,Back,,exercise-images/Overhead_Slam/0.webp | exercise-images/Overhead_Slam/1.webp
+db-Overhead_Squat,Overhead Squat,Barbell,expert,olympic weightlifting,Quads,Core | Calves | Glutes | Hamstrings | Back | Shoulders | Triceps,exercise-images/Overhead_Squat/0.webp | exercise-images/Overhead_Squat/1.webp
+db-Overhead_Stretch,Overhead Stretch,Other,beginner,stretching,Core,Chest | Forearms | Back | Triceps,exercise-images/Overhead_Stretch/0.webp | exercise-images/Overhead_Stretch/1.webp
+db-Overhead_Triceps,Overhead Triceps,Bodyweight,expert,stretching,Triceps,Back,exercise-images/Overhead_Triceps/0.webp | exercise-images/Overhead_Triceps/1.webp
+db-Pallof_Press,Pallof Press,Cable,beginner,strength,Core,Chest | Shoulders | Triceps,exercise-images/Pallof_Press/0.webp | exercise-images/Pallof_Press/1.webp
+db-Pallof_Press_With_Rotation,Pallof Press With Rotation,Cable,beginner,strength,Core,Chest | Shoulders | Triceps,exercise-images/Pallof_Press_With_Rotation/0.webp | exercise-images/Pallof_Press_With_Rotation/1.webp
+db-Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench,Palms-Down Dumbbell Wrist Curl Over A Bench,Dumbbells,beginner,strength,Forearms,,exercise-images/Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench/0.webp | exercise-images/Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench/1.webp
+db-Palms-Down_Wrist_Curl_Over_A_Bench,Palms-Down Wrist Curl Over A Bench,Barbell,beginner,strength,Forearms,,exercise-images/Palms-Down_Wrist_Curl_Over_A_Bench/0.webp | exercise-images/Palms-Down_Wrist_Curl_Over_A_Bench/1.webp
+db-Palms-Up_Barbell_Wrist_Curl_Over_A_Bench,Palms-Up Barbell Wrist Curl Over A Bench,Barbell,beginner,strength,Forearms,,exercise-images/Palms-Up_Barbell_Wrist_Curl_Over_A_Bench/0.webp | exercise-images/Palms-Up_Barbell_Wrist_Curl_Over_A_Bench/1.webp
+db-Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench,Palms-Up Dumbbell Wrist Curl Over A Bench,Dumbbells,beginner,strength,Forearms,,exercise-images/Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench/0.webp | exercise-images/Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench/1.webp
+db-Parallel_Bar_Dip,Parallel Bar Dip,Other,beginner,strength,Triceps,Chest | Shoulders,exercise-images/Parallel_Bar_Dip/0.webp | exercise-images/Parallel_Bar_Dip/1.webp
+db-Pelvic_Tilt_Into_Bridge,Pelvic Tilt Into Bridge,Other,intermediate,stretching,Back,,exercise-images/Pelvic_Tilt_Into_Bridge/0.webp | exercise-images/Pelvic_Tilt_Into_Bridge/1.webp
+db-Peroneals-SMR,Peroneals-SMR,Foam roller,intermediate,stretching,Calves,,exercise-images/Peroneals-SMR/0.webp | exercise-images/Peroneals-SMR/1.webp
+db-Peroneals_Stretch,Peroneals Stretch,Other,intermediate,stretching,Calves,,exercise-images/Peroneals_Stretch/0.webp | exercise-images/Peroneals_Stretch/1.webp
+db-Physioball_Hip_Bridge,Physioball Hip Bridge,Exercise ball,beginner,strength,Glutes,Hamstrings,exercise-images/Physioball_Hip_Bridge/0.webp | exercise-images/Physioball_Hip_Bridge/1.webp
+db-Pin_Presses,Pin Presses,Barbell,intermediate,powerlifting,Triceps,Chest | Forearms | Back | Shoulders,exercise-images/Pin_Presses/0.webp | exercise-images/Pin_Presses/1.webp
+db-Piriformis-SMR,Piriformis-SMR,Foam roller,intermediate,stretching,Glutes,,exercise-images/Piriformis-SMR/0.webp | exercise-images/Piriformis-SMR/1.webp
+db-Plank,Plank,Bodyweight,beginner,strength,Core,,exercise-images/Plank/0.webp | exercise-images/Plank/1.webp
+db-Plate_Pinch,Plate Pinch,Other,intermediate,strength,Forearms,,exercise-images/Plate_Pinch/0.webp | exercise-images/Plate_Pinch/1.webp
+db-Plate_Twist,Plate Twist,Other,intermediate,strength,Core,,exercise-images/Plate_Twist/0.webp | exercise-images/Plate_Twist/1.webp
+db-Platform_Hamstring_Slides,Platform Hamstring Slides,Other,beginner,strength,Hamstrings,Glutes,exercise-images/Platform_Hamstring_Slides/0.webp | exercise-images/Platform_Hamstring_Slides/1.webp
+db-Plie_Dumbbell_Squat,Plie Dumbbell Squat,Dumbbells,beginner,strength,Quads,Core | Calves | Glutes | Hamstrings,exercise-images/Plie_Dumbbell_Squat/0.webp | exercise-images/Plie_Dumbbell_Squat/1.webp
+db-Plyo_Kettlebell_Pushups,Plyo Kettlebell Pushups,Kettlebells,expert,strength,Chest,Shoulders | Triceps,exercise-images/Plyo_Kettlebell_Pushups/0.webp | exercise-images/Plyo_Kettlebell_Pushups/1.webp
+db-Plyo_Push-up,Plyo Push-up,Bodyweight,beginner,plyometrics,Chest,Shoulders | Triceps,exercise-images/Plyo_Push-up/0.webp | exercise-images/Plyo_Push-up/1.webp
+db-Posterior_Tibialis_Stretch,Posterior Tibialis Stretch,Other,intermediate,stretching,Calves,,exercise-images/Posterior_Tibialis_Stretch/0.webp | exercise-images/Posterior_Tibialis_Stretch/1.webp
+db-Power_Clean,Power Clean,Barbell,intermediate,strength,Hamstrings,Calves | Forearms | Glutes | Back | Quads | Shoulders | Triceps,exercise-images/Power_Clean/0.webp | exercise-images/Power_Clean/1.webp
+db-Power_Clean_from_Blocks,Power Clean from Blocks,Barbell,intermediate,olympic weightlifting,Hamstrings,Quads,exercise-images/Power_Clean_from_Blocks/0.webp | exercise-images/Power_Clean_from_Blocks/1.webp
+db-Power_Jerk,Power Jerk,Barbell,expert,olympic weightlifting,Quads,Core | Calves | Glutes | Hamstrings | Shoulders | Triceps,exercise-images/Power_Jerk/0.webp | exercise-images/Power_Jerk/1.webp
+db-Power_Partials,Power Partials,Dumbbells,beginner,strength,Shoulders,,exercise-images/Power_Partials/0.webp | exercise-images/Power_Partials/1.webp
+db-Power_Snatch,Power Snatch,Barbell,expert,olympic weightlifting,Hamstrings,Calves | Glutes | Back | Quads | Shoulders | Triceps,exercise-images/Power_Snatch/0.webp | exercise-images/Power_Snatch/1.webp
+db-Power_Snatch_from_Blocks,Power Snatch from Blocks,Barbell,intermediate,olympic weightlifting,Quads,Calves | Forearms | Glutes | Hamstrings | Back | Shoulders | Triceps,exercise-images/Power_Snatch_from_Blocks/0.webp | exercise-images/Power_Snatch_from_Blocks/1.webp
+db-Power_Stairs,Power Stairs,Other,intermediate,strongman,Hamstrings,Adductors | Calves | Glutes | Back | Quads | Shoulders,exercise-images/Power_Stairs/0.webp | exercise-images/Power_Stairs/1.webp
+db-Preacher_Curl,Preacher Curl,Barbell,beginner,strength,Biceps,,exercise-images/Preacher_Curl/0.webp | exercise-images/Preacher_Curl/1.webp
+db-Preacher_Hammer_Dumbbell_Curl,Preacher Hammer Dumbbell Curl,Dumbbells,beginner,strength,Biceps,Forearms,exercise-images/Preacher_Hammer_Dumbbell_Curl/0.webp | exercise-images/Preacher_Hammer_Dumbbell_Curl/1.webp
+db-Press_Sit-Up,Press Sit-Up,Barbell,expert,strength,Core,Chest | Shoulders | Triceps,exercise-images/Press_Sit-Up/0.webp | exercise-images/Press_Sit-Up/1.webp
+db-Prone_Manual_Hamstring,Prone Manual Hamstring,Other,beginner,strength,Hamstrings,,exercise-images/Prone_Manual_Hamstring/0.webp | exercise-images/Prone_Manual_Hamstring/1.webp
+db-Prowler_Sprint,Prowler Sprint,Other,beginner,cardio,Hamstrings,Calves | Chest | Glutes | Quads | Shoulders,exercise-images/Prowler_Sprint/0.webp | exercise-images/Prowler_Sprint/1.webp
+db-Pull_Through,Pull Through,Cable,beginner,strength,Glutes,Hamstrings | Back,exercise-images/Pull_Through/0.webp | exercise-images/Pull_Through/1.webp
+db-Pullups,Pullups,Bodyweight,beginner,strength,Back,Biceps | Back,exercise-images/Pullups/0.webp | exercise-images/Pullups/1.webp
+db-Push-Up_Wide,Push-Up Wide,Bodyweight,beginner,strength,Chest,Core | Shoulders | Triceps,exercise-images/Push-Up_Wide/0.webp | exercise-images/Push-Up_Wide/1.webp
+db-Push-Ups_-_Close_Triceps_Position,Push-Ups - Close Triceps Position,Bodyweight,intermediate,strength,Triceps,Chest | Shoulders,exercise-images/Push-Ups_-_Close_Triceps_Position/0.webp | exercise-images/Push-Ups_-_Close_Triceps_Position/1.webp
+db-Push-Ups_With_Feet_Elevated,Push-Ups With Feet Elevated,Bodyweight,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Push-Ups_With_Feet_Elevated/0.webp | exercise-images/Push-Ups_With_Feet_Elevated/1.webp
+db-Push-Ups_With_Feet_On_An_Exercise_Ball,Push-Ups With Feet On An Exercise Ball,Exercise ball,intermediate,strength,Chest,Shoulders | Triceps,exercise-images/Push-Ups_With_Feet_On_An_Exercise_Ball/0.webp | exercise-images/Push-Ups_With_Feet_On_An_Exercise_Ball/1.webp
+db-Push_Press,Push Press,Barbell,expert,olympic weightlifting,Shoulders,Quads | Triceps,exercise-images/Push_Press/0.webp | exercise-images/Push_Press/1.webp
+db-Push_Press_-_Behind_the_Neck,Push Press - Behind the Neck,Barbell,intermediate,olympic weightlifting,Shoulders,Calves | Quads | Triceps,exercise-images/Push_Press_-_Behind_the_Neck/0.webp | exercise-images/Push_Press_-_Behind_the_Neck/1.webp
+db-Push_Up_to_Side_Plank,Push Up to Side Plank,Bodyweight,beginner,strength,Chest,Core | Shoulders | Triceps,exercise-images/Push_Up_to_Side_Plank/0.webp | exercise-images/Push_Up_to_Side_Plank/1.webp
+db-Pushups,Pushups,Bodyweight,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Pushups/0.webp | exercise-images/Pushups/1.webp
+db-Pushups_Close_and_Wide_Hand_Positions,Pushups (Close and Wide Hand Positions),Bodyweight,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Pushups_Close_and_Wide_Hand_Positions/0.webp | exercise-images/Pushups_Close_and_Wide_Hand_Positions/1.webp
+db-Pyramid,Pyramid,Exercise ball,beginner,stretching,Back,Shoulders,exercise-images/Pyramid/0.webp | exercise-images/Pyramid/1.webp
+db-Quad_Stretch,Quad Stretch,Other,intermediate,stretching,Quads,,exercise-images/Quad_Stretch/0.webp | exercise-images/Quad_Stretch/1.webp
+db-Quadriceps-SMR,Quadriceps-SMR,Foam roller,intermediate,stretching,Quads,,exercise-images/Quadriceps-SMR/0.webp | exercise-images/Quadriceps-SMR/1.webp
+db-Quick_Leap,Quick Leap,Other,beginner,plyometrics,Quads,Calves | Hamstrings,exercise-images/Quick_Leap/0.webp | exercise-images/Quick_Leap/1.webp
+db-Rack_Delivery,Rack Delivery,Barbell,intermediate,olympic weightlifting,Shoulders,Forearms | Back,exercise-images/Rack_Delivery/0.webp | exercise-images/Rack_Delivery/1.webp
+db-Rack_Pull_with_Bands,Rack Pull with Bands,Barbell,intermediate,powerlifting,Back,Forearms | Glutes | Hamstrings | Quads | Back,exercise-images/Rack_Pull_with_Bands/0.webp | exercise-images/Rack_Pull_with_Bands/1.webp
+db-Rack_Pulls,Rack Pulls,Barbell,intermediate,powerlifting,Back,Forearms | Glutes | Hamstrings | Back,exercise-images/Rack_Pulls/0.webp | exercise-images/Rack_Pulls/1.webp
+db-Rear_Leg_Raises,Rear Leg Raises,Bodyweight,beginner,stretching,Quads,,exercise-images/Rear_Leg_Raises/0.webp | exercise-images/Rear_Leg_Raises/1.webp
+db-Recumbent_Bike,Recumbent Bike,Machine,beginner,cardio,Quads,Calves | Glutes | Hamstrings,exercise-images/Recumbent_Bike/0.webp | exercise-images/Recumbent_Bike/1.webp
+db-Return_Push_from_Stance,Return Push from Stance,Medicine ball,beginner,plyometrics,Shoulders,Chest | Triceps,exercise-images/Return_Push_from_Stance/0.webp | exercise-images/Return_Push_from_Stance/1.webp
+db-Reverse_Band_Bench_Press,Reverse Band Bench Press,Barbell,intermediate,powerlifting,Triceps,Chest | Forearms | Back | Shoulders,exercise-images/Reverse_Band_Bench_Press/0.webp | exercise-images/Reverse_Band_Bench_Press/1.webp
+db-Reverse_Band_Box_Squat,Reverse Band Box Squat,Barbell,intermediate,powerlifting,Quads,Abductors | Adductors | Calves | Forearms | Glutes | Hamstrings | Back,exercise-images/Reverse_Band_Box_Squat/0.webp | exercise-images/Reverse_Band_Box_Squat/1.webp
+db-Reverse_Band_Deadlift,Reverse Band Deadlift,Barbell,expert,powerlifting,Back,Abductors | Adductors | Calves | Glutes | Hamstrings | Quads,exercise-images/Reverse_Band_Deadlift/0.webp | exercise-images/Reverse_Band_Deadlift/1.webp
+db-Reverse_Band_Power_Squat,Reverse Band Power Squat,Barbell,expert,powerlifting,Quads,Adductors | Calves | Glutes | Hamstrings | Back,exercise-images/Reverse_Band_Power_Squat/0.webp | exercise-images/Reverse_Band_Power_Squat/1.webp
+db-Reverse_Band_Sumo_Deadlift,Reverse Band Sumo Deadlift,Barbell,expert,powerlifting,Hamstrings,Abductors | Adductors | Calves | Forearms | Glutes | Back | Quads,exercise-images/Reverse_Band_Sumo_Deadlift/0.webp | exercise-images/Reverse_Band_Sumo_Deadlift/1.webp
+db-Reverse_Barbell_Curl,Reverse Barbell Curl,Barbell,beginner,strength,Biceps,Forearms,exercise-images/Reverse_Barbell_Curl/0.webp | exercise-images/Reverse_Barbell_Curl/1.webp
+db-Reverse_Barbell_Preacher_Curls,Reverse Barbell Preacher Curls,EZ bar,intermediate,strength,Biceps,Forearms,exercise-images/Reverse_Barbell_Preacher_Curls/0.webp | exercise-images/Reverse_Barbell_Preacher_Curls/1.webp
+db-Reverse_Cable_Curl,Reverse Cable Curl,Cable,beginner,strength,Biceps,Forearms,exercise-images/Reverse_Cable_Curl/0.webp | exercise-images/Reverse_Cable_Curl/1.webp
+db-Reverse_Crunch,Reverse Crunch,Bodyweight,beginner,strength,Core,,exercise-images/Reverse_Crunch/0.webp | exercise-images/Reverse_Crunch/1.webp
+db-Reverse_Flyes,Reverse Flyes,Dumbbells,beginner,strength,Shoulders,,exercise-images/Reverse_Flyes/0.webp | exercise-images/Reverse_Flyes/1.webp
+db-Reverse_Flyes_With_External_Rotation,Reverse Flyes With External Rotation,Dumbbells,intermediate,strength,Shoulders,,exercise-images/Reverse_Flyes_With_External_Rotation/0.webp | exercise-images/Reverse_Flyes_With_External_Rotation/1.webp
+db-Reverse_Grip_Bent-Over_Rows,Reverse Grip Bent-Over Rows,Barbell,intermediate,strength,Back,Biceps | Back | Shoulders,exercise-images/Reverse_Grip_Bent-Over_Rows/0.webp | exercise-images/Reverse_Grip_Bent-Over_Rows/1.webp
+db-Reverse_Grip_Triceps_Pushdown,Reverse Grip Triceps Pushdown,Cable,beginner,strength,Triceps,,exercise-images/Reverse_Grip_Triceps_Pushdown/0.webp | exercise-images/Reverse_Grip_Triceps_Pushdown/1.webp
+db-Reverse_Hyperextension,Reverse Hyperextension,Machine,intermediate,strength,Hamstrings,Calves | Glutes,exercise-images/Reverse_Hyperextension/0.webp | exercise-images/Reverse_Hyperextension/1.webp
+db-Reverse_Machine_Flyes,Reverse Machine Flyes,Machine,beginner,strength,Shoulders,,exercise-images/Reverse_Machine_Flyes/0.webp | exercise-images/Reverse_Machine_Flyes/1.webp
+db-Reverse_Plate_Curls,Reverse Plate Curls,Other,beginner,strength,Biceps,Forearms,exercise-images/Reverse_Plate_Curls/0.webp | exercise-images/Reverse_Plate_Curls/1.webp
+db-Reverse_Triceps_Bench_Press,Reverse Triceps Bench Press,Barbell,intermediate,strength,Triceps,Chest | Shoulders,exercise-images/Reverse_Triceps_Bench_Press/0.webp | exercise-images/Reverse_Triceps_Bench_Press/1.webp
+db-Rhomboids-SMR,Rhomboids-SMR,Foam roller,intermediate,stretching,Back,Back,exercise-images/Rhomboids-SMR/0.webp | exercise-images/Rhomboids-SMR/1.webp
+db-Rickshaw_Carry,Rickshaw Carry,Other,intermediate,strongman,Forearms,Core | Calves | Glutes | Hamstrings | Back | Quads,exercise-images/Rickshaw_Carry/0.webp | exercise-images/Rickshaw_Carry/1.webp
+db-Rickshaw_Deadlift,Rickshaw Deadlift,Other,intermediate,strongman,Quads,Forearms | Glutes | Hamstrings | Back,exercise-images/Rickshaw_Deadlift/0.webp | exercise-images/Rickshaw_Deadlift/1.webp
+db-Ring_Dips,Ring Dips,Other,intermediate,strength,Triceps,Chest | Shoulders,exercise-images/Ring_Dips/0.webp | exercise-images/Ring_Dips/1.webp
+db-Rocket_Jump,Rocket Jump,Bodyweight,beginner,plyometrics,Quads,Calves | Hamstrings,exercise-images/Rocket_Jump/0.webp | exercise-images/Rocket_Jump/1.webp
+db-Rocking_Standing_Calf_Raise,Rocking Standing Calf Raise,Barbell,beginner,strength,Calves,,exercise-images/Rocking_Standing_Calf_Raise/0.webp | exercise-images/Rocking_Standing_Calf_Raise/1.webp
+db-Rocky_Pull-Ups_Pulldowns,Rocky Pull-Ups/Pulldowns,Other,intermediate,strength,Back,Biceps | Back | Shoulders,exercise-images/Rocky_Pull-Ups_Pulldowns/0.webp | exercise-images/Rocky_Pull-Ups_Pulldowns/1.webp
+db-Romanian_Deadlift_from_Deficit,Romanian Deadlift from Deficit,Barbell,intermediate,olympic weightlifting,Hamstrings,Forearms | Glutes | Back,exercise-images/Romanian_Deadlift_from_Deficit/0.webp | exercise-images/Romanian_Deadlift_from_Deficit/1.webp
+db-Rope_Climb,Rope Climb,Other,intermediate,strength,Back,Biceps | Forearms | Back | Shoulders,exercise-images/Rope_Climb/0.webp | exercise-images/Rope_Climb/1.webp
+db-Rope_Crunch,Rope Crunch,Cable,beginner,strength,Core,,exercise-images/Rope_Crunch/0.webp | exercise-images/Rope_Crunch/1.webp
+db-Rope_Jumping,Rope Jumping,Other,intermediate,cardio,Quads,Calves | Hamstrings,exercise-images/Rope_Jumping/0.webp | exercise-images/Rope_Jumping/1.webp
+db-Rope_Straight-Arm_Pulldown,Rope Straight-Arm Pulldown,Cable,beginner,strength,Back,,exercise-images/Rope_Straight-Arm_Pulldown/0.webp | exercise-images/Rope_Straight-Arm_Pulldown/1.webp
+db-Round_The_World_Shoulder_Stretch,Round The World Shoulder Stretch,Other,beginner,stretching,Shoulders,Biceps | Chest,exercise-images/Round_The_World_Shoulder_Stretch/0.webp | exercise-images/Round_The_World_Shoulder_Stretch/1.webp
+db-Rowing_Stationary,"Rowing, Stationary",Machine,intermediate,cardio,Quads,Biceps | Calves | Glutes | Hamstrings | Back,exercise-images/Rowing_Stationary/0.webp | exercise-images/Rowing_Stationary/1.webp
+db-Runners_Stretch,Runner's Stretch,Other,beginner,stretching,Hamstrings,Calves,exercise-images/Runners_Stretch/0.webp | exercise-images/Runners_Stretch/1.webp
+db-Running_Treadmill,"Running, Treadmill",Machine,beginner,cardio,Quads,Calves | Glutes | Hamstrings,exercise-images/Running_Treadmill/0.webp | exercise-images/Running_Treadmill/1.webp
+db-Russian_Twist,Russian Twist,Bodyweight,intermediate,strength,Core,Back,exercise-images/Russian_Twist/0.webp | exercise-images/Russian_Twist/1.webp
+db-Sandbag_Load,Sandbag Load,Other,beginner,strongman,Quads,Core | Biceps | Calves | Forearms | Glutes | Hamstrings | Back | Shoulders,exercise-images/Sandbag_Load/0.webp | exercise-images/Sandbag_Load/1.webp
+db-Scapular_Pull-Up,Scapular Pull-Up,Other,beginner,strength,Back,Back,exercise-images/Scapular_Pull-Up/0.webp | exercise-images/Scapular_Pull-Up/1.webp
+db-Scissor_Kick,Scissor Kick,Bodyweight,beginner,stretching,Core,,exercise-images/Scissor_Kick/0.webp | exercise-images/Scissor_Kick/1.webp
+db-Scissors_Jump,Scissors Jump,Bodyweight,beginner,plyometrics,Quads,Glutes | Hamstrings,exercise-images/Scissors_Jump/0.webp | exercise-images/Scissors_Jump/1.webp
+db-Seated_Band_Hamstring_Curl,Seated Band Hamstring Curl,Other,beginner,strength,Hamstrings,,exercise-images/Seated_Band_Hamstring_Curl/0.webp | exercise-images/Seated_Band_Hamstring_Curl/1.webp
+db-Seated_Barbell_Military_Press,Seated Barbell Military Press,Barbell,intermediate,strength,Shoulders,Triceps,exercise-images/Seated_Barbell_Military_Press/0.webp | exercise-images/Seated_Barbell_Military_Press/1.webp
+db-Seated_Barbell_Twist,Seated Barbell Twist,Barbell,beginner,strength,Core,,exercise-images/Seated_Barbell_Twist/0.webp | exercise-images/Seated_Barbell_Twist/1.webp
+db-Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension,Seated Bent-Over One-Arm Dumbbell Triceps Extension,Dumbbells,beginner,strength,Triceps,,exercise-images/Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/0.webp | exercise-images/Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/1.webp
+db-Seated_Bent-Over_Rear_Delt_Raise,Seated Bent-Over Rear Delt Raise,Dumbbells,intermediate,strength,Shoulders,,exercise-images/Seated_Bent-Over_Rear_Delt_Raise/0.webp | exercise-images/Seated_Bent-Over_Rear_Delt_Raise/1.webp
+db-Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension,Seated Bent-Over Two-Arm Dumbbell Triceps Extension,Dumbbells,intermediate,strength,Triceps,,exercise-images/Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/0.webp | exercise-images/Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/1.webp
+db-Seated_Biceps,Seated Biceps,Bodyweight,expert,stretching,Biceps,Chest | Shoulders,exercise-images/Seated_Biceps/0.webp | exercise-images/Seated_Biceps/1.webp
+db-Seated_Cable_Rows,Seated Cable Rows,Cable,beginner,strength,Back,Biceps | Back | Shoulders,exercise-images/Seated_Cable_Rows/0.webp | exercise-images/Seated_Cable_Rows/1.webp
+db-Seated_Cable_Shoulder_Press,Seated Cable Shoulder Press,Cable,beginner,strength,Shoulders,Triceps,exercise-images/Seated_Cable_Shoulder_Press/0.webp | exercise-images/Seated_Cable_Shoulder_Press/1.webp
+db-Seated_Calf_Raise,Seated Calf Raise,Machine,beginner,strength,Calves,,exercise-images/Seated_Calf_Raise/0.webp | exercise-images/Seated_Calf_Raise/1.webp
+db-Seated_Calf_Stretch,Seated Calf Stretch,Other,beginner,stretching,Calves,Hamstrings | Back,exercise-images/Seated_Calf_Stretch/0.webp | exercise-images/Seated_Calf_Stretch/1.webp
+db-Seated_Close-Grip_Concentration_Barbell_Curl,Seated Close-Grip Concentration Barbell Curl,Barbell,intermediate,strength,Biceps,,exercise-images/Seated_Close-Grip_Concentration_Barbell_Curl/0.webp | exercise-images/Seated_Close-Grip_Concentration_Barbell_Curl/1.webp
+db-Seated_Dumbbell_Curl,Seated Dumbbell Curl,Dumbbells,beginner,strength,Biceps,,exercise-images/Seated_Dumbbell_Curl/0.webp | exercise-images/Seated_Dumbbell_Curl/1.webp
+db-Seated_Dumbbell_Inner_Biceps_Curl,Seated Dumbbell Inner Biceps Curl,Dumbbells,beginner,strength,Biceps,,exercise-images/Seated_Dumbbell_Inner_Biceps_Curl/0.webp | exercise-images/Seated_Dumbbell_Inner_Biceps_Curl/1.webp
+db-Seated_Dumbbell_Palms-Down_Wrist_Curl,Seated Dumbbell Palms-Down Wrist Curl,Dumbbells,beginner,strength,Forearms,,exercise-images/Seated_Dumbbell_Palms-Down_Wrist_Curl/0.webp | exercise-images/Seated_Dumbbell_Palms-Down_Wrist_Curl/1.webp
+db-Seated_Dumbbell_Palms-Up_Wrist_Curl,Seated Dumbbell Palms-Up Wrist Curl,Dumbbells,beginner,strength,Forearms,,exercise-images/Seated_Dumbbell_Palms-Up_Wrist_Curl/0.webp | exercise-images/Seated_Dumbbell_Palms-Up_Wrist_Curl/1.webp
+db-Seated_Dumbbell_Press,Seated Dumbbell Press,Dumbbells,beginner,strength,Shoulders,Triceps,exercise-images/Seated_Dumbbell_Press/0.webp | exercise-images/Seated_Dumbbell_Press/1.webp
+db-Seated_Flat_Bench_Leg_Pull-In,Seated Flat Bench Leg Pull-In,Bodyweight,beginner,strength,Core,,exercise-images/Seated_Flat_Bench_Leg_Pull-In/0.webp | exercise-images/Seated_Flat_Bench_Leg_Pull-In/1.webp
+db-Seated_Floor_Hamstring_Stretch,Seated Floor Hamstring Stretch,Other,beginner,stretching,Hamstrings,Calves,exercise-images/Seated_Floor_Hamstring_Stretch/0.webp | exercise-images/Seated_Floor_Hamstring_Stretch/1.webp
+db-Seated_Front_Deltoid,Seated Front Deltoid,Bodyweight,expert,stretching,Shoulders,Chest,exercise-images/Seated_Front_Deltoid/0.webp | exercise-images/Seated_Front_Deltoid/1.webp
+db-Seated_Glute,Seated Glute,Bodyweight,expert,stretching,Glutes,Adductors,exercise-images/Seated_Glute/0.webp | exercise-images/Seated_Glute/1.webp
+db-Seated_Good_Mornings,Seated Good Mornings,Barbell,intermediate,powerlifting,Back,Glutes,exercise-images/Seated_Good_Mornings/0.webp | exercise-images/Seated_Good_Mornings/1.webp
+db-Seated_Hamstring,Seated Hamstring,Other,expert,stretching,Hamstrings,Calves,exercise-images/Seated_Hamstring/0.webp | exercise-images/Seated_Hamstring/1.webp
+db-Seated_Hamstring_and_Calf_Stretch,Seated Hamstring and Calf Stretch,Other,intermediate,stretching,Hamstrings,Calves,exercise-images/Seated_Hamstring_and_Calf_Stretch/0.webp | exercise-images/Seated_Hamstring_and_Calf_Stretch/1.webp
+db-Seated_Head_Harness_Neck_Resistance,Seated Head Harness Neck Resistance,Other,intermediate,strength,Neck,,exercise-images/Seated_Head_Harness_Neck_Resistance/0.webp | exercise-images/Seated_Head_Harness_Neck_Resistance/1.webp
+db-Seated_Leg_Curl,Seated Leg Curl,Machine,beginner,strength,Hamstrings,,exercise-images/Seated_Leg_Curl/0.webp | exercise-images/Seated_Leg_Curl/1.webp
+db-Seated_Leg_Tucks,Seated Leg Tucks,Bodyweight,beginner,strength,Core,,exercise-images/Seated_Leg_Tucks/0.webp | exercise-images/Seated_Leg_Tucks/1.webp
+db-Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl,Seated One-Arm Dumbbell Palms-Down Wrist Curl,Dumbbells,intermediate,strength,Forearms,,exercise-images/Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl/0.webp | exercise-images/Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl/1.webp
+db-Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl,Seated One-Arm Dumbbell Palms-Up Wrist Curl,Dumbbells,beginner,strength,Forearms,,exercise-images/Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl/0.webp | exercise-images/Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl/1.webp
+db-Seated_One-arm_Cable_Pulley_Rows,Seated One-arm Cable Pulley Rows,Cable,intermediate,strength,Back,Biceps | Back,exercise-images/Seated_One-arm_Cable_Pulley_Rows/0.webp | exercise-images/Seated_One-arm_Cable_Pulley_Rows/1.webp
+db-Seated_Overhead_Stretch,Seated Overhead Stretch,Other,beginner,stretching,Core,,exercise-images/Seated_Overhead_Stretch/0.webp | exercise-images/Seated_Overhead_Stretch/1.webp
+db-Seated_Palm-Up_Barbell_Wrist_Curl,Seated Palm-Up Barbell Wrist Curl,Barbell,beginner,strength,Forearms,,exercise-images/Seated_Palm-Up_Barbell_Wrist_Curl/0.webp | exercise-images/Seated_Palm-Up_Barbell_Wrist_Curl/1.webp
+db-Seated_Palms-Down_Barbell_Wrist_Curl,Seated Palms-Down Barbell Wrist Curl,Barbell,beginner,strength,Forearms,,exercise-images/Seated_Palms-Down_Barbell_Wrist_Curl/0.webp | exercise-images/Seated_Palms-Down_Barbell_Wrist_Curl/1.webp
+db-Seated_Side_Lateral_Raise,Seated Side Lateral Raise,Dumbbells,beginner,strength,Shoulders,,exercise-images/Seated_Side_Lateral_Raise/0.webp | exercise-images/Seated_Side_Lateral_Raise/1.webp
+db-Seated_Triceps_Press,Seated Triceps Press,Dumbbells,beginner,strength,Triceps,,exercise-images/Seated_Triceps_Press/0.webp | exercise-images/Seated_Triceps_Press/1.webp
+db-Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl,Seated Two-Arm Palms-Up Low-Pulley Wrist Curl,Cable,beginner,strength,Forearms,,exercise-images/Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl/0.webp | exercise-images/Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl/1.webp
+db-See-Saw_Press_Alternating_Side_Press,See-Saw Press (Alternating Side Press),Dumbbells,intermediate,strength,Shoulders,Core | Triceps,exercise-images/See-Saw_Press_Alternating_Side_Press/0.webp | exercise-images/See-Saw_Press_Alternating_Side_Press/1.webp
+db-Shotgun_Row,Shotgun Row,Cable,beginner,strength,Back,Biceps | Back,exercise-images/Shotgun_Row/0.webp | exercise-images/Shotgun_Row/1.webp
+db-Shoulder_Press_-_With_Bands,Shoulder Press - With Bands,Resistance band,beginner,strength,Shoulders,Triceps,exercise-images/Shoulder_Press_-_With_Bands/0.webp | exercise-images/Shoulder_Press_-_With_Bands/1.webp
+db-Shoulder_Raise,Shoulder Raise,Other,beginner,stretching,Shoulders,Back,exercise-images/Shoulder_Raise/0.webp | exercise-images/Shoulder_Raise/1.webp
+db-Shoulder_Stretch,Shoulder Stretch,Other,beginner,stretching,Shoulders,,exercise-images/Shoulder_Stretch/0.webp | exercise-images/Shoulder_Stretch/1.webp
+db-Side-Lying_Floor_Stretch,Side-Lying Floor Stretch,Other,beginner,stretching,Back,,exercise-images/Side-Lying_Floor_Stretch/0.webp | exercise-images/Side-Lying_Floor_Stretch/1.webp
+db-Side_Bridge,Side Bridge,Bodyweight,beginner,strength,Core,Shoulders,exercise-images/Side_Bridge/0.webp | exercise-images/Side_Bridge/1.webp
+db-Side_Hop-Sprint,Side Hop-Sprint,Other,beginner,plyometrics,Quads,Abductors | Adductors | Calves | Hamstrings,exercise-images/Side_Hop-Sprint/0.webp | exercise-images/Side_Hop-Sprint/1.webp
+db-Side_Jackknife,Side Jackknife,Bodyweight,beginner,strength,Core,,exercise-images/Side_Jackknife/0.webp | exercise-images/Side_Jackknife/1.webp
+db-Side_Lateral_Raise,Side Lateral Raise,Dumbbells,beginner,strength,Shoulders,,exercise-images/Side_Lateral_Raise/0.webp | exercise-images/Side_Lateral_Raise/1.webp
+db-Side_Laterals_to_Front_Raise,Side Laterals to Front Raise,Dumbbells,beginner,strength,Shoulders,Back,exercise-images/Side_Laterals_to_Front_Raise/0.webp | exercise-images/Side_Laterals_to_Front_Raise/1.webp
+db-Side_Leg_Raises,Side Leg Raises,Bodyweight,beginner,stretching,Adductors,,exercise-images/Side_Leg_Raises/0.webp | exercise-images/Side_Leg_Raises/1.webp
+db-Side_Lying_Groin_Stretch,Side Lying Groin Stretch,Other,beginner,stretching,Adductors,Hamstrings,exercise-images/Side_Lying_Groin_Stretch/0.webp | exercise-images/Side_Lying_Groin_Stretch/1.webp
+db-Side_Neck_Stretch,Side Neck Stretch,Other,beginner,stretching,Neck,,exercise-images/Side_Neck_Stretch/0.webp | exercise-images/Side_Neck_Stretch/1.webp
+db-Side_Standing_Long_Jump,Side Standing Long Jump,Other,beginner,plyometrics,Quads,Calves | Glutes | Hamstrings,exercise-images/Side_Standing_Long_Jump/0.webp | exercise-images/Side_Standing_Long_Jump/1.webp
+db-Side_To_Side_Chins,Side To Side Chins,Other,intermediate,strength,Back,Biceps | Forearms | Back | Shoulders,exercise-images/Side_To_Side_Chins/0.webp | exercise-images/Side_To_Side_Chins/1.webp
+db-Side_Wrist_Pull,Side Wrist Pull,Other,beginner,stretching,Shoulders,Forearms | Back,exercise-images/Side_Wrist_Pull/0.webp | exercise-images/Side_Wrist_Pull/1.webp
+db-Side_to_Side_Box_Shuffle,Side to Side Box Shuffle,Other,beginner,plyometrics,Quads,Abductors | Adductors | Calves | Hamstrings,exercise-images/Side_to_Side_Box_Shuffle/0.webp | exercise-images/Side_to_Side_Box_Shuffle/1.webp
+db-Single-Arm_Cable_Crossover,Single-Arm Cable Crossover,Cable,beginner,strength,Chest,,exercise-images/Single-Arm_Cable_Crossover/0.webp | exercise-images/Single-Arm_Cable_Crossover/1.webp
+db-Single-Arm_Linear_Jammer,Single-Arm Linear Jammer,Barbell,intermediate,strength,Shoulders,Chest | Triceps,exercise-images/Single-Arm_Linear_Jammer/0.webp | exercise-images/Single-Arm_Linear_Jammer/1.webp
+db-Single-Arm_Push-Up,Single-Arm Push-Up,Bodyweight,intermediate,strength,Chest,Shoulders | Triceps,exercise-images/Single-Arm_Push-Up/0.webp | exercise-images/Single-Arm_Push-Up/1.webp
+db-Single-Cone_Sprint_Drill,Single-Cone Sprint Drill,Other,beginner,plyometrics,Quads,Calves | Glutes | Hamstrings,exercise-images/Single-Cone_Sprint_Drill/0.webp | exercise-images/Single-Cone_Sprint_Drill/1.webp
+db-Single-Leg_High_Box_Squat,Single-Leg High Box Squat,Other,beginner,strength,Quads,Glutes | Hamstrings,exercise-images/Single-Leg_High_Box_Squat/0.webp | exercise-images/Single-Leg_High_Box_Squat/1.webp
+db-Single-Leg_Hop_Progression,Single-Leg Hop Progression,Other,beginner,plyometrics,Quads,Abductors | Adductors | Calves | Hamstrings,exercise-images/Single-Leg_Hop_Progression/0.webp | exercise-images/Single-Leg_Hop_Progression/1.webp
+db-Single-Leg_Lateral_Hop,Single-Leg Lateral Hop,Other,beginner,plyometrics,Quads,Abductors | Adductors | Calves | Hamstrings,exercise-images/Single-Leg_Lateral_Hop/0.webp | exercise-images/Single-Leg_Lateral_Hop/1.webp
+db-Single-Leg_Leg_Extension,Single-Leg Leg Extension,Machine,beginner,strength,Quads,,exercise-images/Single-Leg_Leg_Extension/0.webp | exercise-images/Single-Leg_Leg_Extension/1.webp
+db-Single-Leg_Stride_Jump,Single-Leg Stride Jump,Other,beginner,plyometrics,Quads,Abductors | Adductors | Calves | Hamstrings,exercise-images/Single-Leg_Stride_Jump/0.webp | exercise-images/Single-Leg_Stride_Jump/1.webp
+db-Single_Dumbbell_Raise,Single Dumbbell Raise,Dumbbells,beginner,strength,Shoulders,Forearms | Back,exercise-images/Single_Dumbbell_Raise/0.webp | exercise-images/Single_Dumbbell_Raise/1.webp
+db-Single_Leg_Butt_Kick,Single Leg Butt Kick,Bodyweight,beginner,plyometrics,Quads,Calves | Hamstrings,exercise-images/Single_Leg_Butt_Kick/0.webp | exercise-images/Single_Leg_Butt_Kick/1.webp
+db-Single_Leg_Glute_Bridge,Single Leg Glute Bridge,Bodyweight,beginner,strength,Glutes,Hamstrings,exercise-images/Single_Leg_Glute_Bridge/0.webp | exercise-images/Single_Leg_Glute_Bridge/1.webp
+db-Single_Leg_Push-off,Single Leg Push-off,Other,beginner,plyometrics,Quads,Calves | Hamstrings,exercise-images/Single_Leg_Push-off/0.webp | exercise-images/Single_Leg_Push-off/1.webp
+db-Sit-Up,Sit-Up,Bodyweight,beginner,strength,Core,,exercise-images/Sit-Up/0.webp | exercise-images/Sit-Up/1.webp
+db-Sit_Squats,Sit Squats,Other,beginner,stretching,Quads,Abductors | Glutes | Hamstrings,exercise-images/Sit_Squats/0.webp | exercise-images/Sit_Squats/1.webp
+db-Skating,Skating,Other,intermediate,cardio,Quads,Abductors | Adductors | Calves | Glutes | Hamstrings,exercise-images/Skating/0.webp | exercise-images/Skating/1.webp
+db-Sled_Drag_-_Harness,Sled Drag - Harness,Other,beginner,strongman,Quads,Calves | Glutes | Hamstrings,exercise-images/Sled_Drag_-_Harness/0.webp | exercise-images/Sled_Drag_-_Harness/1.webp
+db-Sled_Overhead_Backward_Walk,Sled Overhead Backward Walk,Other,beginner,strength,Shoulders,Calves | Back | Quads,exercise-images/Sled_Overhead_Backward_Walk/0.webp | exercise-images/Sled_Overhead_Backward_Walk/1.webp
+db-Sled_Overhead_Triceps_Extension,Sled Overhead Triceps Extension,Other,beginner,strength,Triceps,,exercise-images/Sled_Overhead_Triceps_Extension/0.webp | exercise-images/Sled_Overhead_Triceps_Extension/1.webp
+db-Sled_Push,Sled Push,Other,beginner,strongman,Quads,Calves | Chest | Glutes | Hamstrings | Triceps,exercise-images/Sled_Push/0.webp | exercise-images/Sled_Push/1.webp
+db-Sled_Reverse_Flye,Sled Reverse Flye,Other,beginner,strength,Shoulders,,exercise-images/Sled_Reverse_Flye/0.webp | exercise-images/Sled_Reverse_Flye/1.webp
+db-Sled_Row,Sled Row,Other,beginner,strength,Back,Biceps | Back,exercise-images/Sled_Row/0.webp | exercise-images/Sled_Row/1.webp
+db-Sledgehammer_Swings,Sledgehammer Swings,Other,beginner,plyometrics,Core,Calves | Forearms | Back | Shoulders,exercise-images/Sledgehammer_Swings/0.webp | exercise-images/Sledgehammer_Swings/1.webp
+db-Smith_Incline_Shoulder_Raise,Smith Incline Shoulder Raise,Barbell,beginner,strength,Shoulders,Chest,exercise-images/Smith_Incline_Shoulder_Raise/0.webp | exercise-images/Smith_Incline_Shoulder_Raise/1.webp
+db-Smith_Machine_Behind_the_Back_Shrug,Smith Machine Behind the Back Shrug,Machine,beginner,strength,Back,Shoulders,exercise-images/Smith_Machine_Behind_the_Back_Shrug/0.webp | exercise-images/Smith_Machine_Behind_the_Back_Shrug/1.webp
+db-Smith_Machine_Bench_Press,Smith Machine Bench Press,Machine,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Smith_Machine_Bench_Press/0.webp | exercise-images/Smith_Machine_Bench_Press/1.webp
+db-Smith_Machine_Bent_Over_Row,Smith Machine Bent Over Row,Machine,beginner,strength,Back,Biceps | Back | Shoulders,exercise-images/Smith_Machine_Bent_Over_Row/0.webp | exercise-images/Smith_Machine_Bent_Over_Row/1.webp
+db-Smith_Machine_Calf_Raise,Smith Machine Calf Raise,Machine,beginner,strength,Calves,,exercise-images/Smith_Machine_Calf_Raise/0.webp | exercise-images/Smith_Machine_Calf_Raise/1.webp
+db-Smith_Machine_Close-Grip_Bench_Press,Smith Machine Close-Grip Bench Press,Machine,beginner,strength,Triceps,Chest | Shoulders,exercise-images/Smith_Machine_Close-Grip_Bench_Press/0.webp | exercise-images/Smith_Machine_Close-Grip_Bench_Press/1.webp
+db-Smith_Machine_Decline_Press,Smith Machine Decline Press,Machine,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Smith_Machine_Decline_Press/0.webp | exercise-images/Smith_Machine_Decline_Press/1.webp
+db-Smith_Machine_Hang_Power_Clean,Smith Machine Hang Power Clean,Machine,intermediate,strength,Hamstrings,Glutes | Back | Quads | Shoulders,exercise-images/Smith_Machine_Hang_Power_Clean/0.webp | exercise-images/Smith_Machine_Hang_Power_Clean/1.webp
+db-Smith_Machine_Hip_Raise,Smith Machine Hip Raise,Machine,beginner,strength,Core,,exercise-images/Smith_Machine_Hip_Raise/0.webp | exercise-images/Smith_Machine_Hip_Raise/1.webp
+db-Smith_Machine_Incline_Bench_Press,Smith Machine Incline Bench Press,Machine,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Smith_Machine_Incline_Bench_Press/0.webp | exercise-images/Smith_Machine_Incline_Bench_Press/1.webp
+db-Smith_Machine_Leg_Press,Smith Machine Leg Press,Machine,intermediate,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Smith_Machine_Leg_Press/0.webp | exercise-images/Smith_Machine_Leg_Press/1.webp
+db-Smith_Machine_One-Arm_Upright_Row,Smith Machine One-Arm Upright Row,Machine,beginner,strength,Shoulders,Biceps | Back,exercise-images/Smith_Machine_One-Arm_Upright_Row/0.webp | exercise-images/Smith_Machine_One-Arm_Upright_Row/1.webp
+db-Smith_Machine_Overhead_Shoulder_Press,Smith Machine Overhead Shoulder Press,Machine,beginner,strength,Shoulders,Triceps,exercise-images/Smith_Machine_Overhead_Shoulder_Press/0.webp | exercise-images/Smith_Machine_Overhead_Shoulder_Press/1.webp
+db-Smith_Machine_Pistol_Squat,Smith Machine Pistol Squat,Machine,intermediate,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Smith_Machine_Pistol_Squat/0.webp | exercise-images/Smith_Machine_Pistol_Squat/1.webp
+db-Smith_Machine_Reverse_Calf_Raises,Smith Machine Reverse Calf Raises,Machine,beginner,strength,Calves,,exercise-images/Smith_Machine_Reverse_Calf_Raises/0.webp | exercise-images/Smith_Machine_Reverse_Calf_Raises/1.webp
+db-Smith_Machine_Squat,Smith Machine Squat,Machine,beginner,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Smith_Machine_Squat/0.webp | exercise-images/Smith_Machine_Squat/1.webp
+db-Smith_Machine_Stiff-Legged_Deadlift,Smith Machine Stiff-Legged Deadlift,Machine,beginner,strength,Hamstrings,Glutes | Back,exercise-images/Smith_Machine_Stiff-Legged_Deadlift/0.webp | exercise-images/Smith_Machine_Stiff-Legged_Deadlift/1.webp
+db-Smith_Machine_Upright_Row,Smith Machine Upright Row,Machine,beginner,strength,Back,Biceps | Back | Shoulders,exercise-images/Smith_Machine_Upright_Row/0.webp | exercise-images/Smith_Machine_Upright_Row/1.webp
+db-Smith_Single-Leg_Split_Squat,Smith Single-Leg Split Squat,Machine,beginner,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Smith_Single-Leg_Split_Squat/0.webp | exercise-images/Smith_Single-Leg_Split_Squat/1.webp
+db-Snatch,Snatch,Barbell,intermediate,olympic weightlifting,Quads,Biceps | Glutes | Hamstrings | Back | Shoulders | Triceps,exercise-images/Snatch/0.webp | exercise-images/Snatch/1.webp
+db-Snatch_Balance,Snatch Balance,Barbell,intermediate,olympic weightlifting,Quads,Calves | Glutes | Hamstrings | Shoulders | Triceps,exercise-images/Snatch_Balance/0.webp | exercise-images/Snatch_Balance/1.webp
+db-Snatch_Deadlift,Snatch Deadlift,Barbell,intermediate,olympic weightlifting,Hamstrings,Forearms | Glutes | Hamstrings | Back | Quads,exercise-images/Snatch_Deadlift/0.webp | exercise-images/Snatch_Deadlift/1.webp
+db-Snatch_Pull,Snatch Pull,Barbell,intermediate,strength,Hamstrings,Calves | Glutes | Back | Quads,exercise-images/Snatch_Pull/0.webp | exercise-images/Snatch_Pull/1.webp
+db-Snatch_Shrug,Snatch Shrug,Barbell,intermediate,olympic weightlifting,Back,Forearms | Shoulders,exercise-images/Snatch_Shrug/0.webp | exercise-images/Snatch_Shrug/1.webp
+db-Snatch_from_Blocks,Snatch from Blocks,Barbell,expert,olympic weightlifting,Quads,Calves | Forearms | Glutes | Hamstrings | Back | Shoulders | Triceps,exercise-images/Snatch_from_Blocks/0.webp | exercise-images/Snatch_from_Blocks/1.webp
+db-Speed_Band_Overhead_Triceps,Speed Band Overhead Triceps,Resistance band,beginner,strength,Triceps,,exercise-images/Speed_Band_Overhead_Triceps/0.webp | exercise-images/Speed_Band_Overhead_Triceps/1.webp
+db-Speed_Box_Squat,Speed Box Squat,Barbell,intermediate,powerlifting,Quads,Calves | Glutes | Hamstrings,exercise-images/Speed_Box_Squat/0.webp | exercise-images/Speed_Box_Squat/1.webp
+db-Speed_Squats,Speed Squats,Barbell,expert,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Speed_Squats/0.webp | exercise-images/Speed_Squats/1.webp
+db-Spell_Caster,Spell Caster,Dumbbells,beginner,strength,Core,Glutes | Shoulders,exercise-images/Spell_Caster/0.webp | exercise-images/Spell_Caster/1.webp
+db-Spider_Crawl,Spider Crawl,Bodyweight,beginner,strength,Core,Chest | Shoulders | Triceps,exercise-images/Spider_Crawl/0.webp | exercise-images/Spider_Crawl/1.webp
+db-Spider_Curl,Spider Curl,EZ bar,beginner,strength,Biceps,,exercise-images/Spider_Curl/0.webp | exercise-images/Spider_Curl/1.webp
+db-Spinal_Stretch,Spinal Stretch,Other,beginner,stretching,Back,Back | Neck,exercise-images/Spinal_Stretch/0.webp | exercise-images/Spinal_Stretch/1.webp
+db-Split_Clean,Split Clean,Barbell,intermediate,olympic weightlifting,Quads,Calves | Forearms | Glutes | Hamstrings | Back | Shoulders,exercise-images/Split_Clean/0.webp | exercise-images/Split_Clean/1.webp
+db-Split_Jerk,Split Jerk,Barbell,intermediate,olympic weightlifting,Quads,Glutes | Hamstrings | Shoulders | Triceps,exercise-images/Split_Jerk/0.webp | exercise-images/Split_Jerk/1.webp
+db-Split_Jump,Split Jump,Bodyweight,beginner,plyometrics,Quads,Calves | Glutes | Hamstrings,exercise-images/Split_Jump/0.webp | exercise-images/Split_Jump/1.webp
+db-Split_Snatch,Split Snatch,Barbell,expert,olympic weightlifting,Hamstrings,Calves | Forearms | Glutes | Hamstrings | Back | Quads | Shoulders | Triceps,exercise-images/Split_Snatch/0.webp | exercise-images/Split_Snatch/1.webp
+db-Split_Squat_with_Dumbbells,Split Squat with Dumbbells,Dumbbells,beginner,strength,Quads,Glutes | Hamstrings,exercise-images/Split_Squat_with_Dumbbells/0.webp | exercise-images/Split_Squat_with_Dumbbells/1.webp
+db-Split_Squats,Split Squats,Other,intermediate,stretching,Hamstrings,Calves | Glutes | Quads,exercise-images/Split_Squats/0.webp | exercise-images/Split_Squats/1.webp
+db-Squat_Jerk,Squat Jerk,Barbell,expert,strength,Quads,Calves | Glutes | Hamstrings | Shoulders | Triceps,exercise-images/Squat_Jerk/0.webp | exercise-images/Squat_Jerk/1.webp
+db-Squat_with_Bands,Squat with Bands,Barbell,intermediate,powerlifting,Quads,Adductors | Calves | Glutes | Hamstrings | Back,exercise-images/Squat_with_Bands/0.webp | exercise-images/Squat_with_Bands/1.webp
+db-Squat_with_Chains,Squat with Chains,Barbell,intermediate,powerlifting,Quads,Adductors | Calves | Glutes | Hamstrings | Back,exercise-images/Squat_with_Chains/0.webp | exercise-images/Squat_with_Chains/1.webp
+db-Squat_with_Plate_Movers,Squat with Plate Movers,Barbell,intermediate,strength,Quads,Abductors | Adductors | Calves | Glutes | Hamstrings,exercise-images/Squat_with_Plate_Movers/0.webp | exercise-images/Squat_with_Plate_Movers/1.webp
+db-Squats_-_With_Bands,Squats - With Bands,Resistance band,beginner,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Squats_-_With_Bands/0.webp | exercise-images/Squats_-_With_Bands/1.webp
+db-Stairmaster,Stairmaster,Machine,intermediate,cardio,Quads,Calves | Glutes | Hamstrings,exercise-images/Stairmaster/0.webp | exercise-images/Stairmaster/1.webp
+db-Standing_Alternating_Dumbbell_Press,Standing Alternating Dumbbell Press,Dumbbells,beginner,strength,Shoulders,Triceps,exercise-images/Standing_Alternating_Dumbbell_Press/0.webp | exercise-images/Standing_Alternating_Dumbbell_Press/1.webp
+db-Standing_Barbell_Calf_Raise,Standing Barbell Calf Raise,Barbell,beginner,strength,Calves,,exercise-images/Standing_Barbell_Calf_Raise/0.webp | exercise-images/Standing_Barbell_Calf_Raise/1.webp
+db-Standing_Barbell_Press_Behind_Neck,Standing Barbell Press Behind Neck,Barbell,intermediate,strength,Shoulders,Triceps,exercise-images/Standing_Barbell_Press_Behind_Neck/0.webp | exercise-images/Standing_Barbell_Press_Behind_Neck/1.webp
+db-Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension,Standing Bent-Over One-Arm Dumbbell Triceps Extension,Dumbbells,beginner,strength,Triceps,Shoulders,exercise-images/Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/0.webp | exercise-images/Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/1.webp
+db-Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension,Standing Bent-Over Two-Arm Dumbbell Triceps Extension,Dumbbells,beginner,strength,Triceps,,exercise-images/Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/0.webp | exercise-images/Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/1.webp
+db-Standing_Biceps_Cable_Curl,Standing Biceps Cable Curl,Cable,beginner,strength,Biceps,,exercise-images/Standing_Biceps_Cable_Curl/0.webp | exercise-images/Standing_Biceps_Cable_Curl/1.webp
+db-Standing_Biceps_Stretch,Standing Biceps Stretch,Other,beginner,stretching,Biceps,Chest | Shoulders,exercise-images/Standing_Biceps_Stretch/0.webp | exercise-images/Standing_Biceps_Stretch/1.webp
+db-Standing_Bradford_Press,Standing Bradford Press,Barbell,beginner,strength,Shoulders,Triceps,exercise-images/Standing_Bradford_Press/0.webp | exercise-images/Standing_Bradford_Press/1.webp
+db-Standing_Cable_Chest_Press,Standing Cable Chest Press,Cable,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Standing_Cable_Chest_Press/0.webp | exercise-images/Standing_Cable_Chest_Press/1.webp
+db-Standing_Cable_Lift,Standing Cable Lift,Cable,beginner,strength,Core,Shoulders,exercise-images/Standing_Cable_Lift/0.webp | exercise-images/Standing_Cable_Lift/1.webp
+db-Standing_Cable_Wood_Chop,Standing Cable Wood Chop,Cable,beginner,strength,Core,Shoulders,exercise-images/Standing_Cable_Wood_Chop/0.webp | exercise-images/Standing_Cable_Wood_Chop/1.webp
+db-Standing_Calf_Raises,Standing Calf Raises,Machine,beginner,strength,Calves,,exercise-images/Standing_Calf_Raises/0.webp | exercise-images/Standing_Calf_Raises/1.webp
+db-Standing_Concentration_Curl,Standing Concentration Curl,Dumbbells,beginner,strength,Biceps,Forearms,exercise-images/Standing_Concentration_Curl/0.webp | exercise-images/Standing_Concentration_Curl/1.webp
+db-Standing_Dumbbell_Calf_Raise,Standing Dumbbell Calf Raise,Dumbbells,intermediate,strength,Calves,,exercise-images/Standing_Dumbbell_Calf_Raise/0.webp | exercise-images/Standing_Dumbbell_Calf_Raise/1.webp
+db-Standing_Dumbbell_Press,Standing Dumbbell Press,Dumbbells,beginner,strength,Shoulders,Triceps,exercise-images/Standing_Dumbbell_Press/0.webp | exercise-images/Standing_Dumbbell_Press/1.webp
+db-Standing_Dumbbell_Reverse_Curl,Standing Dumbbell Reverse Curl,Dumbbells,intermediate,strength,Biceps,Forearms,exercise-images/Standing_Dumbbell_Reverse_Curl/0.webp | exercise-images/Standing_Dumbbell_Reverse_Curl/1.webp
+db-Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head,Standing Dumbbell Straight-Arm Front Delt Raise Above Head,Dumbbells,intermediate,strength,Shoulders,,exercise-images/Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head/0.webp | exercise-images/Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head/1.webp
+db-Standing_Dumbbell_Triceps_Extension,Standing Dumbbell Triceps Extension,Dumbbells,beginner,strength,Triceps,,exercise-images/Standing_Dumbbell_Triceps_Extension/0.webp | exercise-images/Standing_Dumbbell_Triceps_Extension/1.webp
+db-Standing_Dumbbell_Upright_Row,Standing Dumbbell Upright Row,Dumbbells,beginner,strength,Back,Biceps | Shoulders,exercise-images/Standing_Dumbbell_Upright_Row/0.webp | exercise-images/Standing_Dumbbell_Upright_Row/1.webp
+db-Standing_Elevated_Quad_Stretch,Standing Elevated Quad Stretch,Other,beginner,stretching,Quads,,exercise-images/Standing_Elevated_Quad_Stretch/0.webp | exercise-images/Standing_Elevated_Quad_Stretch/1.webp
+db-Standing_Front_Barbell_Raise_Over_Head,Standing Front Barbell Raise Over Head,Barbell,intermediate,strength,Shoulders,,exercise-images/Standing_Front_Barbell_Raise_Over_Head/0.webp | exercise-images/Standing_Front_Barbell_Raise_Over_Head/1.webp
+db-Standing_Gastrocnemius_Calf_Stretch,Standing Gastrocnemius Calf Stretch,Other,beginner,stretching,Calves,Hamstrings,exercise-images/Standing_Gastrocnemius_Calf_Stretch/0.webp | exercise-images/Standing_Gastrocnemius_Calf_Stretch/1.webp
+db-Standing_Hamstring_and_Calf_Stretch,Standing Hamstring and Calf Stretch,Other,beginner,stretching,Hamstrings,,exercise-images/Standing_Hamstring_and_Calf_Stretch/0.webp | exercise-images/Standing_Hamstring_and_Calf_Stretch/1.webp
+db-Standing_Hip_Circles,Standing Hip Circles,Bodyweight,beginner,stretching,Abductors,Adductors,exercise-images/Standing_Hip_Circles/0.webp | exercise-images/Standing_Hip_Circles/1.webp
+db-Standing_Hip_Flexors,Standing Hip Flexors,Other,beginner,stretching,Quads,,exercise-images/Standing_Hip_Flexors/0.webp | exercise-images/Standing_Hip_Flexors/1.webp
+db-Standing_Inner-Biceps_Curl,Standing Inner-Biceps Curl,Dumbbells,intermediate,strength,Biceps,,exercise-images/Standing_Inner-Biceps_Curl/0.webp | exercise-images/Standing_Inner-Biceps_Curl/1.webp
+db-Standing_Lateral_Stretch,Standing Lateral Stretch,Other,beginner,stretching,Core,,exercise-images/Standing_Lateral_Stretch/0.webp | exercise-images/Standing_Lateral_Stretch/1.webp
+db-Standing_Leg_Curl,Standing Leg Curl,Machine,beginner,strength,Hamstrings,,exercise-images/Standing_Leg_Curl/0.webp | exercise-images/Standing_Leg_Curl/1.webp
+db-Standing_Long_Jump,Standing Long Jump,Bodyweight,beginner,plyometrics,Quads,Calves | Glutes | Hamstrings,exercise-images/Standing_Long_Jump/0.webp | exercise-images/Standing_Long_Jump/1.webp
+db-Standing_Low-Pulley_Deltoid_Raise,Standing Low-Pulley Deltoid Raise,Cable,beginner,strength,Shoulders,Forearms,exercise-images/Standing_Low-Pulley_Deltoid_Raise/0.webp | exercise-images/Standing_Low-Pulley_Deltoid_Raise/1.webp
+db-Standing_Low-Pulley_One-Arm_Triceps_Extension,Standing Low-Pulley One-Arm Triceps Extension,Cable,intermediate,strength,Triceps,Chest | Shoulders,exercise-images/Standing_Low-Pulley_One-Arm_Triceps_Extension/0.webp | exercise-images/Standing_Low-Pulley_One-Arm_Triceps_Extension/1.webp
+db-Standing_Military_Press,Standing Military Press,Barbell,beginner,strength,Shoulders,Triceps,exercise-images/Standing_Military_Press/0.webp | exercise-images/Standing_Military_Press/1.webp
+db-Standing_Olympic_Plate_Hand_Squeeze,Standing Olympic Plate Hand Squeeze,Other,beginner,strength,Forearms,Biceps,exercise-images/Standing_Olympic_Plate_Hand_Squeeze/0.webp | exercise-images/Standing_Olympic_Plate_Hand_Squeeze/1.webp
+db-Standing_One-Arm_Cable_Curl,Standing One-Arm Cable Curl,Cable,intermediate,strength,Biceps,,exercise-images/Standing_One-Arm_Cable_Curl/0.webp | exercise-images/Standing_One-Arm_Cable_Curl/1.webp
+db-Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench,Standing One-Arm Dumbbell Curl Over Incline Bench,Dumbbells,beginner,strength,Biceps,,exercise-images/Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench/0.webp | exercise-images/Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench/1.webp
+db-Standing_One-Arm_Dumbbell_Triceps_Extension,Standing One-Arm Dumbbell Triceps Extension,Dumbbells,beginner,strength,Triceps,Chest | Shoulders,exercise-images/Standing_One-Arm_Dumbbell_Triceps_Extension/0.webp | exercise-images/Standing_One-Arm_Dumbbell_Triceps_Extension/1.webp
+db-Standing_Overhead_Barbell_Triceps_Extension,Standing Overhead Barbell Triceps Extension,Barbell,beginner,strength,Triceps,Shoulders,exercise-images/Standing_Overhead_Barbell_Triceps_Extension/0.webp | exercise-images/Standing_Overhead_Barbell_Triceps_Extension/1.webp
+db-Standing_Palm-In_One-Arm_Dumbbell_Press,Standing Palm-In One-Arm Dumbbell Press,Dumbbells,beginner,strength,Shoulders,Triceps,exercise-images/Standing_Palm-In_One-Arm_Dumbbell_Press/0.webp | exercise-images/Standing_Palm-In_One-Arm_Dumbbell_Press/1.webp
+db-Standing_Palms-In_Dumbbell_Press,Standing Palms-In Dumbbell Press,Dumbbells,intermediate,strength,Shoulders,Triceps,exercise-images/Standing_Palms-In_Dumbbell_Press/0.webp | exercise-images/Standing_Palms-In_Dumbbell_Press/1.webp
+db-Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl,Standing Palms-Up Barbell Behind The Back Wrist Curl,Barbell,beginner,strength,Forearms,,exercise-images/Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl/0.webp | exercise-images/Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl/1.webp
+db-Standing_Pelvic_Tilt,Standing Pelvic Tilt,Other,beginner,stretching,Back,Glutes,exercise-images/Standing_Pelvic_Tilt/0.webp | exercise-images/Standing_Pelvic_Tilt/1.webp
+db-Standing_Rope_Crunch,Standing Rope Crunch,Cable,beginner,strength,Core,,exercise-images/Standing_Rope_Crunch/0.webp | exercise-images/Standing_Rope_Crunch/1.webp
+db-Standing_Soleus_And_Achilles_Stretch,Standing Soleus And Achilles Stretch,Other,beginner,stretching,Calves,,exercise-images/Standing_Soleus_And_Achilles_Stretch/0.webp | exercise-images/Standing_Soleus_And_Achilles_Stretch/1.webp
+db-Standing_Toe_Touches,Standing Toe Touches,Other,beginner,stretching,Hamstrings,Calves,exercise-images/Standing_Toe_Touches/0.webp | exercise-images/Standing_Toe_Touches/1.webp
+db-Standing_Towel_Triceps_Extension,Standing Towel Triceps Extension,Bodyweight,beginner,strength,Triceps,,exercise-images/Standing_Towel_Triceps_Extension/0.webp | exercise-images/Standing_Towel_Triceps_Extension/1.webp
+db-Standing_Two-Arm_Overhead_Throw,Standing Two-Arm Overhead Throw,Medicine ball,beginner,plyometrics,Shoulders,Chest | Back,exercise-images/Standing_Two-Arm_Overhead_Throw/0.webp | exercise-images/Standing_Two-Arm_Overhead_Throw/1.webp
+db-Star_Jump,Star Jump,Bodyweight,beginner,plyometrics,Quads,Calves | Glutes | Hamstrings | Shoulders,exercise-images/Star_Jump/0.webp | exercise-images/Star_Jump/1.webp
+db-Step-up_with_Knee_Raise,Step-up with Knee Raise,Bodyweight,beginner,strength,Glutes,Hamstrings | Quads,exercise-images/Step-up_with_Knee_Raise/0.webp | exercise-images/Step-up_with_Knee_Raise/1.webp
+db-Step_Mill,Step Mill,Machine,intermediate,cardio,Quads,Calves | Glutes | Hamstrings,exercise-images/Step_Mill/0.webp | exercise-images/Step_Mill/1.webp
+db-Stiff-Legged_Barbell_Deadlift,Stiff-Legged Barbell Deadlift,Barbell,intermediate,strength,Hamstrings,Glutes | Back,exercise-images/Stiff-Legged_Barbell_Deadlift/0.webp | exercise-images/Stiff-Legged_Barbell_Deadlift/1.webp
+db-Stiff-Legged_Dumbbell_Deadlift,Stiff-Legged Dumbbell Deadlift,Dumbbells,beginner,strength,Hamstrings,Glutes | Back,exercise-images/Stiff-Legged_Dumbbell_Deadlift/0.webp | exercise-images/Stiff-Legged_Dumbbell_Deadlift/1.webp
+db-Stiff_Leg_Barbell_Good_Morning,Stiff Leg Barbell Good Morning,Barbell,beginner,strength,Back,Glutes | Hamstrings,exercise-images/Stiff_Leg_Barbell_Good_Morning/0.webp | exercise-images/Stiff_Leg_Barbell_Good_Morning/1.webp
+db-Stomach_Vacuum,Stomach Vacuum,Bodyweight,beginner,stretching,Core,,exercise-images/Stomach_Vacuum/0.webp | exercise-images/Stomach_Vacuum/1.webp
+db-Straight-Arm_Dumbbell_Pullover,Straight-Arm Dumbbell Pullover,Dumbbells,intermediate,strength,Chest,Back | Shoulders | Triceps,exercise-images/Straight-Arm_Dumbbell_Pullover/0.webp | exercise-images/Straight-Arm_Dumbbell_Pullover/1.webp
+db-Straight-Arm_Pulldown,Straight-Arm Pulldown,Cable,beginner,strength,Back,,exercise-images/Straight-Arm_Pulldown/0.webp | exercise-images/Straight-Arm_Pulldown/1.webp
+db-Straight_Bar_Bench_Mid_Rows,Straight Bar Bench Mid Rows,Barbell,beginner,strength,Back,Biceps | Back,exercise-images/Straight_Bar_Bench_Mid_Rows/0.webp | exercise-images/Straight_Bar_Bench_Mid_Rows/1.webp
+db-Straight_Raises_on_Incline_Bench,Straight Raises on Incline Bench,Barbell,beginner,strength,Shoulders,Back,exercise-images/Straight_Raises_on_Incline_Bench/0.webp | exercise-images/Straight_Raises_on_Incline_Bench/1.webp
+db-Stride_Jump_Crossover,Stride Jump Crossover,Other,beginner,plyometrics,Quads,Abductors | Adductors | Calves | Hamstrings,exercise-images/Stride_Jump_Crossover/0.webp | exercise-images/Stride_Jump_Crossover/1.webp
+db-Sumo_Deadlift,Sumo Deadlift,Barbell,intermediate,powerlifting,Hamstrings,Adductors | Forearms | Glutes | Back | Quads,exercise-images/Sumo_Deadlift/0.webp | exercise-images/Sumo_Deadlift/1.webp
+db-Sumo_Deadlift_with_Bands,Sumo Deadlift with Bands,Barbell,intermediate,powerlifting,Hamstrings,Adductors | Forearms | Glutes | Back | Quads,exercise-images/Sumo_Deadlift_with_Bands/0.webp | exercise-images/Sumo_Deadlift_with_Bands/1.webp
+db-Sumo_Deadlift_with_Chains,Sumo Deadlift with Chains,Barbell,intermediate,powerlifting,Hamstrings,Abductors | Adductors | Forearms | Glutes | Back | Quads,exercise-images/Sumo_Deadlift_with_Chains/0.webp | exercise-images/Sumo_Deadlift_with_Chains/1.webp
+db-Superman,Superman,Bodyweight,beginner,stretching,Back,Glutes | Hamstrings,exercise-images/Superman/0.webp | exercise-images/Superman/1.webp
+db-Supine_Chest_Throw,Supine Chest Throw,Medicine ball,beginner,plyometrics,Triceps,Chest | Shoulders,exercise-images/Supine_Chest_Throw/0.webp | exercise-images/Supine_Chest_Throw/1.webp
+db-Supine_One-Arm_Overhead_Throw,Supine One-Arm Overhead Throw,Medicine ball,beginner,plyometrics,Core,Chest | Back | Shoulders,exercise-images/Supine_One-Arm_Overhead_Throw/0.webp | exercise-images/Supine_One-Arm_Overhead_Throw/1.webp
+db-Supine_Two-Arm_Overhead_Throw,Supine Two-Arm Overhead Throw,Medicine ball,beginner,plyometrics,Core,Chest | Back | Shoulders,exercise-images/Supine_Two-Arm_Overhead_Throw/0.webp | exercise-images/Supine_Two-Arm_Overhead_Throw/1.webp
+db-Suspended_Fallout,Suspended Fallout,Other,intermediate,strength,Core,Chest | Back | Shoulders,exercise-images/Suspended_Fallout/0.webp | exercise-images/Suspended_Fallout/1.webp
+db-Suspended_Push-Up,Suspended Push-Up,Other,beginner,strength,Chest,Shoulders | Triceps,exercise-images/Suspended_Push-Up/0.webp | exercise-images/Suspended_Push-Up/1.webp
+db-Suspended_Reverse_Crunch,Suspended Reverse Crunch,Other,beginner,strength,Core,,exercise-images/Suspended_Reverse_Crunch/0.webp | exercise-images/Suspended_Reverse_Crunch/1.webp
+db-Suspended_Row,Suspended Row,Other,beginner,strength,Back,Biceps | Back,exercise-images/Suspended_Row/0.webp | exercise-images/Suspended_Row/1.webp
+db-Suspended_Split_Squat,Suspended Split Squat,Other,intermediate,strength,Quads,Abductors | Adductors | Calves | Glutes | Hamstrings,exercise-images/Suspended_Split_Squat/0.webp | exercise-images/Suspended_Split_Squat/1.webp
+db-Svend_Press,Svend Press,Other,beginner,strength,Chest,Forearms | Shoulders | Triceps,exercise-images/Svend_Press/0.webp | exercise-images/Svend_Press/1.webp
+db-T-Bar_Row_with_Handle,T-Bar Row with Handle,Barbell,beginner,strength,Back,Biceps | Back,exercise-images/T-Bar_Row_with_Handle/0.webp | exercise-images/T-Bar_Row_with_Handle/1.webp
+db-Tate_Press,Tate Press,Dumbbells,intermediate,strength,Triceps,Chest | Shoulders,exercise-images/Tate_Press/0.webp | exercise-images/Tate_Press/1.webp
+db-The_Straddle,The Straddle,Other,beginner,stretching,Hamstrings,Adductors | Calves,exercise-images/The_Straddle/0.webp | exercise-images/The_Straddle/1.webp
+db-Thigh_Abductor,Thigh Abductor,Machine,beginner,strength,Abductors,Glutes,exercise-images/Thigh_Abductor/0.webp | exercise-images/Thigh_Abductor/1.webp
+db-Thigh_Adductor,Thigh Adductor,Machine,beginner,strength,Adductors,Glutes | Hamstrings,exercise-images/Thigh_Adductor/0.webp | exercise-images/Thigh_Adductor/1.webp
+db-Tire_Flip,Tire Flip,Other,intermediate,strongman,Quads,Calves | Chest | Forearms | Glutes | Hamstrings | Back | Shoulders | Triceps,exercise-images/Tire_Flip/0.webp | exercise-images/Tire_Flip/1.webp
+db-Toe_Touchers,Toe Touchers,Bodyweight,beginner,stretching,Core,,exercise-images/Toe_Touchers/0.webp | exercise-images/Toe_Touchers/1.webp
+db-Torso_Rotation,Torso Rotation,Exercise ball,beginner,stretching,Core,,exercise-images/Torso_Rotation/0.webp | exercise-images/Torso_Rotation/1.webp
+db-Trail_Running_Walking,Trail Running/Walking,Other,beginner,cardio,Quads,Calves | Glutes | Hamstrings,exercise-images/Trail_Running_Walking/0.webp | exercise-images/Trail_Running_Walking/1.webp
+db-Trap_Bar_Deadlift,Trap Bar Deadlift,Other,beginner,strength,Quads,Glutes | Hamstrings,exercise-images/Trap_Bar_Deadlift/0.webp | exercise-images/Trap_Bar_Deadlift/1.webp
+db-Tricep_Dumbbell_Kickback,Tricep Dumbbell Kickback,Dumbbells,beginner,strength,Triceps,,exercise-images/Tricep_Dumbbell_Kickback/0.webp | exercise-images/Tricep_Dumbbell_Kickback/1.webp
+db-Tricep_Side_Stretch,Tricep Side Stretch,Other,beginner,stretching,Triceps,Shoulders,exercise-images/Tricep_Side_Stretch/0.webp | exercise-images/Tricep_Side_Stretch/1.webp
+db-Triceps_Overhead_Extension_with_Rope,Triceps Overhead Extension with Rope,Cable,beginner,strength,Triceps,,exercise-images/Triceps_Overhead_Extension_with_Rope/0.webp | exercise-images/Triceps_Overhead_Extension_with_Rope/1.webp
+db-Triceps_Pushdown,Triceps Pushdown,Cable,beginner,strength,Triceps,,exercise-images/Triceps_Pushdown/0.webp | exercise-images/Triceps_Pushdown/1.webp
+db-Triceps_Pushdown_-_Rope_Attachment,Triceps Pushdown - Rope Attachment,Cable,beginner,strength,Triceps,,exercise-images/Triceps_Pushdown_-_Rope_Attachment/0.webp | exercise-images/Triceps_Pushdown_-_Rope_Attachment/1.webp
+db-Triceps_Pushdown_-_V-Bar_Attachment,Triceps Pushdown - V-Bar Attachment,Cable,beginner,strength,Triceps,,exercise-images/Triceps_Pushdown_-_V-Bar_Attachment/0.webp | exercise-images/Triceps_Pushdown_-_V-Bar_Attachment/1.webp
+db-Triceps_Stretch,Triceps Stretch,Other,beginner,stretching,Triceps,Back,exercise-images/Triceps_Stretch/0.webp | exercise-images/Triceps_Stretch/1.webp
+db-Tuck_Crunch,Tuck Crunch,Bodyweight,beginner,strength,Core,,exercise-images/Tuck_Crunch/0.webp | exercise-images/Tuck_Crunch/1.webp
+db-Two-Arm_Dumbbell_Preacher_Curl,Two-Arm Dumbbell Preacher Curl,Dumbbells,beginner,strength,Biceps,,exercise-images/Two-Arm_Dumbbell_Preacher_Curl/0.webp | exercise-images/Two-Arm_Dumbbell_Preacher_Curl/1.webp
+db-Two-Arm_Kettlebell_Clean,Two-Arm Kettlebell Clean,Kettlebells,intermediate,strength,Shoulders,Calves | Glutes | Hamstrings | Back,exercise-images/Two-Arm_Kettlebell_Clean/0.webp | exercise-images/Two-Arm_Kettlebell_Clean/1.webp
+db-Two-Arm_Kettlebell_Jerk,Two-Arm Kettlebell Jerk,Kettlebells,intermediate,strength,Shoulders,Calves | Quads | Triceps,exercise-images/Two-Arm_Kettlebell_Jerk/0.webp | exercise-images/Two-Arm_Kettlebell_Jerk/1.webp
+db-Two-Arm_Kettlebell_Military_Press,Two-Arm Kettlebell Military Press,Kettlebells,intermediate,strength,Shoulders,Triceps,exercise-images/Two-Arm_Kettlebell_Military_Press/0.webp | exercise-images/Two-Arm_Kettlebell_Military_Press/1.webp
+db-Two-Arm_Kettlebell_Row,Two-Arm Kettlebell Row,Kettlebells,intermediate,strength,Back,Biceps | Back,exercise-images/Two-Arm_Kettlebell_Row/0.webp | exercise-images/Two-Arm_Kettlebell_Row/1.webp
+db-Underhand_Cable_Pulldowns,Underhand Cable Pulldowns,Cable,beginner,strength,Back,Biceps | Back | Shoulders,exercise-images/Underhand_Cable_Pulldowns/0.webp | exercise-images/Underhand_Cable_Pulldowns/1.webp
+db-Upper_Back-Leg_Grab,Upper Back-Leg Grab,Other,beginner,stretching,Hamstrings,Back,exercise-images/Upper_Back-Leg_Grab/0.webp | exercise-images/Upper_Back-Leg_Grab/1.webp
+db-Upper_Back_Stretch,Upper Back Stretch,Other,beginner,stretching,Back,Back,exercise-images/Upper_Back_Stretch/0.webp | exercise-images/Upper_Back_Stretch/1.webp
+db-Upright_Barbell_Row,Upright Barbell Row,Barbell,beginner,strength,Shoulders,Back,exercise-images/Upright_Barbell_Row/0.webp | exercise-images/Upright_Barbell_Row/1.webp
+db-Upright_Cable_Row,Upright Cable Row,Cable,intermediate,strength,Back,Shoulders,exercise-images/Upright_Cable_Row/0.webp | exercise-images/Upright_Cable_Row/1.webp
+db-Upright_Row_-_With_Bands,Upright Row - With Bands,Resistance band,beginner,strength,Back,Shoulders,exercise-images/Upright_Row_-_With_Bands/0.webp | exercise-images/Upright_Row_-_With_Bands/1.webp
+db-Upward_Stretch,Upward Stretch,Other,beginner,stretching,Shoulders,Chest | Back,exercise-images/Upward_Stretch/0.webp | exercise-images/Upward_Stretch/1.webp
+db-V-Bar_Pulldown,V-Bar Pulldown,Cable,intermediate,strength,Back,Biceps | Back | Shoulders,exercise-images/V-Bar_Pulldown/0.webp | exercise-images/V-Bar_Pulldown/1.webp
+db-V-Bar_Pullup,V-Bar Pullup,Bodyweight,beginner,strength,Back,Biceps | Back | Shoulders,exercise-images/V-Bar_Pullup/0.webp | exercise-images/V-Bar_Pullup/1.webp
+db-Vertical_Swing,Vertical Swing,Dumbbells,beginner,plyometrics,Hamstrings,Glutes | Quads | Shoulders,exercise-images/Vertical_Swing/0.webp | exercise-images/Vertical_Swing/1.webp
+db-Walking_Treadmill,"Walking, Treadmill",Machine,beginner,cardio,Quads,Calves | Glutes | Hamstrings,exercise-images/Walking_Treadmill/0.webp | exercise-images/Walking_Treadmill/1.webp
+db-Weighted_Ball_Hyperextension,Weighted Ball Hyperextension,Exercise ball,intermediate,strength,Back,Glutes | Hamstrings | Back,exercise-images/Weighted_Ball_Hyperextension/0.webp | exercise-images/Weighted_Ball_Hyperextension/1.webp
+db-Weighted_Ball_Side_Bend,Weighted Ball Side Bend,Exercise ball,intermediate,strength,Core,,exercise-images/Weighted_Ball_Side_Bend/0.webp | exercise-images/Weighted_Ball_Side_Bend/1.webp
+db-Weighted_Bench_Dip,Weighted Bench Dip,Other,intermediate,strength,Triceps,Chest | Shoulders,exercise-images/Weighted_Bench_Dip/0.webp | exercise-images/Weighted_Bench_Dip/1.webp
+db-Weighted_Crunches,Weighted Crunches,Medicine ball,beginner,strength,Core,,exercise-images/Weighted_Crunches/0.webp | exercise-images/Weighted_Crunches/1.webp
+db-Weighted_Jump_Squat,Weighted Jump Squat,Barbell,intermediate,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Weighted_Jump_Squat/0.webp | exercise-images/Weighted_Jump_Squat/1.webp
+db-Weighted_Pull_Ups,Weighted Pull Ups,Other,intermediate,strength,Back,Biceps | Back,exercise-images/Weighted_Pull_Ups/0.webp | exercise-images/Weighted_Pull_Ups/1.webp
+db-Weighted_Sissy_Squat,Weighted Sissy Squat,Barbell,expert,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Weighted_Sissy_Squat/0.webp | exercise-images/Weighted_Sissy_Squat/1.webp
+db-Weighted_Sit-Ups_-_With_Bands,Weighted Sit-Ups - With Bands,Other,intermediate,strength,Core,,exercise-images/Weighted_Sit-Ups_-_With_Bands/0.webp | exercise-images/Weighted_Sit-Ups_-_With_Bands/1.webp
+db-Weighted_Squat,Weighted Squat,Other,intermediate,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Weighted_Squat/0.webp | exercise-images/Weighted_Squat/1.webp
+db-Wide-Grip_Barbell_Bench_Press,Wide-Grip Barbell Bench Press,Barbell,intermediate,strength,Chest,Shoulders | Triceps,exercise-images/Wide-Grip_Barbell_Bench_Press/0.webp | exercise-images/Wide-Grip_Barbell_Bench_Press/1.webp
+db-Wide-Grip_Decline_Barbell_Bench_Press,Wide-Grip Decline Barbell Bench Press,Barbell,intermediate,strength,Chest,Shoulders | Triceps,exercise-images/Wide-Grip_Decline_Barbell_Bench_Press/0.webp | exercise-images/Wide-Grip_Decline_Barbell_Bench_Press/1.webp
+db-Wide-Grip_Decline_Barbell_Pullover,Wide-Grip Decline Barbell Pullover,Barbell,intermediate,strength,Chest,Shoulders | Triceps,exercise-images/Wide-Grip_Decline_Barbell_Pullover/0.webp | exercise-images/Wide-Grip_Decline_Barbell_Pullover/1.webp
+db-Wide-Grip_Lat_Pulldown,Wide-Grip Lat Pulldown,Cable,beginner,strength,Back,Biceps | Back | Shoulders,exercise-images/Wide-Grip_Lat_Pulldown/0.webp | exercise-images/Wide-Grip_Lat_Pulldown/1.webp
+db-Wide-Grip_Pulldown_Behind_The_Neck,Wide-Grip Pulldown Behind The Neck,Cable,intermediate,strength,Back,Biceps | Back | Shoulders,exercise-images/Wide-Grip_Pulldown_Behind_The_Neck/0.webp | exercise-images/Wide-Grip_Pulldown_Behind_The_Neck/1.webp
+db-Wide-Grip_Rear_Pull-Up,Wide-Grip Rear Pull-Up,Bodyweight,intermediate,strength,Back,Biceps | Back | Shoulders,exercise-images/Wide-Grip_Rear_Pull-Up/0.webp | exercise-images/Wide-Grip_Rear_Pull-Up/1.webp
+db-Wide-Grip_Standing_Barbell_Curl,Wide-Grip Standing Barbell Curl,Barbell,beginner,strength,Biceps,,exercise-images/Wide-Grip_Standing_Barbell_Curl/0.webp | exercise-images/Wide-Grip_Standing_Barbell_Curl/1.webp
+db-Wide_Stance_Barbell_Squat,Wide Stance Barbell Squat,Barbell,intermediate,strength,Quads,Calves | Glutes | Hamstrings | Back,exercise-images/Wide_Stance_Barbell_Squat/0.webp | exercise-images/Wide_Stance_Barbell_Squat/1.webp
+db-Wide_Stance_Stiff_Legs,Wide Stance Stiff Legs,Barbell,intermediate,olympic weightlifting,Hamstrings,Adductors | Glutes | Back,exercise-images/Wide_Stance_Stiff_Legs/0.webp | exercise-images/Wide_Stance_Stiff_Legs/1.webp
+db-Wind_Sprints,Wind Sprints,Bodyweight,beginner,strength,Core,,exercise-images/Wind_Sprints/0.webp | exercise-images/Wind_Sprints/1.webp
+db-Windmills,Windmills,Other,intermediate,stretching,Abductors,Glutes | Hamstrings | Back,exercise-images/Windmills/0.webp | exercise-images/Windmills/1.webp
+db-Worlds_Greatest_Stretch,World's Greatest Stretch,Other,intermediate,stretching,Hamstrings,Calves | Glutes | Quads,exercise-images/Worlds_Greatest_Stretch/0.webp | exercise-images/Worlds_Greatest_Stretch/1.webp
+db-Wrist_Circles,Wrist Circles,Bodyweight,beginner,stretching,Forearms,,exercise-images/Wrist_Circles/0.webp | exercise-images/Wrist_Circles/1.webp
+db-Wrist_Roller,Wrist Roller,Other,beginner,strength,Forearms,Shoulders,exercise-images/Wrist_Roller/0.webp | exercise-images/Wrist_Roller/1.webp
+db-Wrist_Rotations_with_Straight_Bar,Wrist Rotations with Straight Bar,Barbell,beginner,strength,Forearms,,exercise-images/Wrist_Rotations_with_Straight_Bar/0.webp | exercise-images/Wrist_Rotations_with_Straight_Bar/1.webp
+db-Yoke_Walk,Yoke Walk,Other,intermediate,strongman,Quads,Core | Abductors | Adductors | Calves | Glutes | Hamstrings | Back,exercise-images/Yoke_Walk/0.webp | exercise-images/Yoke_Walk/1.webp
+db-Zercher_Squats,Zercher Squats,Barbell,expert,strength,Quads,Calves | Glutes | Hamstrings,exercise-images/Zercher_Squats/0.webp | exercise-images/Zercher_Squats/1.webp
+db-Zottman_Curl,Zottman Curl,Dumbbells,intermediate,strength,Biceps,Forearms,exercise-images/Zottman_Curl/0.webp | exercise-images/Zottman_Curl/1.webp
+db-Zottman_Preacher_Curl,Zottman Preacher Curl,Dumbbells,intermediate,strength,Biceps,Forearms,exercise-images/Zottman_Preacher_Curl/0.webp | exercise-images/Zottman_Preacher_Curl/1.webp

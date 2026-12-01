@@ -1,0 +1,729 @@
+{
+  "batch": 90,
+  "exerciseCount": 10,
+  "exercises": [
+    {
+      "exerciseId": "db-Weighted_Squat",
+      "title": "Weighted Squat",
+      "equipment": "Other",
+      "level": "intermediate",
+      "category": "strength",
+      "catalogGroups": [
+        "Quads"
+      ],
+      "catalogSecondaryGroups": [
+        "Calves",
+        "Glutes",
+        "Hamstrings"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Quads"
+        ],
+        "secondary": [
+          "Calves",
+          "Glutes",
+          "Hamstrings"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Weighted_Squat",
+        "imageReferences": [
+          "exercise-images/Weighted_Squat/0.webp",
+          "exercise-images/Weighted_Squat/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Start by positioning two flat benches shoulder width apart from each other. Stand on top of them and wrap the weighted belt around your waist with the amount of weight you feel comfortable with. Make sure your toes are facing out.",
+          "Once you are standing straight up with the weight hanging in between your legs, position your arms so that they are fully extended to the side of your body. This is the starting position.",
+          "Begin by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that are perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+          "Begin to move the body back up by pushing the floor of the flat bench with the ball of your foot mainly as you straighten the legs again and go back to the starting position. Exhale as you perform this portion of the exercise.",
+          "Repeat for the recommended amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "equipment_needs_confirmation"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Weighted_Squat--front.mp4",
+        "side": "db-Weighted_Squat--side.mp4",
+        "poster": "db-Weighted_Squat--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Weighted_Squat:front",
+        "side": "prompts.jsonl#db-Weighted_Squat:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Weighted_Squat:front",
+          "exerciseId": "db-Weighted_Squat",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Weighted_Squat / Weighted Squat / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Other. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Start by positioning two flat benches shoulder width apart from each other. Stand on top of them and wrap the weighted belt around your waist with the amount of weight you feel comfortable with. Make sure your toes are facing out.\n2. Once you are standing straight up with the weight hanging in between your legs, position your arms so that they are fully extended to the side of your body. This is the starting position.\n3. Begin by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that are perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.\n4. Begin to move the body back up by pushing the floor of the flat bench with the ball of your foot mainly as you straighten the legs again and go back to the starting position. Exhale as you perform this portion of the exercise.\n5. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Calves, Glutes, Hamstrings. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: equipment_needs_confirmation.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Weighted_Squat:side",
+          "exerciseId": "db-Weighted_Squat",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Weighted_Squat / Weighted Squat / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Other. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Start by positioning two flat benches shoulder width apart from each other. Stand on top of them and wrap the weighted belt around your waist with the amount of weight you feel comfortable with. Make sure your toes are facing out.\n2. Once you are standing straight up with the weight hanging in between your legs, position your arms so that they are fully extended to the side of your body. This is the starting position.\n3. Begin by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that are perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.\n4. Begin to move the body back up by pushing the floor of the flat bench with the ball of your foot mainly as you straighten the legs again and go back to the starting position. Exhale as you perform this portion of the exercise.\n5. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Calves, Glutes, Hamstrings. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: equipment_needs_confirmation.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Wide-Grip_Barbell_Bench_Press",
+      "title": "Wide-Grip Barbell Bench Press",
+      "equipment": "Barbell",
+      "level": "intermediate",
+      "category": "strength",
+      "catalogGroups": [
+        "Chest"
+      ],
+      "catalogSecondaryGroups": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Chest"
+        ],
+        "secondary": [
+          "Shoulders",
+          "Triceps"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Wide-Grip_Barbell_Bench_Press",
+        "imageReferences": [
+          "exercise-images/Wide-Grip_Barbell_Bench_Press/0.webp",
+          "exercise-images/Wide-Grip_Barbell_Bench_Press/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Lie back on a flat bench with feet firm on the floor. Using a wide, pronated (palms forward) grip that is around 3 inches away from shoulder width (for each hand), lift the bar from the rack and hold it straight over you with your arms locked. The bar will be perpendicular to the torso and the floor. This will be your starting position.",
+          "As you breathe in, come down slowly until you feel the bar on your middle chest.",
+          "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.",
+          "Repeat the movement for the prescribed amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Wide-Grip_Barbell_Bench_Press--front.mp4",
+        "side": "db-Wide-Grip_Barbell_Bench_Press--side.mp4",
+        "poster": "db-Wide-Grip_Barbell_Bench_Press--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Wide-Grip_Barbell_Bench_Press:front",
+        "side": "prompts.jsonl#db-Wide-Grip_Barbell_Bench_Press:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Wide-Grip_Barbell_Bench_Press:front",
+          "exerciseId": "db-Wide-Grip_Barbell_Bench_Press",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Barbell_Bench_Press / Wide-Grip Barbell Bench Press / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie back on a flat bench with feet firm on the floor. Using a wide, pronated (palms forward) grip that is around 3 inches away from shoulder width (for each hand), lift the bar from the rack and hold it straight over you with your arms locked. The bar will be perpendicular to the torso and the floor. This will be your starting position.\n2. As you breathe in, come down slowly until you feel the bar on your middle chest.\n3. After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.\n4. Repeat the movement for the prescribed amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Wide-Grip_Barbell_Bench_Press:side",
+          "exerciseId": "db-Wide-Grip_Barbell_Bench_Press",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Barbell_Bench_Press / Wide-Grip Barbell Bench Press / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie back on a flat bench with feet firm on the floor. Using a wide, pronated (palms forward) grip that is around 3 inches away from shoulder width (for each hand), lift the bar from the rack and hold it straight over you with your arms locked. The bar will be perpendicular to the torso and the floor. This will be your starting position.\n2. As you breathe in, come down slowly until you feel the bar on your middle chest.\n3. After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.\n4. Repeat the movement for the prescribed amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Wide-Grip_Decline_Barbell_Bench_Press",
+      "title": "Wide-Grip Decline Barbell Bench Press",
+      "equipment": "Barbell",
+      "level": "intermediate",
+      "category": "strength",
+      "catalogGroups": [
+        "Chest"
+      ],
+      "catalogSecondaryGroups": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Chest"
+        ],
+        "secondary": [
+          "Shoulders",
+          "Triceps"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Wide-Grip_Decline_Barbell_Bench_Press",
+        "imageReferences": [
+          "exercise-images/Wide-Grip_Decline_Barbell_Bench_Press/0.webp",
+          "exercise-images/Wide-Grip_Decline_Barbell_Bench_Press/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Lie back on a decline bench with the feet securely locked at the front of the bench. Using a wide, pronated (palms forward) grip that is around 3 inches away from shoulder width (for each hand), lift the bar from the rack and hold it straight over you with your arms locked. The bar will be perpendicular to the torso and the floor. This will be your starting position.",
+          "As you breathe in, come down slowly until you feel the bar on your lower chest.",
+          "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.",
+          "Repeat the movement for the prescribed amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Wide-Grip_Decline_Barbell_Bench_Press--front.mp4",
+        "side": "db-Wide-Grip_Decline_Barbell_Bench_Press--side.mp4",
+        "poster": "db-Wide-Grip_Decline_Barbell_Bench_Press--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Wide-Grip_Decline_Barbell_Bench_Press:front",
+        "side": "prompts.jsonl#db-Wide-Grip_Decline_Barbell_Bench_Press:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Wide-Grip_Decline_Barbell_Bench_Press:front",
+          "exerciseId": "db-Wide-Grip_Decline_Barbell_Bench_Press",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Decline_Barbell_Bench_Press / Wide-Grip Decline Barbell Bench Press / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie back on a decline bench with the feet securely locked at the front of the bench. Using a wide, pronated (palms forward) grip that is around 3 inches away from shoulder width (for each hand), lift the bar from the rack and hold it straight over you with your arms locked. The bar will be perpendicular to the torso and the floor. This will be your starting position.\n2. As you breathe in, come down slowly until you feel the bar on your lower chest.\n3. After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.\n4. Repeat the movement for the prescribed amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Wide-Grip_Decline_Barbell_Bench_Press:side",
+          "exerciseId": "db-Wide-Grip_Decline_Barbell_Bench_Press",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Decline_Barbell_Bench_Press / Wide-Grip Decline Barbell Bench Press / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie back on a decline bench with the feet securely locked at the front of the bench. Using a wide, pronated (palms forward) grip that is around 3 inches away from shoulder width (for each hand), lift the bar from the rack and hold it straight over you with your arms locked. The bar will be perpendicular to the torso and the floor. This will be your starting position.\n2. As you breathe in, come down slowly until you feel the bar on your lower chest.\n3. After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.\n4. Repeat the movement for the prescribed amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Wide-Grip_Decline_Barbell_Pullover",
+      "title": "Wide-Grip Decline Barbell Pullover",
+      "equipment": "Barbell",
+      "level": "intermediate",
+      "category": "strength",
+      "catalogGroups": [
+        "Chest"
+      ],
+      "catalogSecondaryGroups": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Chest"
+        ],
+        "secondary": [
+          "Shoulders",
+          "Triceps"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Wide-Grip_Decline_Barbell_Pullover",
+        "imageReferences": [
+          "exercise-images/Wide-Grip_Decline_Barbell_Pullover/0.webp",
+          "exercise-images/Wide-Grip_Decline_Barbell_Pullover/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Lie down on a decline bench with both legs securely locked in position. Reach for the barbell behind the head using a pronated grip (palms facing out). Make sure to grab the barbell wider than shoulder width apart for this exercise. Slowly lift the barbell up from the floor by using your arms.",
+          "When positioned properly, your arms should be fully extended and perpendicular to the floor. This is the starting position.",
+          "Begin by moving the barbell back down in a semicircular motion as if you were going to place it on the floor, but instead, stop when the arms are parallel to the floor. Tip: Keep the arms fully extended at all times. The movement should only happen at the shoulder joint. Inhale as you perform this portion of the movement.",
+          "Now bring the barbell up while exhaling until you are back at the starting position. Remember to keep full control of the barbell at all times.",
+          "Repeat the movement for the prescribed amount of repetitions of your training program.",
+          "When finished with your set, slowly lower the barbell back down until it is level with your head and release it."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Wide-Grip_Decline_Barbell_Pullover--front.mp4",
+        "side": "db-Wide-Grip_Decline_Barbell_Pullover--side.mp4",
+        "poster": "db-Wide-Grip_Decline_Barbell_Pullover--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Wide-Grip_Decline_Barbell_Pullover:front",
+        "side": "prompts.jsonl#db-Wide-Grip_Decline_Barbell_Pullover:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Wide-Grip_Decline_Barbell_Pullover:front",
+          "exerciseId": "db-Wide-Grip_Decline_Barbell_Pullover",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Decline_Barbell_Pullover / Wide-Grip Decline Barbell Pullover / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie down on a decline bench with both legs securely locked in position. Reach for the barbell behind the head using a pronated grip (palms facing out). Make sure to grab the barbell wider than shoulder width apart for this exercise. Slowly lift the barbell up from the floor by using your arms.\n2. When positioned properly, your arms should be fully extended and perpendicular to the floor. This is the starting position.\n3. Begin by moving the barbell back down in a semicircular motion as if you were going to place it on the floor, but instead, stop when the arms are parallel to the floor. Tip: Keep the arms fully extended at all times. The movement should only happen at the shoulder joint. Inhale as you perform this portion of the movement.\n4. Now bring the barbell up while exhaling until you are back at the starting position. Remember to keep full control of the barbell at all times.\n5. Repeat the movement for the prescribed amount of repetitions of your training program.\n6. When finished with your set, slowly lower the barbell back down until it is level with your head and release it.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Wide-Grip_Decline_Barbell_Pullover:side",
+          "exerciseId": "db-Wide-Grip_Decline_Barbell_Pullover",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Decline_Barbell_Pullover / Wide-Grip Decline Barbell Pullover / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie down on a decline bench with both legs securely locked in position. Reach for the barbell behind the head using a pronated grip (palms facing out). Make sure to grab the barbell wider than shoulder width apart for this exercise. Slowly lift the barbell up from the floor by using your arms.\n2. When positioned properly, your arms should be fully extended and perpendicular to the floor. This is the starting position.\n3. Begin by moving the barbell back down in a semicircular motion as if you were going to place it on the floor, but instead, stop when the arms are parallel to the floor. Tip: Keep the arms fully extended at all times. The movement should only happen at the shoulder joint. Inhale as you perform this portion of the movement.\n4. Now bring the barbell up while exhaling until you are back at the starting position. Remember to keep full control of the barbell at all times.\n5. Repeat the movement for the prescribed amount of repetitions of your training program.\n6. When finished with your set, slowly lower the barbell back down until it is level with your head and release it.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting Shoulders, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Wide-Grip_Lat_Pulldown",
+      "title": "Wide-Grip Lat Pulldown",
+      "equipment": "Cable",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Back"
+      ],
+      "catalogSecondaryGroups": [
+        "Biceps",
+        "Back",
+        "Shoulders"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Back"
+        ],
+        "secondary": [
+          "Biceps",
+          "Back",
+          "Shoulders"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Wide-Grip_Lat_Pulldown",
+        "imageReferences": [
+          "exercise-images/Wide-Grip_Lat_Pulldown/0.webp",
+          "exercise-images/Wide-Grip_Lat_Pulldown/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.",
+          "Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
+          "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
+          "As you breathe out, bring the bar down until it touches your upper chest by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the bar; therefore do not try to pull down the bar using the forearms.",
+          "After a second at the contracted position squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.",
+          "Repeat this motion for the prescribed amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Wide-Grip_Lat_Pulldown--front.mp4",
+        "side": "db-Wide-Grip_Lat_Pulldown--side.mp4",
+        "poster": "db-Wide-Grip_Lat_Pulldown--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Wide-Grip_Lat_Pulldown:front",
+        "side": "prompts.jsonl#db-Wide-Grip_Lat_Pulldown:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Wide-Grip_Lat_Pulldown:front",
+          "exerciseId": "db-Wide-Grip_Lat_Pulldown",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Lat_Pulldown / Wide-Grip Lat Pulldown / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.\n2. Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.\n3. As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.\n4. As you breathe out, bring the bar down until it touches your upper chest by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the bar; therefore do not try to pull down the bar using the forearms.\n5. After a second at the contracted position squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.\n6. Repeat this motion for the prescribed amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Biceps, Back, Shoulders. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Wide-Grip_Lat_Pulldown:side",
+          "exerciseId": "db-Wide-Grip_Lat_Pulldown",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Lat_Pulldown / Wide-Grip Lat Pulldown / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.\n2. Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.\n3. As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.\n4. As you breathe out, bring the bar down until it touches your upper chest by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the bar; therefore do not try to pull down the bar using the forearms.\n5. After a second at the contracted position squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.\n6. Repeat this motion for the prescribed amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Biceps, Back, Shoulders. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Wide-Grip_Pulldown_Behind_The_Neck",
+      "title": "Wide-Grip Pulldown Behind The Neck",
+      "equipment": "Cable",
+      "level": "intermediate",
+      "category": "strength",
+      "catalogGroups": [
+        "Back"
+      ],
+      "catalogSecondaryGroups": [
+        "Biceps",
+        "Back",
+        "Shoulders"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Back"
+        ],
+        "secondary": [
+          "Biceps",
+          "Back",
+          "Shoulders"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Wide-Grip_Pulldown_Behind_The_Neck",
+        "imageReferences": [
+          "exercise-images/Wide-Grip_Pulldown_Behind_The_Neck/0.webp",
+          "exercise-images/Wide-Grip_Pulldown_Behind_The_Neck/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.",
+          "Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than your shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
+          "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso and head forward. Think of an imaginary line from the center of the bar down to the back of your neck. This is your starting position.",
+          "As you breathe out, bring the bar down until it touches the back of your neck by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the bar; therefore do not try to pull down the bar using the forearms.",
+          "After a second on the contracted position squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.",
+          "Repeat this motion for the prescribed amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "specialist_form_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Wide-Grip_Pulldown_Behind_The_Neck--front.mp4",
+        "side": "db-Wide-Grip_Pulldown_Behind_The_Neck--side.mp4",
+        "poster": "db-Wide-Grip_Pulldown_Behind_The_Neck--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Wide-Grip_Pulldown_Behind_The_Neck:front",
+        "side": "prompts.jsonl#db-Wide-Grip_Pulldown_Behind_The_Neck:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Wide-Grip_Pulldown_Behind_The_Neck:front",
+          "exerciseId": "db-Wide-Grip_Pulldown_Behind_The_Neck",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Pulldown_Behind_The_Neck / Wide-Grip Pulldown Behind The Neck / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.\n2. Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than your shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.\n3. As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso and head forward. Think of an imaginary line from the center of the bar down to the back of your neck. This is your starting position.\n4. As you breathe out, bring the bar down until it touches the back of your neck by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the bar; therefore do not try to pull down the bar using the forearms.\n5. After a second on the contracted position squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.\n6. Repeat this motion for the prescribed amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Biceps, Back, Shoulders. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: specialist_form_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Wide-Grip_Pulldown_Behind_The_Neck:side",
+          "exerciseId": "db-Wide-Grip_Pulldown_Behind_The_Neck",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Pulldown_Behind_The_Neck / Wide-Grip Pulldown Behind The Neck / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.\n2. Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than your shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.\n3. As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso and head forward. Think of an imaginary line from the center of the bar down to the back of your neck. This is your starting position.\n4. As you breathe out, bring the bar down until it touches the back of your neck by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the bar; therefore do not try to pull down the bar using the forearms.\n5. After a second on the contracted position squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.\n6. Repeat this motion for the prescribed amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Biceps, Back, Shoulders. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: specialist_form_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Wide-Grip_Rear_Pull-Up",
+      "title": "Wide-Grip Rear Pull-Up",
+      "equipment": "Bodyweight",
+      "level": "intermediate",
+      "category": "strength",
+      "catalogGroups": [
+        "Back"
+      ],
+      "catalogSecondaryGroups": [
+        "Biceps",
+        "Back",
+        "Shoulders"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Back"
+        ],
+        "secondary": [
+          "Biceps",
+          "Back",
+          "Shoulders"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Wide-Grip_Rear_Pull-Up",
+        "imageReferences": [
+          "exercise-images/Wide-Grip_Rear_Pull-Up/0.webp",
+          "exercise-images/Wide-Grip_Rear_Pull-Up/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Grab the pull-up bar with the palms facing forward using a wide grip.",
+          "As you have both arms extended in front of you holding the bar, bring your torso forward and head so that there is an imaginary line from the pull-up bar to the back of your neck. This is your starting position.",
+          "Pull your torso up until the bar is near the back of your neck. To do this, draw the shoulders and upper arms down and back while slightly leaning your head forward. Exhale as you perform this portion of the movement. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
+          "After a second on the contracted position, start to inhale and slowly lower your torso back to the starting position when your arms are fully extended and the lats are fully stretched.",
+          "Repeat this motion for the prescribed amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Wide-Grip_Rear_Pull-Up--front.mp4",
+        "side": "db-Wide-Grip_Rear_Pull-Up--side.mp4",
+        "poster": "db-Wide-Grip_Rear_Pull-Up--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Wide-Grip_Rear_Pull-Up:front",
+        "side": "prompts.jsonl#db-Wide-Grip_Rear_Pull-Up:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Wide-Grip_Rear_Pull-Up:front",
+          "exerciseId": "db-Wide-Grip_Rear_Pull-Up",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Rear_Pull-Up / Wide-Grip Rear Pull-Up / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Bodyweight. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Grab the pull-up bar with the palms facing forward using a wide grip.\n2. As you have both arms extended in front of you holding the bar, bring your torso forward and head so that there is an imaginary line from the pull-up bar to the back of your neck. This is your starting position.\n3. Pull your torso up until the bar is near the back of your neck. To do this, draw the shoulders and upper arms down and back while slightly leaning your head forward. Exhale as you perform this portion of the movement. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.\n4. After a second on the contracted position, start to inhale and slowly lower your torso back to the starting position when your arms are fully extended and the lats are fully stretched.\n5. Repeat this motion for the prescribed amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Biceps, Back, Shoulders. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Wide-Grip_Rear_Pull-Up:side",
+          "exerciseId": "db-Wide-Grip_Rear_Pull-Up",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Rear_Pull-Up / Wide-Grip Rear Pull-Up / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Bodyweight. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Grab the pull-up bar with the palms facing forward using a wide grip.\n2. As you have both arms extended in front of you holding the bar, bring your torso forward and head so that there is an imaginary line from the pull-up bar to the back of your neck. This is your starting position.\n3. Pull your torso up until the bar is near the back of your neck. To do this, draw the shoulders and upper arms down and back while slightly leaning your head forward. Exhale as you perform this portion of the movement. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.\n4. After a second on the contracted position, start to inhale and slowly lower your torso back to the starting position when your arms are fully extended and the lats are fully stretched.\n5. Repeat this motion for the prescribed amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Biceps, Back, Shoulders. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Wide-Grip_Standing_Barbell_Curl",
+      "title": "Wide-Grip Standing Barbell Curl",
+      "equipment": "Barbell",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Biceps"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Biceps"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Wide-Grip_Standing_Barbell_Curl",
+        "imageReferences": [
+          "exercise-images/Wide-Grip_Standing_Barbell_Curl/0.webp",
+          "exercise-images/Wide-Grip_Standing_Barbell_Curl/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Stand up with your torso upright while holding a barbell at the wide outer handle. The palm of your hands should be facing forward. The elbows should be close to the torso. This will be your starting position.",
+          "While holding the upper arms stationary, curl the weights forward while contracting the biceps as you breathe out. Tip: Only the forearms should move.",
+          "Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second and squeeze the biceps hard.",
+          "Slowly begin to bring the bar back to starting position as your breathe in.",
+          "Repeat for the recommended amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Wide-Grip_Standing_Barbell_Curl--front.mp4",
+        "side": "db-Wide-Grip_Standing_Barbell_Curl--side.mp4",
+        "poster": "db-Wide-Grip_Standing_Barbell_Curl--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Wide-Grip_Standing_Barbell_Curl:front",
+        "side": "prompts.jsonl#db-Wide-Grip_Standing_Barbell_Curl:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Wide-Grip_Standing_Barbell_Curl:front",
+          "exerciseId": "db-Wide-Grip_Standing_Barbell_Curl",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Standing_Barbell_Curl / Wide-Grip Standing Barbell Curl / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Stand up with your torso upright while holding a barbell at the wide outer handle. The palm of your hands should be facing forward. The elbows should be close to the torso. This will be your starting position.\n2. While holding the upper arms stationary, curl the weights forward while contracting the biceps as you breathe out. Tip: Only the forearms should move.\n3. Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second and squeeze the biceps hard.\n4. Slowly begin to bring the bar back to starting position as your breathe in.\n5. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Biceps; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Wide-Grip_Standing_Barbell_Curl:side",
+          "exerciseId": "db-Wide-Grip_Standing_Barbell_Curl",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide-Grip_Standing_Barbell_Curl / Wide-Grip Standing Barbell Curl / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Stand up with your torso upright while holding a barbell at the wide outer handle. The palm of your hands should be facing forward. The elbows should be close to the torso. This will be your starting position.\n2. While holding the upper arms stationary, curl the weights forward while contracting the biceps as you breathe out. Tip: Only the forearms should move.\n3. Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second and squeeze the biceps hard.\n4. Slowly begin to bring the bar back to starting position as your breathe in.\n5. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Biceps; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Wide_Stance_Barbell_Squat",
+      "title": "Wide Stance Barbell Squat",
+      "equipment": "Barbell",
+      "level": "intermediate",
+      "category": "strength",
+      "catalogGroups": [
+        "Quads"
+      ],
+      "catalogSecondaryGroups": [
+        "Calves",
+        "Glutes",
+        "Hamstrings",
+        "Back"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Quads"
+        ],
+        "secondary": [
+          "Calves",
+          "Glutes",
+          "Hamstrings",
+          "Back"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Wide_Stance_Barbell_Squat",
+        "imageReferences": [
+          "exercise-images/Wide_Stance_Barbell_Squat/0.webp",
+          "exercise-images/Wide_Stance_Barbell_Squat/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+          "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+          "Step away from the rack and position your legs using a wider-than-shoulder-width stance with the toes slightly pointed out. Keep your head up at all times as looking down will get you off balance, and also maintain a straight back. This will be your starting position.",
+          "Begin to slowly lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+          "Begin to raise the bar as you exhale by pushing the floor with the heel of your foot as you straighten the legs again and go back to the starting position.",
+          "Repeat for the recommended amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Wide_Stance_Barbell_Squat--front.mp4",
+        "side": "db-Wide_Stance_Barbell_Squat--side.mp4",
+        "poster": "db-Wide_Stance_Barbell_Squat--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Wide_Stance_Barbell_Squat:front",
+        "side": "prompts.jsonl#db-Wide_Stance_Barbell_Squat:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Wide_Stance_Barbell_Squat:front",
+          "exerciseId": "db-Wide_Stance_Barbell_Squat",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide_Stance_Barbell_Squat / Wide Stance Barbell Squat / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.\n2. Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.\n3. Step away from the rack and position your legs using a wider-than-shoulder-width stance with the toes slightly pointed out. Keep your head up at all times as looking down will get you off balance, and also maintain a straight back. This will be your starting position.\n4. Begin to slowly lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.\n5. Begin to raise the bar as you exhale by pushing the floor with the heel of your foot as you straighten the legs again and go back to the starting position.\n6. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Calves, Glutes, Hamstrings, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Wide_Stance_Barbell_Squat:side",
+          "exerciseId": "db-Wide_Stance_Barbell_Squat",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide_Stance_Barbell_Squat / Wide Stance Barbell Squat / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.\n2. Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.\n3. Step away from the rack and position your legs using a wider-than-shoulder-width stance with the toes slightly pointed out. Keep your head up at all times as looking down will get you off balance, and also maintain a straight back. This will be your starting position.\n4. Begin to slowly lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.\n5. Begin to raise the bar as you exhale by pushing the floor with the heel of your foot as you straighten the legs again and go back to the starting position.\n6. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Calves, Glutes, Hamstrings, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Wide_Stance_Stiff_Legs",
+      "title": "Wide Stance Stiff Legs",
+      "equipment": "Barbell",
+      "level": "intermediate",
+      "category": "olympic weightlifting",
+      "catalogGroups": [
+        "Hamstrings"
+      ],
+      "catalogSecondaryGroups": [
+        "Adductors",
+        "Glutes",
+        "Back"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Hamstrings"
+        ],
+        "secondary": [
+          "Adductors",
+          "Glutes",
+          "Back"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Wide_Stance_Stiff_Legs",
+        "imageReferences": [
+          "exercise-images/Wide_Stance_Stiff_Legs/0.webp",
+          "exercise-images/Wide_Stance_Stiff_Legs/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Begin with a barbell loaded on the floor. Adopt a wide stance, and then bend at the hips to grab the bar. Your hips should be as far back as possible, and your legs nearly straight. Keep your back straight, and your head and chest up. This will be your starting position.",
+          "Begin the movement be engaging the hips, driving them forward as you allow the arms to hang straight. Continue until you are standing straight up, and then slowly return the weight to the starting position. For successive reps, the weight need not touch the floor."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Wide_Stance_Stiff_Legs--front.mp4",
+        "side": "db-Wide_Stance_Stiff_Legs--side.mp4",
+        "poster": "db-Wide_Stance_Stiff_Legs--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Wide_Stance_Stiff_Legs:front",
+        "side": "prompts.jsonl#db-Wide_Stance_Stiff_Legs:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Wide_Stance_Stiff_Legs:front",
+          "exerciseId": "db-Wide_Stance_Stiff_Legs",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide_Stance_Stiff_Legs / Wide Stance Stiff Legs / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Begin with a barbell loaded on the floor. Adopt a wide stance, and then bend at the hips to grab the bar. Your hips should be as far back as possible, and your legs nearly straight. Keep your back straight, and your head and chest up. This will be your starting position.\n2. Begin the movement be engaging the hips, driving them forward as you allow the arms to hang straight. Continue until you are standing straight up, and then slowly return the weight to the starting position. For successive reps, the weight need not touch the floor.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Hamstrings; supporting Adductors, Glutes, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Wide_Stance_Stiff_Legs:side",
+          "exerciseId": "db-Wide_Stance_Stiff_Legs",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Wide_Stance_Stiff_Legs / Wide Stance Stiff Legs / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Begin with a barbell loaded on the floor. Adopt a wide stance, and then bend at the hips to grab the bar. Your hips should be as far back as possible, and your legs nearly straight. Keep your back straight, and your head and chest up. This will be your starting position.\n2. Begin the movement be engaging the hips, driving them forward as you allow the arms to hang straight. Continue until you are standing straight up, and then slowly return the weight to the starting position. For successive reps, the weight need not touch the floor.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Hamstrings; supporting Adductors, Glutes, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    }
+  ]
+}

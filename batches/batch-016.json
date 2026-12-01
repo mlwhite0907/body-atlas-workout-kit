@@ -1,0 +1,689 @@
+{
+  "batch": 16,
+  "exerciseCount": 10,
+  "exercises": [
+    {
+      "exerciseId": "db-Cable_Crunch",
+      "title": "Cable Crunch",
+      "equipment": "Cable",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Core"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Core"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Cable_Crunch",
+        "imageReferences": [
+          "exercise-images/Cable_Crunch/0.webp",
+          "exercise-images/Cable_Crunch/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Kneel below a high pulley that contains a rope attachment.",
+          "Grasp cable rope attachment and lower the rope until your hands are placed next to your face.",
+          "Flex your hips slightly and allow the weight to hyperextend the lower back. This will be your starting position.",
+          "With the hips stationary, flex the waist as you contract the abs so that the elbows travel towards the middle of the thighs. Exhale as you perform this portion of the movement and hold the contraction for a second.",
+          "Slowly return to the starting position as you inhale. Tip: Make sure that you keep constant tension on the abs throughout the movement. Also, do not choose a weight so heavy that the lower back handles the brunt of the work.",
+          "Repeat for the recommended amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Cable_Crunch--front.mp4",
+        "side": "db-Cable_Crunch--side.mp4",
+        "poster": "db-Cable_Crunch--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Cable_Crunch:front",
+        "side": "prompts.jsonl#db-Cable_Crunch:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Cable_Crunch:front",
+          "exerciseId": "db-Cable_Crunch",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Crunch / Cable Crunch / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Kneel below a high pulley that contains a rope attachment.\n2. Grasp cable rope attachment and lower the rope until your hands are placed next to your face.\n3. Flex your hips slightly and allow the weight to hyperextend the lower back. This will be your starting position.\n4. With the hips stationary, flex the waist as you contract the abs so that the elbows travel towards the middle of the thighs. Exhale as you perform this portion of the movement and hold the contraction for a second.\n5. Slowly return to the starting position as you inhale. Tip: Make sure that you keep constant tension on the abs throughout the movement. Also, do not choose a weight so heavy that the lower back handles the brunt of the work.\n6. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Core; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Cable_Crunch:side",
+          "exerciseId": "db-Cable_Crunch",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Crunch / Cable Crunch / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Kneel below a high pulley that contains a rope attachment.\n2. Grasp cable rope attachment and lower the rope until your hands are placed next to your face.\n3. Flex your hips slightly and allow the weight to hyperextend the lower back. This will be your starting position.\n4. With the hips stationary, flex the waist as you contract the abs so that the elbows travel towards the middle of the thighs. Exhale as you perform this portion of the movement and hold the contraction for a second.\n5. Slowly return to the starting position as you inhale. Tip: Make sure that you keep constant tension on the abs throughout the movement. Also, do not choose a weight so heavy that the lower back handles the brunt of the work.\n6. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Core; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Cable_Deadlifts",
+      "title": "Cable Deadlifts",
+      "equipment": "Cable",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Quads"
+      ],
+      "catalogSecondaryGroups": [
+        "Forearms",
+        "Glutes",
+        "Hamstrings",
+        "Back"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Quads"
+        ],
+        "secondary": [
+          "Forearms",
+          "Glutes",
+          "Hamstrings",
+          "Back"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Cable_Deadlifts",
+        "imageReferences": [
+          "exercise-images/Cable_Deadlifts/0.webp",
+          "exercise-images/Cable_Deadlifts/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Move the cables to the bottom of the towers and select an appropriate weight. Stand directly in between the uprights.",
+          "To begin, squat down be flexing your hips and knees until you can reach the handles.",
+          "After grasping them, begin your ascent. Driving through your heels extend your hips and knees keeping your hands hanging at your side. Keep your head and chest up throughout the movement.",
+          "After reaching a full standing position, Return to the starting position and repeat."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Cable_Deadlifts--front.mp4",
+        "side": "db-Cable_Deadlifts--side.mp4",
+        "poster": "db-Cable_Deadlifts--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Cable_Deadlifts:front",
+        "side": "prompts.jsonl#db-Cable_Deadlifts:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Cable_Deadlifts:front",
+          "exerciseId": "db-Cable_Deadlifts",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Deadlifts / Cable Deadlifts / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Move the cables to the bottom of the towers and select an appropriate weight. Stand directly in between the uprights.\n2. To begin, squat down be flexing your hips and knees until you can reach the handles.\n3. After grasping them, begin your ascent. Driving through your heels extend your hips and knees keeping your hands hanging at your side. Keep your head and chest up throughout the movement.\n4. After reaching a full standing position, Return to the starting position and repeat.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Forearms, Glutes, Hamstrings, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Cable_Deadlifts:side",
+          "exerciseId": "db-Cable_Deadlifts",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Deadlifts / Cable Deadlifts / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Move the cables to the bottom of the towers and select an appropriate weight. Stand directly in between the uprights.\n2. To begin, squat down be flexing your hips and knees until you can reach the handles.\n3. After grasping them, begin your ascent. Driving through your heels extend your hips and knees keeping your hands hanging at your side. Keep your head and chest up throughout the movement.\n4. After reaching a full standing position, Return to the starting position and repeat.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Forearms, Glutes, Hamstrings, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Cable_Hammer_Curls_-_Rope_Attachment",
+      "title": "Cable Hammer Curls - Rope Attachment",
+      "equipment": "Cable",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Biceps"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Biceps"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Cable_Hammer_Curls_-_Rope_Attachment",
+        "imageReferences": [
+          "exercise-images/Cable_Hammer_Curls_-_Rope_Attachment/0.webp",
+          "exercise-images/Cable_Hammer_Curls_-_Rope_Attachment/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Attach a rope attachment to a low pulley and stand facing the machine about 12 inches away from it.",
+          "Grasp the rope with a neutral (palms-in) grip and stand straight up keeping the natural arch of the back and your torso stationary.",
+          "Put your elbows in by your side and keep them there stationary during the entire movement. Tip: Only the forearms should move; not your upper arms. This will be your starting position.",
+          "Using your biceps, pull your arms up as you exhale until your biceps touch your forearms. Tip: Remember to keep the elbows in and your upper arms stationary.",
+          "After a 1 second contraction where you squeeze your biceps, slowly start to bring the weight back to the original position.",
+          "Repeat for the recommended amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "cyclic_motion_timing_review",
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Cable_Hammer_Curls_-_Rope_Attachment--front.mp4",
+        "side": "db-Cable_Hammer_Curls_-_Rope_Attachment--side.mp4",
+        "poster": "db-Cable_Hammer_Curls_-_Rope_Attachment--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Cable_Hammer_Curls_-_Rope_Attachment:front",
+        "side": "prompts.jsonl#db-Cable_Hammer_Curls_-_Rope_Attachment:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Cable_Hammer_Curls_-_Rope_Attachment:front",
+          "exerciseId": "db-Cable_Hammer_Curls_-_Rope_Attachment",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Hammer_Curls_-_Rope_Attachment / Cable Hammer Curls - Rope Attachment / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Attach a rope attachment to a low pulley and stand facing the machine about 12 inches away from it.\n2. Grasp the rope with a neutral (palms-in) grip and stand straight up keeping the natural arch of the back and your torso stationary.\n3. Put your elbows in by your side and keep them there stationary during the entire movement. Tip: Only the forearms should move; not your upper arms. This will be your starting position.\n4. Using your biceps, pull your arms up as you exhale until your biceps touch your forearms. Tip: Remember to keep the elbows in and your upper arms stationary.\n5. After a 1 second contraction where you squeeze your biceps, slowly start to bring the weight back to the original position.\n6. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Biceps; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: cyclic_motion_timing_review, muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Cable_Hammer_Curls_-_Rope_Attachment:side",
+          "exerciseId": "db-Cable_Hammer_Curls_-_Rope_Attachment",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Hammer_Curls_-_Rope_Attachment / Cable Hammer Curls - Rope Attachment / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Attach a rope attachment to a low pulley and stand facing the machine about 12 inches away from it.\n2. Grasp the rope with a neutral (palms-in) grip and stand straight up keeping the natural arch of the back and your torso stationary.\n3. Put your elbows in by your side and keep them there stationary during the entire movement. Tip: Only the forearms should move; not your upper arms. This will be your starting position.\n4. Using your biceps, pull your arms up as you exhale until your biceps touch your forearms. Tip: Remember to keep the elbows in and your upper arms stationary.\n5. After a 1 second contraction where you squeeze your biceps, slowly start to bring the weight back to the original position.\n6. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Biceps; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: cyclic_motion_timing_review, muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Cable_Hip_Adduction",
+      "title": "Cable Hip Adduction",
+      "equipment": "Cable",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Quads"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Quads"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Cable_Hip_Adduction",
+        "imageReferences": [
+          "exercise-images/Cable_Hip_Adduction/0.webp",
+          "exercise-images/Cable_Hip_Adduction/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Stand in front of a low pulley facing forward with one leg next to the pulley and the other one away.",
+          "Attach the ankle cuff to the cable and also to the ankle of the leg that is next to the pulley.",
+          "Now step out and away from the stack with a wide stance and grasp the bar of the pulley system.",
+          "Stand on the foot that does not have the ankle cuff (the far foot) and allow the leg with the cuff to be pulled towards the low pulley. This will be your starting position.",
+          "Now perform the movement by moving the leg with the ankle cuff in front of the far leg by using the inner thighs to abduct the hip. Breathe out during this portion of the movement.",
+          "Slowly return to the starting position as you breathe in.",
+          "Repeat for the recommended amount of repetitions and then repeat the same movement with the opposite leg."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Cable_Hip_Adduction--front.mp4",
+        "side": "db-Cable_Hip_Adduction--side.mp4",
+        "poster": "db-Cable_Hip_Adduction--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Cable_Hip_Adduction:front",
+        "side": "prompts.jsonl#db-Cable_Hip_Adduction:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Cable_Hip_Adduction:front",
+          "exerciseId": "db-Cable_Hip_Adduction",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Hip_Adduction / Cable Hip Adduction / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Stand in front of a low pulley facing forward with one leg next to the pulley and the other one away.\n2. Attach the ankle cuff to the cable and also to the ankle of the leg that is next to the pulley.\n3. Now step out and away from the stack with a wide stance and grasp the bar of the pulley system.\n4. Stand on the foot that does not have the ankle cuff (the far foot) and allow the leg with the cuff to be pulled towards the low pulley. This will be your starting position.\n5. Now perform the movement by moving the leg with the ankle cuff in front of the far leg by using the inner thighs to abduct the hip. Breathe out during this portion of the movement.\n6. Slowly return to the starting position as you breathe in.\n7. Repeat for the recommended amount of repetitions and then repeat the same movement with the opposite leg.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Cable_Hip_Adduction:side",
+          "exerciseId": "db-Cable_Hip_Adduction",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Hip_Adduction / Cable Hip Adduction / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Stand in front of a low pulley facing forward with one leg next to the pulley and the other one away.\n2. Attach the ankle cuff to the cable and also to the ankle of the leg that is next to the pulley.\n3. Now step out and away from the stack with a wide stance and grasp the bar of the pulley system.\n4. Stand on the foot that does not have the ankle cuff (the far foot) and allow the leg with the cuff to be pulled towards the low pulley. This will be your starting position.\n5. Now perform the movement by moving the leg with the ankle cuff in front of the far leg by using the inner thighs to abduct the hip. Breathe out during this portion of the movement.\n6. Slowly return to the starting position as you breathe in.\n7. Repeat for the recommended amount of repetitions and then repeat the same movement with the opposite leg.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Cable_Incline_Pushdown",
+      "title": "Cable Incline Pushdown",
+      "equipment": "Cable",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Back"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Back"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Cable_Incline_Pushdown",
+        "imageReferences": [
+          "exercise-images/Cable_Incline_Pushdown/0.webp",
+          "exercise-images/Cable_Incline_Pushdown/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Lie on incline an bench facing away from a high pulley machine that has a straight bar attachment on it.",
+          "Grasp the straight bar attachment overhead with a pronated (overhand; palms down) shoulder width grip and extend your arms in front of you. The bar should be around 2 inches away from your upper thighs. This will be your starting position.",
+          "Keeping the upper arms stationary, lift your arms back in a semi circle until the bar is straight over your head. Breathe in during this portion of the movement.",
+          "Slowly go back to the starting position using your lats and hold the contraction once you reach the starting position. Breathe out during the execution of this movement.",
+          "Repeat for the recommended amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Cable_Incline_Pushdown--front.mp4",
+        "side": "db-Cable_Incline_Pushdown--side.mp4",
+        "poster": "db-Cable_Incline_Pushdown--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Cable_Incline_Pushdown:front",
+        "side": "prompts.jsonl#db-Cable_Incline_Pushdown:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Cable_Incline_Pushdown:front",
+          "exerciseId": "db-Cable_Incline_Pushdown",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Incline_Pushdown / Cable Incline Pushdown / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie on incline an bench facing away from a high pulley machine that has a straight bar attachment on it.\n2. Grasp the straight bar attachment overhead with a pronated (overhand; palms down) shoulder width grip and extend your arms in front of you. The bar should be around 2 inches away from your upper thighs. This will be your starting position.\n3. Keeping the upper arms stationary, lift your arms back in a semi circle until the bar is straight over your head. Breathe in during this portion of the movement.\n4. Slowly go back to the starting position using your lats and hold the contraction once you reach the starting position. Breathe out during the execution of this movement.\n5. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Cable_Incline_Pushdown:side",
+          "exerciseId": "db-Cable_Incline_Pushdown",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Incline_Pushdown / Cable Incline Pushdown / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie on incline an bench facing away from a high pulley machine that has a straight bar attachment on it.\n2. Grasp the straight bar attachment overhead with a pronated (overhand; palms down) shoulder width grip and extend your arms in front of you. The bar should be around 2 inches away from your upper thighs. This will be your starting position.\n3. Keeping the upper arms stationary, lift your arms back in a semi circle until the bar is straight over your head. Breathe in during this portion of the movement.\n4. Slowly go back to the starting position using your lats and hold the contraction once you reach the starting position. Breathe out during the execution of this movement.\n5. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Cable_Incline_Triceps_Extension",
+      "title": "Cable Incline Triceps Extension",
+      "equipment": "Cable",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Triceps"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Triceps"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Cable_Incline_Triceps_Extension",
+        "imageReferences": [
+          "exercise-images/Cable_Incline_Triceps_Extension/0.webp",
+          "exercise-images/Cable_Incline_Triceps_Extension/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Lie on incline an bench facing away from a high pulley machine that has a straight bar attachment on it.",
+          "Grasp the straight bar attachment overhead with a pronated (overhand; palms down) narrow grip (less than shoulder width) and keep your elbows tucked in to your sides. Your upper arms should create around a 25 degree angle when measured from the floor.",
+          "Keeping the upper arms stationary, extend the arms as you flex the triceps. Breathe out during this portion of the movement and hold the contraction for a second.",
+          "Slowly go back to the starting position.",
+          "Repeat for the recommended amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Cable_Incline_Triceps_Extension--front.mp4",
+        "side": "db-Cable_Incline_Triceps_Extension--side.mp4",
+        "poster": "db-Cable_Incline_Triceps_Extension--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Cable_Incline_Triceps_Extension:front",
+        "side": "prompts.jsonl#db-Cable_Incline_Triceps_Extension:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Cable_Incline_Triceps_Extension:front",
+          "exerciseId": "db-Cable_Incline_Triceps_Extension",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Incline_Triceps_Extension / Cable Incline Triceps Extension / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie on incline an bench facing away from a high pulley machine that has a straight bar attachment on it.\n2. Grasp the straight bar attachment overhead with a pronated (overhand; palms down) narrow grip (less than shoulder width) and keep your elbows tucked in to your sides. Your upper arms should create around a 25 degree angle when measured from the floor.\n3. Keeping the upper arms stationary, extend the arms as you flex the triceps. Breathe out during this portion of the movement and hold the contraction for a second.\n4. Slowly go back to the starting position.\n5. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Triceps; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Cable_Incline_Triceps_Extension:side",
+          "exerciseId": "db-Cable_Incline_Triceps_Extension",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Incline_Triceps_Extension / Cable Incline Triceps Extension / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie on incline an bench facing away from a high pulley machine that has a straight bar attachment on it.\n2. Grasp the straight bar attachment overhead with a pronated (overhand; palms down) narrow grip (less than shoulder width) and keep your elbows tucked in to your sides. Your upper arms should create around a 25 degree angle when measured from the floor.\n3. Keeping the upper arms stationary, extend the arms as you flex the triceps. Breathe out during this portion of the movement and hold the contraction for a second.\n4. Slowly go back to the starting position.\n5. Repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Triceps; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Cable_Internal_Rotation",
+      "title": "Cable Internal Rotation",
+      "equipment": "Cable",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Shoulders"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Shoulders"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Cable_Internal_Rotation",
+        "imageReferences": [
+          "exercise-images/Cable_Internal_Rotation/0.webp",
+          "exercise-images/Cable_Internal_Rotation/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Sit next to a low pulley sideways (with legs stretched in front of you or crossed) and grasp the single hand cable attachment with the arm nearest to the cable. Tip: If you can adjust the pulley's height, you can use a flat bench to sit on instead.",
+          "Position the elbow against your side with the elbow bent at 90° and the arm pointing towards the pulley. This will be your starting position.",
+          "Pull the single hand cable attachment toward your body by internally rotating your shoulder until your forearm is across your abs. You will be creating an imaginary semi-circle. Tip: The forearm should be perpendicular to your torso at all times.",
+          "Slowly go back to the initial position.",
+          "Repeat for the recommended amount of repetitions and then repeat the movement with the next arm."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Cable_Internal_Rotation--front.mp4",
+        "side": "db-Cable_Internal_Rotation--side.mp4",
+        "poster": "db-Cable_Internal_Rotation--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Cable_Internal_Rotation:front",
+        "side": "prompts.jsonl#db-Cable_Internal_Rotation:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Cable_Internal_Rotation:front",
+          "exerciseId": "db-Cable_Internal_Rotation",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Internal_Rotation / Cable Internal Rotation / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Sit next to a low pulley sideways (with legs stretched in front of you or crossed) and grasp the single hand cable attachment with the arm nearest to the cable. Tip: If you can adjust the pulley's height, you can use a flat bench to sit on instead.\n2. Position the elbow against your side with the elbow bent at 90° and the arm pointing towards the pulley. This will be your starting position.\n3. Pull the single hand cable attachment toward your body by internally rotating your shoulder until your forearm is across your abs. You will be creating an imaginary semi-circle. Tip: The forearm should be perpendicular to your torso at all times.\n4. Slowly go back to the initial position.\n5. Repeat for the recommended amount of repetitions and then repeat the movement with the next arm.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Shoulders; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Cable_Internal_Rotation:side",
+          "exerciseId": "db-Cable_Internal_Rotation",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Internal_Rotation / Cable Internal Rotation / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Sit next to a low pulley sideways (with legs stretched in front of you or crossed) and grasp the single hand cable attachment with the arm nearest to the cable. Tip: If you can adjust the pulley's height, you can use a flat bench to sit on instead.\n2. Position the elbow against your side with the elbow bent at 90° and the arm pointing towards the pulley. This will be your starting position.\n3. Pull the single hand cable attachment toward your body by internally rotating your shoulder until your forearm is across your abs. You will be creating an imaginary semi-circle. Tip: The forearm should be perpendicular to your torso at all times.\n4. Slowly go back to the initial position.\n5. Repeat for the recommended amount of repetitions and then repeat the movement with the next arm.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Shoulders; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Cable_Iron_Cross",
+      "title": "Cable Iron Cross",
+      "equipment": "Cable",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Chest"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Chest"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Cable_Iron_Cross",
+        "imageReferences": [
+          "exercise-images/Cable_Iron_Cross/0.webp",
+          "exercise-images/Cable_Iron_Cross/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Begin by moving the pulleys to the high position, select the resistance to be used, and take a handle in each hand.",
+          "Stand directly between both pulleys with your arms extended out to your sides. Your head and chest should be up while your arms form a \"T\". This will be your starting position.",
+          "Keeping the elbows extended, pull your arms straight to your sides.",
+          "Return your arms back to the starting position after a pause at the peak contraction.",
+          "Continue the movement for the prescribed number of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "specialist_form_review",
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Cable_Iron_Cross--front.mp4",
+        "side": "db-Cable_Iron_Cross--side.mp4",
+        "poster": "db-Cable_Iron_Cross--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Cable_Iron_Cross:front",
+        "side": "prompts.jsonl#db-Cable_Iron_Cross:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Cable_Iron_Cross:front",
+          "exerciseId": "db-Cable_Iron_Cross",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Iron_Cross / Cable Iron Cross / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Begin by moving the pulleys to the high position, select the resistance to be used, and take a handle in each hand.\n2. Stand directly between both pulleys with your arms extended out to your sides. Your head and chest should be up while your arms form a \"T\". This will be your starting position.\n3. Keeping the elbows extended, pull your arms straight to your sides.\n4. Return your arms back to the starting position after a pause at the peak contraction.\n5. Continue the movement for the prescribed number of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: specialist_form_review, muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Cable_Iron_Cross:side",
+          "exerciseId": "db-Cable_Iron_Cross",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Iron_Cross / Cable Iron Cross / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Begin by moving the pulleys to the high position, select the resistance to be used, and take a handle in each hand.\n2. Stand directly between both pulleys with your arms extended out to your sides. Your head and chest should be up while your arms form a \"T\". This will be your starting position.\n3. Keeping the elbows extended, pull your arms straight to your sides.\n4. Return your arms back to the starting position after a pause at the peak contraction.\n5. Continue the movement for the prescribed number of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Chest; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: specialist_form_review, muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Cable_Judo_Flip",
+      "title": "Cable Judo Flip",
+      "equipment": "Cable",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Core"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Core"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Cable_Judo_Flip",
+        "imageReferences": [
+          "exercise-images/Cable_Judo_Flip/0.webp",
+          "exercise-images/Cable_Judo_Flip/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Connect a rope attachment to a tower, and move the cable to the lowest pulley position. Stand with your side to the cable with a wide stance, and grab the rope with both hands.",
+          "Twist your body away from the pulley as you bring the rope over your shoulder like you're performing a judo flip.",
+          "Shift your weight between your feet as you twist and crunch forward, pulling the cable downward.",
+          "Return to the starting position and repeat until failure.",
+          "Then, reposition and repeat the same series of movements on the opposite side."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Cable_Judo_Flip--front.mp4",
+        "side": "db-Cable_Judo_Flip--side.mp4",
+        "poster": "db-Cable_Judo_Flip--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Cable_Judo_Flip:front",
+        "side": "prompts.jsonl#db-Cable_Judo_Flip:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Cable_Judo_Flip:front",
+          "exerciseId": "db-Cable_Judo_Flip",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Judo_Flip / Cable Judo Flip / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Connect a rope attachment to a tower, and move the cable to the lowest pulley position. Stand with your side to the cable with a wide stance, and grab the rope with both hands.\n2. Twist your body away from the pulley as you bring the rope over your shoulder like you're performing a judo flip.\n3. Shift your weight between your feet as you twist and crunch forward, pulling the cable downward.\n4. Return to the starting position and repeat until failure.\n5. Then, reposition and repeat the same series of movements on the opposite side.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Core; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Cable_Judo_Flip:side",
+          "exerciseId": "db-Cable_Judo_Flip",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Judo_Flip / Cable Judo Flip / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Connect a rope attachment to a tower, and move the cable to the lowest pulley position. Stand with your side to the cable with a wide stance, and grab the rope with both hands.\n2. Twist your body away from the pulley as you bring the rope over your shoulder like you're performing a judo flip.\n3. Shift your weight between your feet as you twist and crunch forward, pulling the cable downward.\n4. Return to the starting position and repeat until failure.\n5. Then, reposition and repeat the same series of movements on the opposite side.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Core; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Cable_Lying_Triceps_Extension",
+      "title": "Cable Lying Triceps Extension",
+      "equipment": "Cable",
+      "level": "beginner",
+      "category": "strength",
+      "catalogGroups": [
+        "Triceps"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Triceps"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Cable_Lying_Triceps_Extension",
+        "imageReferences": [
+          "exercise-images/Cable_Lying_Triceps_Extension/0.webp",
+          "exercise-images/Cable_Lying_Triceps_Extension/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Lie on a flat bench and grasp the straight bar attachment of a low pulley with a narrow overhand grip. Tip: The easiest way to do this is to have someone hand you the bar as you lay down.",
+          "With your arms extended, position the bar over your torso. Your arms and your torso should create a 90-degree angle. This will be your starting position.",
+          "Lower the bar by bending at the elbow while keeping the upper arms stationary and elbows in. Go down until the bar lightly touches your forehead. Breathe in as you perform this portion of the movement.",
+          "Flex the triceps as you lift the bar back to its starting position. Exhale as you perform this portion of the movement.",
+          "Hold for a second at the contracted position and repeat for the recommended amount of repetitions."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Cable_Lying_Triceps_Extension--front.mp4",
+        "side": "db-Cable_Lying_Triceps_Extension--side.mp4",
+        "poster": "db-Cable_Lying_Triceps_Extension--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Cable_Lying_Triceps_Extension:front",
+        "side": "prompts.jsonl#db-Cable_Lying_Triceps_Extension:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Cable_Lying_Triceps_Extension:front",
+          "exerciseId": "db-Cable_Lying_Triceps_Extension",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Lying_Triceps_Extension / Cable Lying Triceps Extension / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie on a flat bench and grasp the straight bar attachment of a low pulley with a narrow overhand grip. Tip: The easiest way to do this is to have someone hand you the bar as you lay down.\n2. With your arms extended, position the bar over your torso. Your arms and your torso should create a 90-degree angle. This will be your starting position.\n3. Lower the bar by bending at the elbow while keeping the upper arms stationary and elbows in. Go down until the bar lightly touches your forehead. Breathe in as you perform this portion of the movement.\n4. Flex the triceps as you lift the bar back to its starting position. Exhale as you perform this portion of the movement.\n5. Hold for a second at the contracted position and repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Triceps; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Cable_Lying_Triceps_Extension:side",
+          "exerciseId": "db-Cable_Lying_Triceps_Extension",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Cable_Lying_Triceps_Extension / Cable Lying Triceps Extension / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Cable. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lie on a flat bench and grasp the straight bar attachment of a low pulley with a narrow overhand grip. Tip: The easiest way to do this is to have someone hand you the bar as you lay down.\n2. With your arms extended, position the bar over your torso. Your arms and your torso should create a 90-degree angle. This will be your starting position.\n3. Lower the bar by bending at the elbow while keeping the upper arms stationary and elbows in. Go down until the bar lightly touches your forehead. Breathe in as you perform this portion of the movement.\n4. Flex the triceps as you lift the bar back to its starting position. Exhale as you perform this portion of the movement.\n5. Hold for a second at the contracted position and repeat for the recommended amount of repetitions.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Triceps; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    }
+  ]
+}

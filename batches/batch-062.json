@@ -1,0 +1,725 @@
+{
+  "batch": 62,
+  "exerciseCount": 10,
+  "exercises": [
+    {
+      "exerciseId": "db-Quadriceps-SMR",
+      "title": "Quadriceps-SMR",
+      "equipment": "Foam roller",
+      "level": "intermediate",
+      "category": "stretching",
+      "catalogGroups": [
+        "Quads"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Quads"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Quadriceps-SMR",
+        "imageReferences": [
+          "exercise-images/Quadriceps-SMR/0.webp",
+          "exercise-images/Quadriceps-SMR/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Lay facedown on the floor with your weight supported by your hands or forearms. Place a foam roll underneath one leg on the quadriceps, and keep the foot off of the ground. Make sure to relax the leg as much as possible. This will be your starting position.",
+          "Shifting as much weight onto the leg to be stretched as is tolerable, roll over the foam from above the knee to below the hip, holding points of tension for 10-30 seconds. Switch sides."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "hold_or_mobility_timing_review",
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Quadriceps-SMR--front.mp4",
+        "side": "db-Quadriceps-SMR--side.mp4",
+        "poster": "db-Quadriceps-SMR--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Quadriceps-SMR:front",
+        "side": "prompts.jsonl#db-Quadriceps-SMR:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Quadriceps-SMR:front",
+          "exerciseId": "db-Quadriceps-SMR",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Quadriceps-SMR / Quadriceps-SMR / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Foam roller. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lay facedown on the floor with your weight supported by your hands or forearms. Place a foam roll underneath one leg on the quadriceps, and keep the foot off of the ground. Make sure to relax the leg as much as possible. This will be your starting position.\n2. Shifting as much weight onto the leg to be stretched as is tolerable, roll over the foam from above the knee to below the hip, holding points of tension for 10-30 seconds. Switch sides.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: hold_or_mobility_timing_review, muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Quadriceps-SMR:side",
+          "exerciseId": "db-Quadriceps-SMR",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Quadriceps-SMR / Quadriceps-SMR / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Foam roller. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Lay facedown on the floor with your weight supported by your hands or forearms. Place a foam roll underneath one leg on the quadriceps, and keep the foot off of the ground. Make sure to relax the leg as much as possible. This will be your starting position.\n2. Shifting as much weight onto the leg to be stretched as is tolerable, roll over the foam from above the knee to below the hip, holding points of tension for 10-30 seconds. Switch sides.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: hold_or_mobility_timing_review, muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Quick_Leap",
+      "title": "Quick Leap",
+      "equipment": "Other",
+      "level": "beginner",
+      "category": "plyometrics",
+      "catalogGroups": [
+        "Quads"
+      ],
+      "catalogSecondaryGroups": [
+        "Calves",
+        "Hamstrings"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Quads"
+        ],
+        "secondary": [
+          "Calves",
+          "Hamstrings"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Quick_Leap",
+        "imageReferences": [
+          "exercise-images/Quick_Leap/0.webp",
+          "exercise-images/Quick_Leap/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "You will need a box for this exerise.",
+          "Begin facing the box standing 1-2 feet from its edge.",
+          "By utilizing your hips, hop onto the box, landing on both legs. Ensure that you land with your legs bent and your feet flat.",
+          "Immediately upon landing, fully extend through the entire body and swing your arms overhead to explode off of the box. Use your legs to absorb the impact of landing."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "equipment_needs_confirmation"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Quick_Leap--front.mp4",
+        "side": "db-Quick_Leap--side.mp4",
+        "poster": "db-Quick_Leap--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Quick_Leap:front",
+        "side": "prompts.jsonl#db-Quick_Leap:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Quick_Leap:front",
+          "exerciseId": "db-Quick_Leap",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Quick_Leap / Quick Leap / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Other. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. You will need a box for this exerise.\n2. Begin facing the box standing 1-2 feet from its edge.\n3. By utilizing your hips, hop onto the box, landing on both legs. Ensure that you land with your legs bent and your feet flat.\n4. Immediately upon landing, fully extend through the entire body and swing your arms overhead to explode off of the box. Use your legs to absorb the impact of landing.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Calves, Hamstrings. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: equipment_needs_confirmation.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Quick_Leap:side",
+          "exerciseId": "db-Quick_Leap",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Quick_Leap / Quick Leap / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Other. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. You will need a box for this exerise.\n2. Begin facing the box standing 1-2 feet from its edge.\n3. By utilizing your hips, hop onto the box, landing on both legs. Ensure that you land with your legs bent and your feet flat.\n4. Immediately upon landing, fully extend through the entire body and swing your arms overhead to explode off of the box. Use your legs to absorb the impact of landing.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Calves, Hamstrings. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: equipment_needs_confirmation.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Rack_Delivery",
+      "title": "Rack Delivery",
+      "equipment": "Barbell",
+      "level": "intermediate",
+      "category": "olympic weightlifting",
+      "catalogGroups": [
+        "Shoulders"
+      ],
+      "catalogSecondaryGroups": [
+        "Forearms",
+        "Back"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Shoulders"
+        ],
+        "secondary": [
+          "Forearms",
+          "Back"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Rack_Delivery",
+        "imageReferences": [
+          "exercise-images/Rack_Delivery/0.webp",
+          "exercise-images/Rack_Delivery/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "This drill teaches the delivery of the barbell to the rack position on the shoulders. Begin holding a bar in the scarecrow position, with the upper arms parallel to the floor, and the forearms hanging down. Use a hook grip, with your fingers wrapped over your thumbs.",
+          "Begin by rotating the elbows around the bar, delivering the bar to the shoulders. As your elbows come forward, relax your grip. The shoulders should be protracted, providing a shelf for the bar, which should lightly contact the throat.",
+          "It is important that the bar stay close to the body at all times, as with a heavier load any distance will result in an unwanted collision. As the movement becomes smoother, speed and load can be increased before progressing further."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Rack_Delivery--front.mp4",
+        "side": "db-Rack_Delivery--side.mp4",
+        "poster": "db-Rack_Delivery--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Rack_Delivery:front",
+        "side": "prompts.jsonl#db-Rack_Delivery:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Rack_Delivery:front",
+          "exerciseId": "db-Rack_Delivery",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Rack_Delivery / Rack Delivery / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. This drill teaches the delivery of the barbell to the rack position on the shoulders. Begin holding a bar in the scarecrow position, with the upper arms parallel to the floor, and the forearms hanging down. Use a hook grip, with your fingers wrapped over your thumbs.\n2. Begin by rotating the elbows around the bar, delivering the bar to the shoulders. As your elbows come forward, relax your grip. The shoulders should be protracted, providing a shelf for the bar, which should lightly contact the throat.\n3. It is important that the bar stay close to the body at all times, as with a heavier load any distance will result in an unwanted collision. As the movement becomes smoother, speed and load can be increased before progressing further.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Shoulders; supporting Forearms, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Rack_Delivery:side",
+          "exerciseId": "db-Rack_Delivery",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Rack_Delivery / Rack Delivery / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. This drill teaches the delivery of the barbell to the rack position on the shoulders. Begin holding a bar in the scarecrow position, with the upper arms parallel to the floor, and the forearms hanging down. Use a hook grip, with your fingers wrapped over your thumbs.\n2. Begin by rotating the elbows around the bar, delivering the bar to the shoulders. As your elbows come forward, relax your grip. The shoulders should be protracted, providing a shelf for the bar, which should lightly contact the throat.\n3. It is important that the bar stay close to the body at all times, as with a heavier load any distance will result in an unwanted collision. As the movement becomes smoother, speed and load can be increased before progressing further.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Shoulders; supporting Forearms, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Rack_Pull_with_Bands",
+      "title": "Rack Pull with Bands",
+      "equipment": "Barbell",
+      "level": "intermediate",
+      "category": "powerlifting",
+      "catalogGroups": [
+        "Back"
+      ],
+      "catalogSecondaryGroups": [
+        "Forearms",
+        "Glutes",
+        "Hamstrings",
+        "Quads",
+        "Back"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Back"
+        ],
+        "secondary": [
+          "Forearms",
+          "Glutes",
+          "Hamstrings",
+          "Quads",
+          "Back"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Rack_Pull_with_Bands",
+        "imageReferences": [
+          "exercise-images/Rack_Pull_with_Bands/0.webp",
+          "exercise-images/Rack_Pull_with_Bands/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Set up in a power rack with the bar on the pins. The pins should be set to the desired point; just below the knees, just above, or in the mid thigh position. Attach bands to the base of the rack, or secure them with dumbbells. Attach the other end to the bar. You may need to choke the bands to provide tension.",
+          "Position yourself against the bar in proper deadlifting position. Your feet should be under your hips, your grip shoulder width, back arched, and hips back to engage the hamstrings. Since the weight is typically heavy, you may use a mixed grip, a hook grip, or use straps to aid in holding the weight.",
+          "With your head looking forward, extend through the hips and knees, pulling the weight up and back until lockout. Be sure to pull your shoulders back as you complete the movement. Return the weight to the pins and repeat."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Rack_Pull_with_Bands--front.mp4",
+        "side": "db-Rack_Pull_with_Bands--side.mp4",
+        "poster": "db-Rack_Pull_with_Bands--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Rack_Pull_with_Bands:front",
+        "side": "prompts.jsonl#db-Rack_Pull_with_Bands:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Rack_Pull_with_Bands:front",
+          "exerciseId": "db-Rack_Pull_with_Bands",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Rack_Pull_with_Bands / Rack Pull with Bands / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Set up in a power rack with the bar on the pins. The pins should be set to the desired point; just below the knees, just above, or in the mid thigh position. Attach bands to the base of the rack, or secure them with dumbbells. Attach the other end to the bar. You may need to choke the bands to provide tension.\n2. Position yourself against the bar in proper deadlifting position. Your feet should be under your hips, your grip shoulder width, back arched, and hips back to engage the hamstrings. Since the weight is typically heavy, you may use a mixed grip, a hook grip, or use straps to aid in holding the weight.\n3. With your head looking forward, extend through the hips and knees, pulling the weight up and back until lockout. Be sure to pull your shoulders back as you complete the movement. Return the weight to the pins and repeat.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Forearms, Glutes, Hamstrings, Quads, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Rack_Pull_with_Bands:side",
+          "exerciseId": "db-Rack_Pull_with_Bands",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Rack_Pull_with_Bands / Rack Pull with Bands / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Set up in a power rack with the bar on the pins. The pins should be set to the desired point; just below the knees, just above, or in the mid thigh position. Attach bands to the base of the rack, or secure them with dumbbells. Attach the other end to the bar. You may need to choke the bands to provide tension.\n2. Position yourself against the bar in proper deadlifting position. Your feet should be under your hips, your grip shoulder width, back arched, and hips back to engage the hamstrings. Since the weight is typically heavy, you may use a mixed grip, a hook grip, or use straps to aid in holding the weight.\n3. With your head looking forward, extend through the hips and knees, pulling the weight up and back until lockout. Be sure to pull your shoulders back as you complete the movement. Return the weight to the pins and repeat.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Forearms, Glutes, Hamstrings, Quads, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Rack_Pulls",
+      "title": "Rack Pulls",
+      "equipment": "Barbell",
+      "level": "intermediate",
+      "category": "powerlifting",
+      "catalogGroups": [
+        "Back"
+      ],
+      "catalogSecondaryGroups": [
+        "Forearms",
+        "Glutes",
+        "Hamstrings",
+        "Back"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Back"
+        ],
+        "secondary": [
+          "Forearms",
+          "Glutes",
+          "Hamstrings",
+          "Back"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Rack_Pulls",
+        "imageReferences": [
+          "exercise-images/Rack_Pulls/0.webp",
+          "exercise-images/Rack_Pulls/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Set up in a power rack with the bar on the pins. The pins should be set to the desired point; just below the knees, just above, or in the mid thigh position. Position yourself against the bar in proper deadlifting position. Your feet should be under your hips, your grip shoulder width, back arched, and hips back to engage the hamstrings. Since the weight is typically heavy, you may use a mixed grip, a hook grip, or use straps to aid in holding the weight.",
+          "With your head looking forward, extend through the hips and knees, pulling the weight up and back until lockout. Be sure to pull your shoulders back as you complete the movement.",
+          "Return the weight to the pins and repeat."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Rack_Pulls--front.mp4",
+        "side": "db-Rack_Pulls--side.mp4",
+        "poster": "db-Rack_Pulls--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Rack_Pulls:front",
+        "side": "prompts.jsonl#db-Rack_Pulls:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Rack_Pulls:front",
+          "exerciseId": "db-Rack_Pulls",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Rack_Pulls / Rack Pulls / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Set up in a power rack with the bar on the pins. The pins should be set to the desired point; just below the knees, just above, or in the mid thigh position. Position yourself against the bar in proper deadlifting position. Your feet should be under your hips, your grip shoulder width, back arched, and hips back to engage the hamstrings. Since the weight is typically heavy, you may use a mixed grip, a hook grip, or use straps to aid in holding the weight.\n2. With your head looking forward, extend through the hips and knees, pulling the weight up and back until lockout. Be sure to pull your shoulders back as you complete the movement.\n3. Return the weight to the pins and repeat.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Forearms, Glutes, Hamstrings, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Rack_Pulls:side",
+          "exerciseId": "db-Rack_Pulls",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Rack_Pulls / Rack Pulls / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Set up in a power rack with the bar on the pins. The pins should be set to the desired point; just below the knees, just above, or in the mid thigh position. Position yourself against the bar in proper deadlifting position. Your feet should be under your hips, your grip shoulder width, back arched, and hips back to engage the hamstrings. Since the weight is typically heavy, you may use a mixed grip, a hook grip, or use straps to aid in holding the weight.\n2. With your head looking forward, extend through the hips and knees, pulling the weight up and back until lockout. Be sure to pull your shoulders back as you complete the movement.\n3. Return the weight to the pins and repeat.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Back; supporting Forearms, Glutes, Hamstrings, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Rear_Leg_Raises",
+      "title": "Rear Leg Raises",
+      "equipment": "Bodyweight",
+      "level": "beginner",
+      "category": "stretching",
+      "catalogGroups": [
+        "Quads"
+      ],
+      "catalogSecondaryGroups": [],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Quads"
+        ],
+        "secondary": [],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Rear_Leg_Raises",
+        "imageReferences": [
+          "exercise-images/Rear_Leg_Raises/0.webp",
+          "exercise-images/Rear_Leg_Raises/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Place yourself on your hands knees on an exercise mat. Your head should be looking forward and the bend of the knees should create a 90-degree angle between the hamstrings and the calves. This will be your starting position.",
+          "Extend one leg up and behind you. The knee and hip should both extend. Repeat for 5-10 repetitions, and then switch sides."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "hold_or_mobility_timing_review",
+        "muscle_role_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Rear_Leg_Raises--front.mp4",
+        "side": "db-Rear_Leg_Raises--side.mp4",
+        "poster": "db-Rear_Leg_Raises--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Rear_Leg_Raises:front",
+        "side": "prompts.jsonl#db-Rear_Leg_Raises:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Rear_Leg_Raises:front",
+          "exerciseId": "db-Rear_Leg_Raises",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Rear_Leg_Raises / Rear Leg Raises / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Bodyweight. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Place yourself on your hands knees on an exercise mat. Your head should be looking forward and the bend of the knees should create a 90-degree angle between the hamstrings and the calves. This will be your starting position.\n2. Extend one leg up and behind you. The knee and hip should both extend. Repeat for 5-10 repetitions, and then switch sides.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: hold_or_mobility_timing_review, muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Rear_Leg_Raises:side",
+          "exerciseId": "db-Rear_Leg_Raises",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Rear_Leg_Raises / Rear Leg Raises / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Bodyweight. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Place yourself on your hands knees on an exercise mat. Your head should be looking forward and the bend of the knees should create a 90-degree angle between the hamstrings and the calves. This will be your starting position.\n2. Extend one leg up and behind you. The knee and hip should both extend. Repeat for 5-10 repetitions, and then switch sides.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting not yet specified; requires review. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: hold_or_mobility_timing_review, muscle_role_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Recumbent_Bike",
+      "title": "Recumbent Bike",
+      "equipment": "Machine",
+      "level": "beginner",
+      "category": "cardio",
+      "catalogGroups": [
+        "Quads"
+      ],
+      "catalogSecondaryGroups": [
+        "Calves",
+        "Glutes",
+        "Hamstrings"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Quads"
+        ],
+        "secondary": [
+          "Calves",
+          "Glutes",
+          "Hamstrings"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Recumbent_Bike",
+        "imageReferences": [
+          "exercise-images/Recumbent_Bike/0.webp",
+          "exercise-images/Recumbent_Bike/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "To begin, seat yourself on the bike and adjust the seat to your height.",
+          "Select the desired option from the menu. You may have to start pedaling to turn it on. You can use the manual setting, or you can select a program to use. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. The level of resistance can be changed throughout the workout. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.",
+          "Recumbent bikes offer convenience, cardiovascular benefits, and have less impact than other activities. A 150 lb person will burn about 230 calories cycling at a moderate rate for 30 minutes, compared to 450 calories or more running."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "cyclic_motion_timing_review"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Recumbent_Bike--front.mp4",
+        "side": "db-Recumbent_Bike--side.mp4",
+        "poster": "db-Recumbent_Bike--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Recumbent_Bike:front",
+        "side": "prompts.jsonl#db-Recumbent_Bike:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Recumbent_Bike:front",
+          "exerciseId": "db-Recumbent_Bike",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Recumbent_Bike / Recumbent Bike / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. To begin, seat yourself on the bike and adjust the seat to your height.\n2. Select the desired option from the menu. You may have to start pedaling to turn it on. You can use the manual setting, or you can select a program to use. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. The level of resistance can be changed throughout the workout. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.\n3. Recumbent bikes offer convenience, cardiovascular benefits, and have less impact than other activities. A 150 lb person will burn about 230 calories cycling at a moderate rate for 30 minutes, compared to 450 calories or more running.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Calves, Glutes, Hamstrings. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: cyclic_motion_timing_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Recumbent_Bike:side",
+          "exerciseId": "db-Recumbent_Bike",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Recumbent_Bike / Recumbent Bike / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Machine. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. To begin, seat yourself on the bike and adjust the seat to your height.\n2. Select the desired option from the menu. You may have to start pedaling to turn it on. You can use the manual setting, or you can select a program to use. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. The level of resistance can be changed throughout the workout. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.\n3. Recumbent bikes offer convenience, cardiovascular benefits, and have less impact than other activities. A 150 lb person will burn about 230 calories cycling at a moderate rate for 30 minutes, compared to 450 calories or more running.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Calves, Glutes, Hamstrings. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: cyclic_motion_timing_review.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Return_Push_from_Stance",
+      "title": "Return Push from Stance",
+      "equipment": "Medicine ball",
+      "level": "beginner",
+      "category": "plyometrics",
+      "catalogGroups": [
+        "Shoulders"
+      ],
+      "catalogSecondaryGroups": [
+        "Chest",
+        "Triceps"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Shoulders"
+        ],
+        "secondary": [
+          "Chest",
+          "Triceps"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Return_Push_from_Stance",
+        "imageReferences": [
+          "exercise-images/Return_Push_from_Stance/0.webp",
+          "exercise-images/Return_Push_from_Stance/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "You will need a partner for this drill.",
+          "Begin in an athletic 2 or 3 point stance.",
+          "At the signal, move into a position to receive the pass from your partner.",
+          "Catch the medicine ball with both hands and immediately throw it back to your partner.",
+          "You can modify this drill by running different routes."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [
+        "partner_or_spotter_required"
+      ],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Return_Push_from_Stance--front.mp4",
+        "side": "db-Return_Push_from_Stance--side.mp4",
+        "poster": "db-Return_Push_from_Stance--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Return_Push_from_Stance:front",
+        "side": "prompts.jsonl#db-Return_Push_from_Stance:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Return_Push_from_Stance:front",
+          "exerciseId": "db-Return_Push_from_Stance",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Return_Push_from_Stance / Return Push from Stance / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Medicine ball. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. You will need a partner for this drill.\n2. Begin in an athletic 2 or 3 point stance.\n3. At the signal, move into a position to receive the pass from your partner.\n4. Catch the medicine ball with both hands and immediately throw it back to your partner.\n5. You can modify this drill by running different routes.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Shoulders; supporting Chest, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: partner_or_spotter_required.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Return_Push_from_Stance:side",
+          "exerciseId": "db-Return_Push_from_Stance",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Return_Push_from_Stance / Return Push from Stance / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Medicine ball. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. You will need a partner for this drill.\n2. Begin in an athletic 2 or 3 point stance.\n3. At the signal, move into a position to receive the pass from your partner.\n4. Catch the medicine ball with both hands and immediately throw it back to your partner.\n5. You can modify this drill by running different routes.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Shoulders; supporting Chest, Triceps. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: partner_or_spotter_required.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Reverse_Band_Bench_Press",
+      "title": "Reverse Band Bench Press",
+      "equipment": "Barbell",
+      "level": "intermediate",
+      "category": "powerlifting",
+      "catalogGroups": [
+        "Triceps"
+      ],
+      "catalogSecondaryGroups": [
+        "Chest",
+        "Forearms",
+        "Back",
+        "Shoulders"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Triceps"
+        ],
+        "secondary": [
+          "Chest",
+          "Forearms",
+          "Back",
+          "Shoulders"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Reverse_Band_Bench_Press",
+        "imageReferences": [
+          "exercise-images/Reverse_Band_Bench_Press/0.webp",
+          "exercise-images/Reverse_Band_Bench_Press/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Position a bench inside a power rack, with the bar set to the correct height. Begin by anchoring bands either to band pegs or to the top of the rack. Ensure that you will be position properly under the bands. Attach the other end to the barbell.",
+          "Lie on the bench, tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement. However wide your grip, it should cover the ring on the bar.",
+          "Pull the bar out of the rack without protracting your shoulders. Focus on squeezing the bar and trying to pull it apart. Lower the bar to your lower chest or upper stomach. The bar, wrist, and elbow should stay in line at all times.",
+          "Pause when the barbell touches your torso, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Reverse_Band_Bench_Press--front.mp4",
+        "side": "db-Reverse_Band_Bench_Press--side.mp4",
+        "poster": "db-Reverse_Band_Bench_Press--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Reverse_Band_Bench_Press:front",
+        "side": "prompts.jsonl#db-Reverse_Band_Bench_Press:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Reverse_Band_Bench_Press:front",
+          "exerciseId": "db-Reverse_Band_Bench_Press",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Reverse_Band_Bench_Press / Reverse Band Bench Press / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Position a bench inside a power rack, with the bar set to the correct height. Begin by anchoring bands either to band pegs or to the top of the rack. Ensure that you will be position properly under the bands. Attach the other end to the barbell.\n2. Lie on the bench, tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement. However wide your grip, it should cover the ring on the bar.\n3. Pull the bar out of the rack without protracting your shoulders. Focus on squeezing the bar and trying to pull it apart. Lower the bar to your lower chest or upper stomach. The bar, wrist, and elbow should stay in line at all times.\n4. Pause when the barbell touches your torso, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Triceps; supporting Chest, Forearms, Back, Shoulders. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Reverse_Band_Bench_Press:side",
+          "exerciseId": "db-Reverse_Band_Bench_Press",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Reverse_Band_Bench_Press / Reverse Band Bench Press / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Position a bench inside a power rack, with the bar set to the correct height. Begin by anchoring bands either to band pegs or to the top of the rack. Ensure that you will be position properly under the bands. Attach the other end to the barbell.\n2. Lie on the bench, tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement. However wide your grip, it should cover the ring on the bar.\n3. Pull the bar out of the rack without protracting your shoulders. Focus on squeezing the bar and trying to pull it apart. Lower the bar to your lower chest or upper stomach. The bar, wrist, and elbow should stay in line at all times.\n4. Pause when the barbell touches your torso, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Triceps; supporting Chest, Forearms, Back, Shoulders. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    },
+    {
+      "exerciseId": "db-Reverse_Band_Box_Squat",
+      "title": "Reverse Band Box Squat",
+      "equipment": "Barbell",
+      "level": "intermediate",
+      "category": "powerlifting",
+      "catalogGroups": [
+        "Quads"
+      ],
+      "catalogSecondaryGroups": [
+        "Abductors",
+        "Adductors",
+        "Calves",
+        "Forearms",
+        "Glutes",
+        "Hamstrings",
+        "Back"
+      ],
+      "muscleRegionsDraft": {
+        "primary": [
+          "Quads"
+        ],
+        "secondary": [
+          "Abductors",
+          "Adductors",
+          "Calves",
+          "Forearms",
+          "Glutes",
+          "Hamstrings",
+          "Back"
+        ],
+        "reviewStatus": "pending"
+      },
+      "source": {
+        "name": "Free Exercise DB",
+        "id": "Reverse_Band_Box_Squat",
+        "imageReferences": [
+          "exercise-images/Reverse_Band_Box_Squat/0.webp",
+          "exercise-images/Reverse_Band_Box_Squat/1.webp"
+        ],
+        "cueReviewStatus": "unverified",
+        "cues": [
+          "Begin in a power rack with a box at the appropriate height behind you. Set up the bands either on band pegs or attached to the top of the rack, ensuring they will be directly above the bar during the squat. Attach the other end to the bar.",
+          "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.",
+          "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.",
+          "Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe. Use care to return the barbell to the rack."
+        ]
+      },
+      "pilot": false,
+      "reviewFlags": [],
+      "generationReadiness": "draft_requires_motion_review",
+      "cueDrafts": null,
+      "breathingDraft": null,
+      "regressionDraft": null,
+      "outputs": {
+        "front": "db-Reverse_Band_Box_Squat--front.mp4",
+        "side": "db-Reverse_Band_Box_Squat--side.mp4",
+        "poster": "db-Reverse_Band_Box_Squat--poster.webp"
+      },
+      "promptFiles": {
+        "front": "prompts.jsonl#db-Reverse_Band_Box_Squat:front",
+        "side": "prompts.jsonl#db-Reverse_Band_Box_Squat:side"
+      },
+      "generationPrompts": [
+        {
+          "jobId": "db-Reverse_Band_Box_Squat:front",
+          "exerciseId": "db-Reverse_Band_Box_Squat",
+          "view": "front",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Reverse_Band_Box_Squat / Reverse Band Box Squat / FRONT VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed front three-quarter view, approximately 30 degrees off front. For floor exercises, raise and tilt the camera enough to see all limbs and floor contact. No orbit or perspective change during a repetition.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Begin in a power rack with a box at the appropriate height behind you. Set up the bands either on band pegs or attached to the top of the rack, ensuring they will be directly above the bar during the squat. Attach the other end to the bar.\n2. Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.\n3. With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.\n4. Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe. Use care to return the barbell to the rack.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Abductors, Adductors, Calves, Forearms, Glutes, Hamstrings, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        },
+        {
+          "jobId": "db-Reverse_Band_Box_Squat:side",
+          "exerciseId": "db-Reverse_Band_Box_Squat",
+          "view": "side",
+          "readiness": "draft_requires_motion_review",
+          "prompt": "BODY ATLAS / db-Reverse_Band_Box_Squat / Reverse Band Box Squat / SIDE VIEW\n\nCreate one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.\n\nOne adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.\n\nCamera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.\n\nRequired equipment: Barbell. Never substitute another variant.\n\nExercise-specific source cues (unreviewed reference, not certified instruction):\n1. Begin in a power rack with a box at the appropriate height behind you. Set up the bands either on band pegs or attached to the top of the rack, ensuring they will be directly above the bar during the squat. Attach the other end to the bar.\n2. Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.\n3. With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.\n4. Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe. Use care to return the barbell to the rack.\nReproduce the named movement and exact variant. Resolve ambiguous cues, equipment and ranges before generation; do not invent a different exercise.\n\nTiming: Draft target: a 10-12 second clip returning naturally to the same start pose. For ordinary dynamic strength movements show two controlled complete repetitions. For unilateral exercises demonstrate both sides when the duration allows, otherwise prepare separate matched left and right clips. For holds show a stable hold with subtle breathing; for stretches show gentle entry, hold and exit. Do not force two repetitions onto a hold, stretch or explosive movement. A reviewer must specify exercise-appropriate timing before production.\n\nIllustrative muscle regions: primary Quads; supporting Abductors, Adductors, Calves, Forearms, Glutes, Hamstrings, Back. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.\n\nOutput target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.\n\nRequired editorial checks before acceptance: exercise identity, form, range, equipment and muscle roles.\n\nKeep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked."
+        }
+      ]
+    }
+  ]
+}

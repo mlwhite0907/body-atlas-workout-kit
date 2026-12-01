@@ -1,0 +1,134 @@
+Download the production kit from https://github.com/mlwhite0907/body-atlas-workout-kit/releases/download/v1.0.0/body-atlas-grok-workout-kit.zip . If ZIP download or extraction is unavailable, read https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/START-HERE.md and follow its direct links to the full brief, pilot prompts, catalog and small catalog batches. No sign-in is required for these input files.
+
+Build the actual animated exercise library for my Body Atlas health and fitness app. I want polished, anatomically believable, detailed demonstrations that show exactly how each exercise moves, which muscles it uses, and how to repeat it. The visual direction is a premium Jarvis-style body command center. My developer will integrate your finished files into the existing app.
+
+This is a production task. Generate real playable animations, inspect them, and deliver downloadable files. A plan, written description, still image, slideshow, claimed background job, or inaccessible cloud-computer path does not count as a finished animation.
+
+COMMERCIAL BODYBUILDING QUALITY STANDARD
+
+This is intended to become a commercial fitness product, with bodybuilding and hypertrophy training as a central use case. Set a premium professional 3D demonstration benchmark. Do not optimize for clip count at the expense of movement, anatomical detail or consistency. Establish a reusable visual specification for character proportions, muscle landmarks, camera, lighting, materials, environment, equipment scale, colors and naming before scaling. If your actual tools support a rigged 3D pipeline with controlled motion and original skeletal-animation exports, include those editable source assets alongside the MP4s. Do not claim a rigged source asset exists when you only generated a video.
+
+Use believable athletic musculature with visible, correctly located muscle landmarks; clean skin/material shading; finely detailed, rigid equipment; reliable hand contact; floor shadows; natural joint movement; and stable silhouettes. Avoid cartoonish inflation, exaggerated vascularity, noisy hologram effects that obscure form, plastic toy anatomy, random costume changes or overprocessed sharpening. The command-center style should support clarity, not distract from the movement.
+
+Bodybuilding variations must be exact: grip, stance, bench angle, support, attachment, machine setup and movement path change the exercise. Do not invent percentages of muscle recruitment or imply that a single variant isolates a muscle completely. Preserve these distinctions in cues and metadata. Where useful, provide a separately labeled close-up of setup or the key joint action, in addition to the required complete front and side views.
+
+Keep high-quality source masters. Use the highest genuine native resolution and frame rate available within included usage; 4K masters are welcome only if actually supported, and genuine 1080p is the baseline target when included. Do not substitute frame interpolation, upscaling or compression tricks for better generation and call them native detail. Make phone-ready delivery copies separately without destroying the masters.
+
+Inspect motion frame by frame for defects that are easy to miss at normal speed. A visually impressive still does not validate the animation. Require stable anatomy, equipment and muscle masks across every frame, two useful camera views, correctly demonstrated technique, and a clean natural loop. Assess the six pilots as one cohesive set before expanding. Reject defective clips; do not call an output perfect or commercially ready without supporting inspection.
+
+Provide a commercial-readiness register: original generator/model and date, actual source/result reference, applicable provider terms link/date, reference-material provenance, editable sources if genuinely available, technical review, editorial visual review, and qualified exercise-form review status. Never invent ownership, licensing clearance, exclusivity, trainer credentials or medical validation. Source photographs are reference material only; do not copy them into final commercial deliverables without a separate rights review. Final generated assets must preserve required provenance signals and avoid third-party brands or likenesses. Qualified form review remains pending until a real qualified reviewer has performed it.
+
+1. GENERATION TOOL AND INCLUDED USAGE
+
+Use Grok Imagine's actual video-generation tools in my currently signed-in paid account, using the highest-quality model and settings included in my subscription. OpenAI-generated images or another available included image tool may be used for reference frames if they improve consistency, but the final demonstrations must contain real continuous movement.
+
+Check the current account and included allowance before starting. SuperGrok's weekly allowance covers Chat, Imagine, Voice and Build; Grok Bot has its separate displayed allowance. A 0% used reading means unused allowance, not exhaustion. Do not substitute a different account. Do not buy credits, upgrade, enable automatic top-ups, use paid APIs, ask for API keys, or create extra billing.
+
+Verify which generation, file-download, video-inspection and GitHub-upload tools you actually have. Use them directly. If a tool is unavailable, state the exact missing capability and use the delivery fallback below. Never pretend you generated, reviewed, uploaded, or scheduled something. Continue working while your tools and included allowance permit; do not promise unattended work that this chat cannot perform.
+
+2. COMPLETE SCOPE AND EXACT EXERCISE IDENTITIES
+
+Download body-atlas-grok-workout-kit.zip from the URL above, unpack it, and use inventory.json as the authoritative catalog. It contains 910 existing exercise IDs, with two planned views per exercise: 1,820 primary view clips. Preserve every exerciseId, exercise title and equipment variant exactly. Use exercises.csv for an easy coverage checklist, prompts.jsonl for draft per-view prompts, PILOTS.md for the initial demonstrations, and exercise-images/ for source photo references. These references and muscle-role drafts still need review; they are not certified coaching instructions.
+
+Cover chest, upper/mid/lower back and lats, front/side/rear shoulders, biceps, triceps, forearms, abs and obliques, glutes, quadriceps, hamstrings, calves, hip adductors and abductors, and appropriate neck exercises. Include the catalog's strength, mobility, stretching and cardio entries and its bodyweight, dumbbell, barbell, cable, band, kettlebell, bench, machine and other equipment variants. Do not silently replace one piece of equipment or movement with another.
+
+Treat unilateral movements, holds, stretches, cyclic cardio, partner exercises and advanced lifts individually. Do not apply one generic two-repetition recipe to all of them. Flag missing cues or unclear variants and resolve them using reputable exercise-education references. Do not improvise specialist or high-risk technique just to fill a row.
+
+If the linked catalog cannot be retrieved, begin with the six exact-ID pilots below. Create a separate proposed inventory for broader coverage; do not claim it matches my existing 910 IDs without seeing that catalog. “Every exercise possible” is an expandable library goal, not permission to inflate the count with duplicate names. List genuine missing movements separately for my developer to add.
+
+3. SHARED VISUAL DESIGN
+
+Create a consistent adult digital training mannequin with realistic proportions, believable muscle contours and physically plausible joints. Use a premium matte graphite surface, restrained cyan anatomical contour/rim light, and simple opaque training shorts. Keep the design clean and nonsexual. Do not use my face, my wife's likeness, anyone else's likeness, or private health measurements.
+
+Use a dark teal/near-black studio, a stable floor or appropriate mat, soft directional lighting, and excellent contrast. Make it look like a carefully rendered professional 3D training demonstration. The body and equipment must remain easy to study on a phone as well as a large screen.
+
+Primary working muscle regions are coral/red-orange; secondary/supporting regions are muted amber. Keep every region attached to the correct anatomy as the body moves. These highlights are illustrative, not measured activation, muscle fatigue, or a percentage of effort. Supply precise muscle names separately in metadata.
+
+Keep the same mannequin, proportions, materials, equipment, floor and lighting across the library. Use an approved reference/start frame when the generator supports it. Equipment must be the exact requested type, remain rigid, have believable scale and weight, and stay correctly gripped or attached. Show cable anchors, band anchors, benches, racks or machines when they are necessary to understand the exercise.
+
+No decorative camera motion, cuts, flicker, unstable backgrounds, disappearing weights, extra limbs, fused fingers, implausible joints, sliding feet or equipment clipping through the body. No baked-in labels, captions, interface controls, music or narration. Preserve required generator watermarks and provenance; do not erase them. Text and playback controls will be added by the app.
+
+4. CAMERA, TIMING AND LOOPING
+
+Produce two genuinely different fixed-camera clips for each exercise:
+- front: front three-quarter view, about 30 degrees off straight ahead;
+- side: a useful true lateral view showing joint alignment and the full movement.
+
+Both views must show the same exercise variant, equipment, range of motion and tempo. Keep the entire body and complete equipment visible with comfortable margins. Adjust elevation for floor exercises. Do not change the camera angle during a repetition or pass off a crop/mirror of the front clip as a side view.
+
+For ordinary bilateral strength exercises, target 8-12 seconds containing setup, two slow complete repetitions and a controlled return. Include a short settling period at the beginning and end. The last pose should closely match the first so looping feels natural. Inspect the repeated seam. Do not fake the return with reversed footage, a crossfade, or a frozen frame that hides a mistake.
+
+For unilateral exercises, clearly demonstrate both sides in one appropriate-length clip or deliver explicitly labeled left/right clips in addition to the required views. Do not hide the second side by mirroring an asymmetric machine. For holds, show setup, a steady hold and exit. For mobility and stretching, use controlled entry and exit without bouncing. For cardio, show a credible repeatable cycle. Keep viewing-angle timing aligned where possible so angle changes do not jump to an unrelated phase.
+
+Target landscape 16:9, 1920x1080, at least 24 fps, only where included and genuinely supported. Otherwise deliver the best included native source and report its actual resolution, frame rate and duration. Never upscale a lower-resolution source and call it native 1080p. Preserve original downloads. If conversion tools are available, provide an iPhone/Safari-compatible H.264 MP4 with yuv420p and fast-start metadata, plus an optional smaller 720p rendition. Avoid unnecessary audio tracks. Supply a clear poster image for each view.
+
+5. FIRST SIX DEMONSTRATIONS
+
+Start with these exact IDs. Generate and inspect the first front-view bodyweight squat before multiplying the visual style across the remaining pilots. Then complete front and side clips for all six. Improve obvious defects yourself before delivery; do not ask me to approve every small production choice.
+
+squat | Bodyweight squat | Bodyweight
+Stable comfortable stance, whole feet grounded, hips and knees bend together, knees follow the direction of the toes, controlled comfortable depth, and a smooth return to standing. No bouncing, collapsing knees, sliding heels or sudden body-height changes. Primary regions: quadriceps and gluteus maximus. Supporting region: trunk stabilizers.
+
+curl | Bilateral standing biceps curl | Dumbbells
+One identical modest dumbbell in each hand, palms facing forward, wrists neutral and elbows close to the torso. Curl both weights together while upper arms remain nearly stationary. Lower under control to the starting position. No hip drive, torso swing, wrist collapse, hammer grip or alternating-arm substitution. Primary regions: biceps brachii and brachialis. Supporting region: forearm flexors.
+
+pushup | Floor push-up | Bodyweight
+Hands and toes stay planted. The braced torso, pelvis and legs move as one long line while the elbows bend back at a comfortable angle. Lower and press up through two complete repetitions. No sagging hips, collapsing shoulders, knees touching down or hands moving between frames. Primary regions: pectoralis major and triceps. Supporting regions: anterior deltoids and trunk stabilizers.
+
+rdl | Romanian deadlift | Barbell
+Begin standing with a barbell, a small stable knee bend and a firm grip. Move the hips backward in a hinge while keeping the bar close to the legs. Stop the descent before the spine rounds, then return upright without leaning backward. Do not turn it into a deep squat, conventional floor deadlift, straight-leg lockout or dumbbell RDL. Primary regions: hamstrings and gluteus maximus. Supporting regions: spinal/trunk stabilizers and grip muscles.
+
+press | Standing strict overhead press | Dumbbells
+Begin with two dumbbells at shoulder level. Maintain a balanced stance and controlled trunk while pressing both weights overhead, clearing the face, then lowering to the same start. No leg drive, excessive lower-back arch, changing grip geometry or weights passing through the head. Primary regions: deltoids and triceps. Supporting regions: upper-back and trunk stabilizers.
+
+deadbug | Dead bug | Bodyweight and thin mat
+Lie supine, head supported on the mat, arms raised and legs in tabletop. Slowly extend the right arm and left leg, return, then extend the left arm and right leg and return. Keep the pelvis and trunk steady and stop before the back arches. Do not move the same-side arm and leg together. Primary regions: abdominals and obliques. Supporting regions: hip and shoulder stabilizers.
+
+These are starting briefs. Check exercise-specific form and muscle-role references before treating a generated result as instructionally reliable. Do not claim that an AI visual inspection is a qualified trainer's assessment.
+
+6. QUALITY REVIEW BEFORE SCALING
+
+Inspect the actual motion, not just the thumbnail or the generation model's description. Watch each pilot in normal playback and slow motion and examine frames at the start, descent/lift, end range, return and loop seam. Check equipment, fingers, grip, foot contact, body proportions, joint continuity, range, tempo and muscle-overlay placement. Confirm the two views really depict the same movement.
+
+Record exact defects. Keep rejected attempts as separate revisions with a short rejection reason. Correct meaningful errors before continuing that movement family. Do not publish a visibly wrong demonstration simply because it looks cinematic. Do not invent a reviewer, a trainer certification, an inspected frame, a measured property or a file hash.
+
+After the six pilots pass your technical and editorial visual checks, continue through the catalog in manageable batches grouped by movement family, muscle and equipment. Deliver each completed batch without waiting for the whole library. Recheck included usage between meaningful batches. Maintain a resumable checklist so interrupted work never causes duplicate generation. Preserve uncertain submissions until their outcome is reconciled.
+
+
+7. FILES AND DEVELOPER HANDOFF
+
+Use a predictable folder structure:
+
+body-atlas-workout-media/
+  README.md
+  manifest.json
+  coverage.csv
+  review-log.jsonl
+  sources-and-rights.md
+  prompts/<exerciseId>/<view>-r001.txt
+  originals/<exerciseId>/<view>-r001.<actual-extension>
+  animations/<exerciseId>/front-r001.mp4
+  animations/<exerciseId>/side-r001.mp4
+  animations/<exerciseId>/front-r001-poster.webp
+  animations/<exerciseId>/side-r001-poster.webp
+  contact-sheets/<exerciseId>-r001.jpg
+
+Keep filenames stable and preserve the catalog's exact IDs. Increment revisions rather than overwriting prior attempts. Do not include account identifiers, private health data, passwords, tokens or browser-session material in deliverables.
+
+For every exercise/view, manifest.json must include: exerciseId, title, exact equipment, catalog muscle groups, reviewed primary and secondary muscle names, three to five concise setup/movement cues, breathing guidance when supported, view, revision, relative file paths, actual dimensions/frame rate/duration/size, SHA-256 if a real hashing tool is available, generator/model/settings, exact prompt or prompt-file path, real provider result reference when available, generation timestamp, source/reference links and relevant usage-rights/provenance notes.
+
+Include status and review fields. Distinguish pending, submitted, generated, reviewed and rejected. A generated clip is not automatically accepted into the app. Record the reviewer's actual identity/type, review date, exact asset hash when available and observed findings. Unknown values must be null or explicitly unknown. My developer performs final acceptance and app integration; do not fabricate status:"accepted" or qualified-form-review claims.
+
+coverage.csv must list every catalog ID with front/side states, actual delivered filenames and a specific missing/blocked reason where applicable. Count exercises and clips separately. Do not count reference photos, posters, duplicates, drafts or rejected clips as accepted animations.
+
+8. UPLOAD AND RETURN REAL ASSETS
+
+Preferred delivery: if your current tools already have authorized GitHub access, use a PRIVATE repository named body-atlas-workout-media in my GitHub account. Reuse it if it exists; create it only if supported within my account's included access. Keep metadata, prompts, review logs and catalog coverage in the repository. Put large video batches in versioned GitHub Release assets, with a downloadable ZIP for each completed batch, rather than filling ordinary Git history with large video binaries. Avoid billable storage, paid Git LFS plans, public access changes and expiring token-bearing URLs.
+
+Verify uploads by reading back the actual repository/release and uploaded filenames. Return the repository URL, release tag, release URL, batch ZIP filename, exercise/clip counts and checksum if available. Do not publish these files under someone else's account or grant another person access. My developer will use my existing authorized GitHub access to retrieve them.
+
+If you cannot actually upload to GitHub, attach a downloadable ZIP and the actual MP4 files in this conversation. Split large batches if required. A Markdown link to a nonexistent sandbox file or a path on your private cloud computer is not delivery. If this chat cannot create attachments, say that precisely and give the genuine downloadable Imagine result links available to me. Do not claim a transfer that your tools did not perform.
+
+9. START WORK
+
+Begin with the real squat front-view pilot, establish and inspect the quality, finish the six-exercise/twelve-view batch, and deliver its actual files. Then continue the remaining catalog in batches when the tools and included allowance permit. Keep updates short and concrete: files generated, files reviewed, defects corrected, files delivered and what remains. I want a beautiful, organized, usable animated exercise library, with honest evidence of what is actually finished.

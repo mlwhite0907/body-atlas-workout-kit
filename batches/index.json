@@ -1,0 +1,1458 @@
+[
+  {
+    "batch": 1,
+    "exerciseIds": [
+      "squat",
+      "goblet",
+      "split",
+      "reverse-lunge",
+      "forward-lunge",
+      "rdl",
+      "good-morning",
+      "bridge",
+      "calf",
+      "dbcalf"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-001.json"
+  },
+  {
+    "batch": 2,
+    "exerciseIds": [
+      "pushup",
+      "knee-pushup",
+      "floorpress",
+      "fly",
+      "row",
+      "bandrow",
+      "reversefly",
+      "pulldown",
+      "press",
+      "lateral"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-002.json"
+  },
+  {
+    "batch": 3,
+    "exerciseIds": [
+      "front",
+      "curl",
+      "hammer",
+      "bandcurl",
+      "extension",
+      "kickback",
+      "plank",
+      "mountain",
+      "deadbug",
+      "bird"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-003.json"
+  },
+  {
+    "batch": 4,
+    "exerciseIds": [
+      "crunch",
+      "jack",
+      "march",
+      "walk",
+      "shouldercircle",
+      "hiphinge",
+      "sumosquat",
+      "bandpress",
+      "sitstand",
+      "wallpush"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-004.json"
+  },
+  {
+    "batch": 5,
+    "exerciseIds": [
+      "db-3_4_Sit-Up",
+      "db-90_90_Hamstring",
+      "db-Ab_Crunch_Machine",
+      "db-Ab_Roller",
+      "db-Adductor",
+      "db-Adductor_Groin",
+      "db-Advanced_Kettlebell_Windmill",
+      "db-Air_Bike",
+      "db-All_Fours_Quad_Stretch",
+      "db-Alternate_Hammer_Curl"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-005.json"
+  },
+  {
+    "batch": 6,
+    "exerciseIds": [
+      "db-Alternate_Heel_Touchers",
+      "db-Alternate_Incline_Dumbbell_Curl",
+      "db-Alternate_Leg_Diagonal_Bound",
+      "db-Alternating_Cable_Shoulder_Press",
+      "db-Alternating_Deltoid_Raise",
+      "db-Alternating_Floor_Press",
+      "db-Alternating_Hang_Clean",
+      "db-Alternating_Kettlebell_Press",
+      "db-Alternating_Kettlebell_Row",
+      "db-Alternating_Renegade_Row"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-006.json"
+  },
+  {
+    "batch": 7,
+    "exerciseIds": [
+      "db-Ankle_Circles",
+      "db-Ankle_On_The_Knee",
+      "db-Anterior_Tibialis-SMR",
+      "db-Anti-Gravity_Press",
+      "db-Arm_Circles",
+      "db-Arnold_Dumbbell_Press",
+      "db-Around_The_Worlds",
+      "db-Atlas_Stone_Trainer",
+      "db-Atlas_Stones",
+      "db-Axle_Deadlift"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-007.json"
+  },
+  {
+    "batch": 8,
+    "exerciseIds": [
+      "db-Back_Flyes_-_With_Bands",
+      "db-Backward_Drag",
+      "db-Backward_Medicine_Ball_Throw",
+      "db-Balance_Board",
+      "db-Ball_Leg_Curl",
+      "db-Band_Assisted_Pull-Up",
+      "db-Band_Good_Morning",
+      "db-Band_Good_Morning_Pull_Through",
+      "db-Band_Hip_Adductions",
+      "db-Band_Pull_Apart"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-008.json"
+  },
+  {
+    "batch": 9,
+    "exerciseIds": [
+      "db-Band_Skull_Crusher",
+      "db-Barbell_Ab_Rollout",
+      "db-Barbell_Ab_Rollout_-_On_Knees",
+      "db-Barbell_Bench_Press_-_Medium_Grip",
+      "db-Barbell_Curl",
+      "db-Barbell_Curls_Lying_Against_An_Incline",
+      "db-Barbell_Deadlift",
+      "db-Barbell_Full_Squat",
+      "db-Barbell_Glute_Bridge",
+      "db-Barbell_Guillotine_Bench_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-009.json"
+  },
+  {
+    "batch": 10,
+    "exerciseIds": [
+      "db-Barbell_Hack_Squat",
+      "db-Barbell_Hip_Thrust",
+      "db-Barbell_Incline_Bench_Press_-_Medium_Grip",
+      "db-Barbell_Incline_Shoulder_Raise",
+      "db-Barbell_Lunge",
+      "db-Barbell_Rear_Delt_Row",
+      "db-Barbell_Rollout_from_Bench",
+      "db-Barbell_Seated_Calf_Raise",
+      "db-Barbell_Shoulder_Press",
+      "db-Barbell_Shrug"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-010.json"
+  },
+  {
+    "batch": 11,
+    "exerciseIds": [
+      "db-Barbell_Shrug_Behind_The_Back",
+      "db-Barbell_Side_Bend",
+      "db-Barbell_Side_Split_Squat",
+      "db-Barbell_Squat",
+      "db-Barbell_Squat_To_A_Bench",
+      "db-Barbell_Step_Ups",
+      "db-Barbell_Walking_Lunge",
+      "db-Battling_Ropes",
+      "db-Bear_Crawl_Sled_Drags",
+      "db-Behind_Head_Chest_Stretch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-011.json"
+  },
+  {
+    "batch": 12,
+    "exerciseIds": [
+      "db-Bench_Dips",
+      "db-Bench_Jump",
+      "db-Bench_Press_-_Powerlifting",
+      "db-Bench_Press_-_With_Bands",
+      "db-Bench_Press_with_Chains",
+      "db-Bench_Sprint",
+      "db-Bent-Arm_Barbell_Pullover",
+      "db-Bent-Arm_Dumbbell_Pullover",
+      "db-Bent-Knee_Hip_Raise",
+      "db-Bent_Over_Barbell_Row"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-012.json"
+  },
+  {
+    "batch": 13,
+    "exerciseIds": [
+      "db-Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench",
+      "db-Bent_Over_Low-Pulley_Side_Lateral",
+      "db-Bent_Over_One-Arm_Long_Bar_Row",
+      "db-Bent_Over_Two-Arm_Long_Bar_Row",
+      "db-Bent_Over_Two-Dumbbell_Row",
+      "db-Bent_Over_Two-Dumbbell_Row_With_Palms_In",
+      "db-Bent_Press",
+      "db-Bicycling",
+      "db-Bicycling_Stationary",
+      "db-Board_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-013.json"
+  },
+  {
+    "batch": 14,
+    "exerciseIds": [
+      "db-Body-Up",
+      "db-Body_Tricep_Press",
+      "db-Bodyweight_Flyes",
+      "db-Bodyweight_Mid_Row",
+      "db-Bodyweight_Walking_Lunge",
+      "db-Bosu_Ball_Cable_Crunch_With_Side_Bends",
+      "db-Bottoms-Up_Clean_From_The_Hang_Position",
+      "db-Bottoms_Up",
+      "db-Box_Jump_Multiple_Response",
+      "db-Box_Skip"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-014.json"
+  },
+  {
+    "batch": 15,
+    "exerciseIds": [
+      "db-Box_Squat",
+      "db-Box_Squat_with_Bands",
+      "db-Box_Squat_with_Chains",
+      "db-Brachialis-SMR",
+      "db-Bradford_Rocky_Presses",
+      "db-Butt-Ups",
+      "db-Butt_Lift_Bridge",
+      "db-Butterfly",
+      "db-Cable_Chest_Press",
+      "db-Cable_Crossover"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-015.json"
+  },
+  {
+    "batch": 16,
+    "exerciseIds": [
+      "db-Cable_Crunch",
+      "db-Cable_Deadlifts",
+      "db-Cable_Hammer_Curls_-_Rope_Attachment",
+      "db-Cable_Hip_Adduction",
+      "db-Cable_Incline_Pushdown",
+      "db-Cable_Incline_Triceps_Extension",
+      "db-Cable_Internal_Rotation",
+      "db-Cable_Iron_Cross",
+      "db-Cable_Judo_Flip",
+      "db-Cable_Lying_Triceps_Extension"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-016.json"
+  },
+  {
+    "batch": 17,
+    "exerciseIds": [
+      "db-Cable_One_Arm_Tricep_Extension",
+      "db-Cable_Preacher_Curl",
+      "db-Cable_Rear_Delt_Fly",
+      "db-Cable_Reverse_Crunch",
+      "db-Cable_Rope_Overhead_Triceps_Extension",
+      "db-Cable_Rope_Rear-Delt_Rows",
+      "db-Cable_Russian_Twists",
+      "db-Cable_Seated_Crunch",
+      "db-Cable_Seated_Lateral_Raise",
+      "db-Cable_Shoulder_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-017.json"
+  },
+  {
+    "batch": 18,
+    "exerciseIds": [
+      "db-Cable_Shrugs",
+      "db-Cable_Wrist_Curl",
+      "db-Calf-Machine_Shoulder_Shrug",
+      "db-Calf_Press",
+      "db-Calf_Press_On_The_Leg_Press_Machine",
+      "db-Calf_Raise_On_A_Dumbbell",
+      "db-Calf_Raises_-_With_Bands",
+      "db-Calf_Stretch_Elbows_Against_Wall",
+      "db-Calf_Stretch_Hands_Against_Wall",
+      "db-Calves-SMR"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-018.json"
+  },
+  {
+    "batch": 19,
+    "exerciseIds": [
+      "db-Car_Deadlift",
+      "db-Car_Drivers",
+      "db-Carioca_Quick_Step",
+      "db-Cat_Stretch",
+      "db-Catch_and_Overhead_Throw",
+      "db-Chain_Handle_Extension",
+      "db-Chain_Press",
+      "db-Chair_Leg_Extended_Stretch",
+      "db-Chair_Lower_Back_Stretch",
+      "db-Chair_Squat"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-019.json"
+  },
+  {
+    "batch": 20,
+    "exerciseIds": [
+      "db-Chair_Upper_Body_Stretch",
+      "db-Chest_And_Front_Of_Shoulder_Stretch",
+      "db-Chest_Push_from_3_point_stance",
+      "db-Chest_Push_multiple_response",
+      "db-Chest_Push_single_response",
+      "db-Chest_Push_with_Run_Release",
+      "db-Chest_Stretch_on_Stability_Ball",
+      "db-Childs_Pose",
+      "db-Chin-Up",
+      "db-Chin_To_Chest_Stretch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-020.json"
+  },
+  {
+    "batch": 21,
+    "exerciseIds": [
+      "db-Circus_Bell",
+      "db-Clean",
+      "db-Clean_Deadlift",
+      "db-Clean_Pull",
+      "db-Clean_Shrug",
+      "db-Clean_and_Jerk",
+      "db-Clean_and_Press",
+      "db-Clean_from_Blocks",
+      "db-Clock_Push-Up",
+      "db-Close-Grip_Barbell_Bench_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-021.json"
+  },
+  {
+    "batch": 22,
+    "exerciseIds": [
+      "db-Close-Grip_Dumbbell_Press",
+      "db-Close-Grip_EZ-Bar_Curl_with_Band",
+      "db-Close-Grip_EZ-Bar_Press",
+      "db-Close-Grip_EZ_Bar_Curl",
+      "db-Close-Grip_Front_Lat_Pulldown",
+      "db-Close-Grip_Push-Up_off_of_a_Dumbbell",
+      "db-Close-Grip_Standing_Barbell_Curl",
+      "db-Cocoons",
+      "db-Conans_Wheel",
+      "db-Concentration_Curls"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-022.json"
+  },
+  {
+    "batch": 23,
+    "exerciseIds": [
+      "db-Cross-Body_Crunch",
+      "db-Cross_Body_Hammer_Curl",
+      "db-Cross_Over_-_With_Bands",
+      "db-Crossover_Reverse_Lunge",
+      "db-Crucifix",
+      "db-Crunch_-_Hands_Overhead",
+      "db-Crunch_-_Legs_On_Exercise_Ball",
+      "db-Crunches",
+      "db-Cuban_Press",
+      "db-Dancers_Stretch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-023.json"
+  },
+  {
+    "batch": 24,
+    "exerciseIds": [
+      "db-Deadlift_with_Bands",
+      "db-Deadlift_with_Chains",
+      "db-Decline_Barbell_Bench_Press",
+      "db-Decline_Close-Grip_Bench_To_Skull_Crusher",
+      "db-Decline_Crunch",
+      "db-Decline_Dumbbell_Bench_Press",
+      "db-Decline_Dumbbell_Flyes",
+      "db-Decline_Dumbbell_Triceps_Extension",
+      "db-Decline_EZ_Bar_Triceps_Extension",
+      "db-Decline_Oblique_Crunch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-024.json"
+  },
+  {
+    "batch": 25,
+    "exerciseIds": [
+      "db-Decline_Push-Up",
+      "db-Decline_Reverse_Crunch",
+      "db-Decline_Smith_Press",
+      "db-Deficit_Deadlift",
+      "db-Depth_Jump_Leap",
+      "db-Dip_Machine",
+      "db-Dips_-_Chest_Version",
+      "db-Dips_-_Triceps_Version",
+      "db-Donkey_Calf_Raises",
+      "db-Double_Kettlebell_Alternating_Hang_Clean"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-025.json"
+  },
+  {
+    "batch": 26,
+    "exerciseIds": [
+      "db-Double_Kettlebell_Jerk",
+      "db-Double_Kettlebell_Push_Press",
+      "db-Double_Kettlebell_Snatch",
+      "db-Double_Kettlebell_Windmill",
+      "db-Double_Leg_Butt_Kick",
+      "db-Downward_Facing_Balance",
+      "db-Drag_Curl",
+      "db-Drop_Push",
+      "db-Dumbbell_Alternate_Bicep_Curl",
+      "db-Dumbbell_Bench_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-026.json"
+  },
+  {
+    "batch": 27,
+    "exerciseIds": [
+      "db-Dumbbell_Bench_Press_with_Neutral_Grip",
+      "db-Dumbbell_Bicep_Curl",
+      "db-Dumbbell_Clean",
+      "db-Dumbbell_Flyes",
+      "db-Dumbbell_Incline_Row",
+      "db-Dumbbell_Incline_Shoulder_Raise",
+      "db-Dumbbell_Lunges",
+      "db-Dumbbell_Lying_One-Arm_Rear_Lateral_Raise",
+      "db-Dumbbell_Lying_Pronation",
+      "db-Dumbbell_Lying_Rear_Lateral_Raise"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-027.json"
+  },
+  {
+    "batch": 28,
+    "exerciseIds": [
+      "db-Dumbbell_Lying_Supination",
+      "db-Dumbbell_One-Arm_Shoulder_Press",
+      "db-Dumbbell_One-Arm_Triceps_Extension",
+      "db-Dumbbell_One-Arm_Upright_Row",
+      "db-Dumbbell_Prone_Incline_Curl",
+      "db-Dumbbell_Raise",
+      "db-Dumbbell_Rear_Lunge",
+      "db-Dumbbell_Scaption",
+      "db-Dumbbell_Seated_Box_Jump",
+      "db-Dumbbell_Seated_One-Leg_Calf_Raise"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-028.json"
+  },
+  {
+    "batch": 29,
+    "exerciseIds": [
+      "db-Dumbbell_Shoulder_Press",
+      "db-Dumbbell_Shrug",
+      "db-Dumbbell_Side_Bend",
+      "db-Dumbbell_Squat",
+      "db-Dumbbell_Squat_To_A_Bench",
+      "db-Dumbbell_Step_Ups",
+      "db-Dumbbell_Tricep_Extension_-Pronated_Grip",
+      "db-Dynamic_Back_Stretch",
+      "db-Dynamic_Chest_Stretch",
+      "db-EZ-Bar_Curl"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-029.json"
+  },
+  {
+    "batch": 30,
+    "exerciseIds": [
+      "db-EZ-Bar_Skullcrusher",
+      "db-Elbow_Circles",
+      "db-Elbow_to_Knee",
+      "db-Elbows_Back",
+      "db-Elevated_Back_Lunge",
+      "db-Elevated_Cable_Rows",
+      "db-Elliptical_Trainer",
+      "db-Exercise_Ball_Crunch",
+      "db-Exercise_Ball_Pull-In",
+      "db-Extended_Range_One-Arm_Kettlebell_Floor_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-030.json"
+  },
+  {
+    "batch": 31,
+    "exerciseIds": [
+      "db-External_Rotation",
+      "db-External_Rotation_with_Band",
+      "db-External_Rotation_with_Cable",
+      "db-Face_Pull",
+      "db-Farmers_Walk",
+      "db-Fast_Skipping",
+      "db-Finger_Curls",
+      "db-Flat_Bench_Cable_Flyes",
+      "db-Flat_Bench_Leg_Pull-In",
+      "db-Flat_Bench_Lying_Leg_Raise"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-031.json"
+  },
+  {
+    "batch": 32,
+    "exerciseIds": [
+      "db-Flexor_Incline_Dumbbell_Curls",
+      "db-Floor_Glute-Ham_Raise",
+      "db-Floor_Press",
+      "db-Floor_Press_with_Chains",
+      "db-Flutter_Kicks",
+      "db-Foot-SMR",
+      "db-Forward_Drag_with_Press",
+      "db-Frankenstein_Squat",
+      "db-Freehand_Jump_Squat",
+      "db-Frog_Hops"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-032.json"
+  },
+  {
+    "batch": 33,
+    "exerciseIds": [
+      "db-Frog_Sit-Ups",
+      "db-Front_Barbell_Squat",
+      "db-Front_Barbell_Squat_To_A_Bench",
+      "db-Front_Box_Jump",
+      "db-Front_Cable_Raise",
+      "db-Front_Cone_Hops_or_hurdle_hops",
+      "db-Front_Dumbbell_Raise",
+      "db-Front_Incline_Dumbbell_Raise",
+      "db-Front_Leg_Raises",
+      "db-Front_Plate_Raise"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-033.json"
+  },
+  {
+    "batch": 34,
+    "exerciseIds": [
+      "db-Front_Raise_And_Pullover",
+      "db-Front_Squat_Clean_Grip",
+      "db-Front_Squats_With_Two_Kettlebells",
+      "db-Front_Two-Dumbbell_Raise",
+      "db-Full_Range-Of-Motion_Lat_Pulldown",
+      "db-Gironda_Sternum_Chins",
+      "db-Glute_Ham_Raise",
+      "db-Glute_Kickback",
+      "db-Good_Morning",
+      "db-Good_Morning_off_Pins"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-034.json"
+  },
+  {
+    "batch": 35,
+    "exerciseIds": [
+      "db-Gorilla_Chin_Crunch",
+      "db-Groin_and_Back_Stretch",
+      "db-Groiners",
+      "db-Hack_Squat",
+      "db-Hammer_Curls",
+      "db-Hammer_Grip_Incline_DB_Bench_Press",
+      "db-Hamstring-SMR",
+      "db-Hamstring_Stretch",
+      "db-Handstand_Push-Ups",
+      "db-Hang_Clean"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-035.json"
+  },
+  {
+    "batch": 36,
+    "exerciseIds": [
+      "db-Hang_Clean_-_Below_the_Knees",
+      "db-Hang_Snatch",
+      "db-Hang_Snatch_-_Below_Knees",
+      "db-Hanging_Bar_Good_Morning",
+      "db-Hanging_Leg_Raise",
+      "db-Hanging_Pike",
+      "db-Heaving_Snatch_Balance",
+      "db-Heavy_Bag_Thrust",
+      "db-High_Cable_Curls",
+      "db-Hip_Circles_prone"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-036.json"
+  },
+  {
+    "batch": 37,
+    "exerciseIds": [
+      "db-Hip_Extension_with_Bands",
+      "db-Hip_Flexion_with_Band",
+      "db-Hip_Lift_with_Band",
+      "db-Hug_A_Ball",
+      "db-Hug_Knees_To_Chest",
+      "db-Hurdle_Hops",
+      "db-Hyperextensions_Back_Extensions",
+      "db-Hyperextensions_With_No_Hyperextension_Bench",
+      "db-IT_Band_and_Glute_Stretch",
+      "db-Iliotibial_Tract-SMR"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-037.json"
+  },
+  {
+    "batch": 38,
+    "exerciseIds": [
+      "db-Inchworm",
+      "db-Incline_Barbell_Triceps_Extension",
+      "db-Incline_Bench_Pull",
+      "db-Incline_Cable_Chest_Press",
+      "db-Incline_Cable_Flye",
+      "db-Incline_Dumbbell_Bench_With_Palms_Facing_In",
+      "db-Incline_Dumbbell_Curl",
+      "db-Incline_Dumbbell_Flyes",
+      "db-Incline_Dumbbell_Flyes_-_With_A_Twist",
+      "db-Incline_Dumbbell_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-038.json"
+  },
+  {
+    "batch": 39,
+    "exerciseIds": [
+      "db-Incline_Hammer_Curls",
+      "db-Incline_Inner_Biceps_Curl",
+      "db-Incline_Push-Up",
+      "db-Incline_Push-Up_Close-Grip",
+      "db-Incline_Push-Up_Depth_Jump",
+      "db-Incline_Push-Up_Medium",
+      "db-Incline_Push-Up_Reverse_Grip",
+      "db-Incline_Push-Up_Wide",
+      "db-Intermediate_Groin_Stretch",
+      "db-Intermediate_Hip_Flexor_and_Quad_Stretch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-039.json"
+  },
+  {
+    "batch": 40,
+    "exerciseIds": [
+      "db-Internal_Rotation_with_Band",
+      "db-Inverted_Row",
+      "db-Inverted_Row_with_Straps",
+      "db-Iron_Cross",
+      "db-Iron_Crosses_stretch",
+      "db-Isometric_Chest_Squeezes",
+      "db-Isometric_Neck_Exercise_-_Front_And_Back",
+      "db-Isometric_Neck_Exercise_-_Sides",
+      "db-Isometric_Wipers",
+      "db-JM_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-040.json"
+  },
+  {
+    "batch": 41,
+    "exerciseIds": [
+      "db-Jackknife_Sit-Up",
+      "db-Janda_Sit-Up",
+      "db-Jefferson_Squats",
+      "db-Jerk_Balance",
+      "db-Jerk_Dip_Squat",
+      "db-Jogging_Treadmill",
+      "db-Keg_Load",
+      "db-Kettlebell_Arnold_Press",
+      "db-Kettlebell_Dead_Clean",
+      "db-Kettlebell_Figure_8"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-041.json"
+  },
+  {
+    "batch": 42,
+    "exerciseIds": [
+      "db-Kettlebell_Halo",
+      "db-Kettlebell_Halo_With_Overhead_Extension",
+      "db-Kettlebell_Hang_Clean",
+      "db-Kettlebell_One-Legged_Deadlift",
+      "db-Kettlebell_Overhead_Triceps_Extension",
+      "db-Kettlebell_Pass_Between_The_Legs",
+      "db-Kettlebell_Pirate_Ships",
+      "db-Kettlebell_Pistol_Squat",
+      "db-Kettlebell_Seated_Press",
+      "db-Kettlebell_Seesaw_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-042.json"
+  },
+  {
+    "batch": 43,
+    "exerciseIds": [
+      "db-Kettlebell_Sumo_High_Pull",
+      "db-Kettlebell_Thruster",
+      "db-Kettlebell_Turkish_Get-Up_Lunge_style",
+      "db-Kettlebell_Turkish_Get-Up_Squat_style",
+      "db-Kettlebell_Windmill",
+      "db-Kipping_Muscle_Up",
+      "db-Knee_Across_The_Body",
+      "db-Knee_Circles",
+      "db-Knee_Hip_Raise_On_Parallel_Bars",
+      "db-Knee_Tuck_Jump"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-043.json"
+  },
+  {
+    "batch": 44,
+    "exerciseIds": [
+      "db-Kneeling_Arm_Drill",
+      "db-Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists",
+      "db-Kneeling_Cable_Triceps_Extension",
+      "db-Kneeling_Forearm_Stretch",
+      "db-Kneeling_High_Pulley_Row",
+      "db-Kneeling_Hip_Flexor",
+      "db-Kneeling_Jump_Squat",
+      "db-Kneeling_Single-Arm_High_Pulley_Row",
+      "db-Kneeling_Squat",
+      "db-Landmine_180s"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-044.json"
+  },
+  {
+    "batch": 45,
+    "exerciseIds": [
+      "db-Landmine_Linear_Jammer",
+      "db-Lateral_Bound",
+      "db-Lateral_Box_Jump",
+      "db-Lateral_Cone_Hops",
+      "db-Lateral_Raise_-_With_Bands",
+      "db-Latissimus_Dorsi-SMR",
+      "db-Leg-Over_Floor_Press",
+      "db-Leg-Up_Hamstring_Stretch",
+      "db-Leg_Extensions",
+      "db-Leg_Lift"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-045.json"
+  },
+  {
+    "batch": 46,
+    "exerciseIds": [
+      "db-Leg_Press",
+      "db-Leg_Pull-In",
+      "db-Leverage_Chest_Press",
+      "db-Leverage_Deadlift",
+      "db-Leverage_Decline_Chest_Press",
+      "db-Leverage_High_Row",
+      "db-Leverage_Incline_Chest_Press",
+      "db-Leverage_Iso_Row",
+      "db-Leverage_Shoulder_Press",
+      "db-Leverage_Shrug"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-046.json"
+  },
+  {
+    "batch": 47,
+    "exerciseIds": [
+      "db-Linear_3-Part_Start_Technique",
+      "db-Linear_Acceleration_Wall_Drill",
+      "db-Linear_Depth_Jump",
+      "db-Log_Lift",
+      "db-London_Bridges",
+      "db-Looking_At_Ceiling",
+      "db-Low_Cable_Crossover",
+      "db-Low_Cable_Triceps_Extension",
+      "db-Low_Pulley_Row_To_Neck",
+      "db-Lower_Back-SMR"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-047.json"
+  },
+  {
+    "batch": 48,
+    "exerciseIds": [
+      "db-Lower_Back_Curl",
+      "db-Lunge_Pass_Through",
+      "db-Lunge_Sprint",
+      "db-Lying_Bent_Leg_Groin",
+      "db-Lying_Cable_Curl",
+      "db-Lying_Cambered_Barbell_Row",
+      "db-Lying_Close-Grip_Bar_Curl_On_High_Pulley",
+      "db-Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head",
+      "db-Lying_Close-Grip_Barbell_Triceps_Press_To_Chin",
+      "db-Lying_Crossover"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-048.json"
+  },
+  {
+    "batch": 49,
+    "exerciseIds": [
+      "db-Lying_Dumbbell_Tricep_Extension",
+      "db-Lying_Face_Down_Plate_Neck_Resistance",
+      "db-Lying_Face_Up_Plate_Neck_Resistance",
+      "db-Lying_Glute",
+      "db-Lying_Hamstring",
+      "db-Lying_High_Bench_Barbell_Curl",
+      "db-Lying_Leg_Curls",
+      "db-Lying_Machine_Squat",
+      "db-Lying_One-Arm_Lateral_Raise",
+      "db-Lying_Prone_Quadriceps"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-049.json"
+  },
+  {
+    "batch": 50,
+    "exerciseIds": [
+      "db-Lying_Rear_Delt_Raise",
+      "db-Lying_Supine_Dumbbell_Curl",
+      "db-Lying_T-Bar_Row",
+      "db-Lying_Triceps_Press",
+      "db-Machine_Bench_Press",
+      "db-Machine_Bicep_Curl",
+      "db-Machine_Preacher_Curls",
+      "db-Machine_Shoulder_Military_Press",
+      "db-Machine_Triceps_Extension",
+      "db-Medicine_Ball_Chest_Pass"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-050.json"
+  },
+  {
+    "batch": 51,
+    "exerciseIds": [
+      "db-Medicine_Ball_Full_Twist",
+      "db-Medicine_Ball_Scoop_Throw",
+      "db-Middle_Back_Shrug",
+      "db-Middle_Back_Stretch",
+      "db-Mixed_Grip_Chin",
+      "db-Monster_Walk",
+      "db-Mountain_Climbers",
+      "db-Moving_Claw_Series",
+      "db-Muscle_Snatch",
+      "db-Muscle_Up"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-051.json"
+  },
+  {
+    "batch": 52,
+    "exerciseIds": [
+      "db-Narrow_Stance_Hack_Squats",
+      "db-Narrow_Stance_Leg_Press",
+      "db-Narrow_Stance_Squats",
+      "db-Natural_Glute_Ham_Raise",
+      "db-Neck-SMR",
+      "db-Neck_Press",
+      "db-Oblique_Crunches",
+      "db-Oblique_Crunches_-_On_The_Floor",
+      "db-Olympic_Squat",
+      "db-On-Your-Back_Quad_Stretch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-052.json"
+  },
+  {
+    "batch": 53,
+    "exerciseIds": [
+      "db-On_Your_Side_Quad_Stretch",
+      "db-One-Arm_Dumbbell_Row",
+      "db-One-Arm_Flat_Bench_Dumbbell_Flye",
+      "db-One-Arm_High-Pulley_Cable_Side_Bends",
+      "db-One-Arm_Incline_Lateral_Raise",
+      "db-One-Arm_Kettlebell_Clean",
+      "db-One-Arm_Kettlebell_Clean_and_Jerk",
+      "db-One-Arm_Kettlebell_Floor_Press",
+      "db-One-Arm_Kettlebell_Jerk",
+      "db-One-Arm_Kettlebell_Military_Press_To_The_Side"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-053.json"
+  },
+  {
+    "batch": 54,
+    "exerciseIds": [
+      "db-One-Arm_Kettlebell_Para_Press",
+      "db-One-Arm_Kettlebell_Push_Press",
+      "db-One-Arm_Kettlebell_Row",
+      "db-One-Arm_Kettlebell_Snatch",
+      "db-One-Arm_Kettlebell_Split_Jerk",
+      "db-One-Arm_Kettlebell_Split_Snatch",
+      "db-One-Arm_Kettlebell_Swings",
+      "db-One-Arm_Long_Bar_Row",
+      "db-One-Arm_Medicine_Ball_Slam",
+      "db-One-Arm_Open_Palm_Kettlebell_Clean"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-054.json"
+  },
+  {
+    "batch": 55,
+    "exerciseIds": [
+      "db-One-Arm_Overhead_Kettlebell_Squats",
+      "db-One-Arm_Side_Deadlift",
+      "db-One-Arm_Side_Laterals",
+      "db-One-Legged_Cable_Kickback",
+      "db-One_Arm_Against_Wall",
+      "db-One_Arm_Chin-Up",
+      "db-One_Arm_Dumbbell_Bench_Press",
+      "db-One_Arm_Dumbbell_Preacher_Curl",
+      "db-One_Arm_Floor_Press",
+      "db-One_Arm_Lat_Pulldown"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-055.json"
+  },
+  {
+    "batch": 56,
+    "exerciseIds": [
+      "db-One_Arm_Pronated_Dumbbell_Triceps_Extension",
+      "db-One_Arm_Supinated_Dumbbell_Triceps_Extension",
+      "db-One_Half_Locust",
+      "db-One_Handed_Hang",
+      "db-One_Knee_To_Chest",
+      "db-One_Leg_Barbell_Squat",
+      "db-Open_Palm_Kettlebell_Clean",
+      "db-Otis-Up",
+      "db-Overhead_Cable_Curl",
+      "db-Overhead_Lat"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-056.json"
+  },
+  {
+    "batch": 57,
+    "exerciseIds": [
+      "db-Overhead_Slam",
+      "db-Overhead_Squat",
+      "db-Overhead_Stretch",
+      "db-Overhead_Triceps",
+      "db-Pallof_Press",
+      "db-Pallof_Press_With_Rotation",
+      "db-Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+      "db-Palms-Down_Wrist_Curl_Over_A_Bench",
+      "db-Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+      "db-Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-057.json"
+  },
+  {
+    "batch": 58,
+    "exerciseIds": [
+      "db-Parallel_Bar_Dip",
+      "db-Pelvic_Tilt_Into_Bridge",
+      "db-Peroneals-SMR",
+      "db-Peroneals_Stretch",
+      "db-Physioball_Hip_Bridge",
+      "db-Pin_Presses",
+      "db-Piriformis-SMR",
+      "db-Plank",
+      "db-Plate_Pinch",
+      "db-Plate_Twist"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-058.json"
+  },
+  {
+    "batch": 59,
+    "exerciseIds": [
+      "db-Platform_Hamstring_Slides",
+      "db-Plie_Dumbbell_Squat",
+      "db-Plyo_Kettlebell_Pushups",
+      "db-Plyo_Push-up",
+      "db-Posterior_Tibialis_Stretch",
+      "db-Power_Clean",
+      "db-Power_Clean_from_Blocks",
+      "db-Power_Jerk",
+      "db-Power_Partials",
+      "db-Power_Snatch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-059.json"
+  },
+  {
+    "batch": 60,
+    "exerciseIds": [
+      "db-Power_Snatch_from_Blocks",
+      "db-Power_Stairs",
+      "db-Preacher_Curl",
+      "db-Preacher_Hammer_Dumbbell_Curl",
+      "db-Press_Sit-Up",
+      "db-Prone_Manual_Hamstring",
+      "db-Prowler_Sprint",
+      "db-Pull_Through",
+      "db-Pullups",
+      "db-Push-Up_Wide"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-060.json"
+  },
+  {
+    "batch": 61,
+    "exerciseIds": [
+      "db-Push-Ups_-_Close_Triceps_Position",
+      "db-Push-Ups_With_Feet_Elevated",
+      "db-Push-Ups_With_Feet_On_An_Exercise_Ball",
+      "db-Push_Press",
+      "db-Push_Press_-_Behind_the_Neck",
+      "db-Push_Up_to_Side_Plank",
+      "db-Pushups",
+      "db-Pushups_Close_and_Wide_Hand_Positions",
+      "db-Pyramid",
+      "db-Quad_Stretch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-061.json"
+  },
+  {
+    "batch": 62,
+    "exerciseIds": [
+      "db-Quadriceps-SMR",
+      "db-Quick_Leap",
+      "db-Rack_Delivery",
+      "db-Rack_Pull_with_Bands",
+      "db-Rack_Pulls",
+      "db-Rear_Leg_Raises",
+      "db-Recumbent_Bike",
+      "db-Return_Push_from_Stance",
+      "db-Reverse_Band_Bench_Press",
+      "db-Reverse_Band_Box_Squat"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-062.json"
+  },
+  {
+    "batch": 63,
+    "exerciseIds": [
+      "db-Reverse_Band_Deadlift",
+      "db-Reverse_Band_Power_Squat",
+      "db-Reverse_Band_Sumo_Deadlift",
+      "db-Reverse_Barbell_Curl",
+      "db-Reverse_Barbell_Preacher_Curls",
+      "db-Reverse_Cable_Curl",
+      "db-Reverse_Crunch",
+      "db-Reverse_Flyes",
+      "db-Reverse_Flyes_With_External_Rotation",
+      "db-Reverse_Grip_Bent-Over_Rows"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-063.json"
+  },
+  {
+    "batch": 64,
+    "exerciseIds": [
+      "db-Reverse_Grip_Triceps_Pushdown",
+      "db-Reverse_Hyperextension",
+      "db-Reverse_Machine_Flyes",
+      "db-Reverse_Plate_Curls",
+      "db-Reverse_Triceps_Bench_Press",
+      "db-Rhomboids-SMR",
+      "db-Rickshaw_Carry",
+      "db-Rickshaw_Deadlift",
+      "db-Ring_Dips",
+      "db-Rocket_Jump"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-064.json"
+  },
+  {
+    "batch": 65,
+    "exerciseIds": [
+      "db-Rocking_Standing_Calf_Raise",
+      "db-Rocky_Pull-Ups_Pulldowns",
+      "db-Romanian_Deadlift_from_Deficit",
+      "db-Rope_Climb",
+      "db-Rope_Crunch",
+      "db-Rope_Jumping",
+      "db-Rope_Straight-Arm_Pulldown",
+      "db-Round_The_World_Shoulder_Stretch",
+      "db-Rowing_Stationary",
+      "db-Runners_Stretch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-065.json"
+  },
+  {
+    "batch": 66,
+    "exerciseIds": [
+      "db-Running_Treadmill",
+      "db-Russian_Twist",
+      "db-Sandbag_Load",
+      "db-Scapular_Pull-Up",
+      "db-Scissor_Kick",
+      "db-Scissors_Jump",
+      "db-Seated_Band_Hamstring_Curl",
+      "db-Seated_Barbell_Military_Press",
+      "db-Seated_Barbell_Twist",
+      "db-Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-066.json"
+  },
+  {
+    "batch": 67,
+    "exerciseIds": [
+      "db-Seated_Bent-Over_Rear_Delt_Raise",
+      "db-Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension",
+      "db-Seated_Biceps",
+      "db-Seated_Cable_Rows",
+      "db-Seated_Cable_Shoulder_Press",
+      "db-Seated_Calf_Raise",
+      "db-Seated_Calf_Stretch",
+      "db-Seated_Close-Grip_Concentration_Barbell_Curl",
+      "db-Seated_Dumbbell_Curl",
+      "db-Seated_Dumbbell_Inner_Biceps_Curl"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-067.json"
+  },
+  {
+    "batch": 68,
+    "exerciseIds": [
+      "db-Seated_Dumbbell_Palms-Down_Wrist_Curl",
+      "db-Seated_Dumbbell_Palms-Up_Wrist_Curl",
+      "db-Seated_Dumbbell_Press",
+      "db-Seated_Flat_Bench_Leg_Pull-In",
+      "db-Seated_Floor_Hamstring_Stretch",
+      "db-Seated_Front_Deltoid",
+      "db-Seated_Glute",
+      "db-Seated_Good_Mornings",
+      "db-Seated_Hamstring",
+      "db-Seated_Hamstring_and_Calf_Stretch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-068.json"
+  },
+  {
+    "batch": 69,
+    "exerciseIds": [
+      "db-Seated_Head_Harness_Neck_Resistance",
+      "db-Seated_Leg_Curl",
+      "db-Seated_Leg_Tucks",
+      "db-Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl",
+      "db-Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl",
+      "db-Seated_One-arm_Cable_Pulley_Rows",
+      "db-Seated_Overhead_Stretch",
+      "db-Seated_Palm-Up_Barbell_Wrist_Curl",
+      "db-Seated_Palms-Down_Barbell_Wrist_Curl",
+      "db-Seated_Side_Lateral_Raise"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-069.json"
+  },
+  {
+    "batch": 70,
+    "exerciseIds": [
+      "db-Seated_Triceps_Press",
+      "db-Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl",
+      "db-See-Saw_Press_Alternating_Side_Press",
+      "db-Shotgun_Row",
+      "db-Shoulder_Press_-_With_Bands",
+      "db-Shoulder_Raise",
+      "db-Shoulder_Stretch",
+      "db-Side-Lying_Floor_Stretch",
+      "db-Side_Bridge",
+      "db-Side_Hop-Sprint"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-070.json"
+  },
+  {
+    "batch": 71,
+    "exerciseIds": [
+      "db-Side_Jackknife",
+      "db-Side_Lateral_Raise",
+      "db-Side_Laterals_to_Front_Raise",
+      "db-Side_Leg_Raises",
+      "db-Side_Lying_Groin_Stretch",
+      "db-Side_Neck_Stretch",
+      "db-Side_Standing_Long_Jump",
+      "db-Side_To_Side_Chins",
+      "db-Side_Wrist_Pull",
+      "db-Side_to_Side_Box_Shuffle"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-071.json"
+  },
+  {
+    "batch": 72,
+    "exerciseIds": [
+      "db-Single-Arm_Cable_Crossover",
+      "db-Single-Arm_Linear_Jammer",
+      "db-Single-Arm_Push-Up",
+      "db-Single-Cone_Sprint_Drill",
+      "db-Single-Leg_High_Box_Squat",
+      "db-Single-Leg_Hop_Progression",
+      "db-Single-Leg_Lateral_Hop",
+      "db-Single-Leg_Leg_Extension",
+      "db-Single-Leg_Stride_Jump",
+      "db-Single_Dumbbell_Raise"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-072.json"
+  },
+  {
+    "batch": 73,
+    "exerciseIds": [
+      "db-Single_Leg_Butt_Kick",
+      "db-Single_Leg_Glute_Bridge",
+      "db-Single_Leg_Push-off",
+      "db-Sit-Up",
+      "db-Sit_Squats",
+      "db-Skating",
+      "db-Sled_Drag_-_Harness",
+      "db-Sled_Overhead_Backward_Walk",
+      "db-Sled_Overhead_Triceps_Extension",
+      "db-Sled_Push"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-073.json"
+  },
+  {
+    "batch": 74,
+    "exerciseIds": [
+      "db-Sled_Reverse_Flye",
+      "db-Sled_Row",
+      "db-Sledgehammer_Swings",
+      "db-Smith_Incline_Shoulder_Raise",
+      "db-Smith_Machine_Behind_the_Back_Shrug",
+      "db-Smith_Machine_Bench_Press",
+      "db-Smith_Machine_Bent_Over_Row",
+      "db-Smith_Machine_Calf_Raise",
+      "db-Smith_Machine_Close-Grip_Bench_Press",
+      "db-Smith_Machine_Decline_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-074.json"
+  },
+  {
+    "batch": 75,
+    "exerciseIds": [
+      "db-Smith_Machine_Hang_Power_Clean",
+      "db-Smith_Machine_Hip_Raise",
+      "db-Smith_Machine_Incline_Bench_Press",
+      "db-Smith_Machine_Leg_Press",
+      "db-Smith_Machine_One-Arm_Upright_Row",
+      "db-Smith_Machine_Overhead_Shoulder_Press",
+      "db-Smith_Machine_Pistol_Squat",
+      "db-Smith_Machine_Reverse_Calf_Raises",
+      "db-Smith_Machine_Squat",
+      "db-Smith_Machine_Stiff-Legged_Deadlift"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-075.json"
+  },
+  {
+    "batch": 76,
+    "exerciseIds": [
+      "db-Smith_Machine_Upright_Row",
+      "db-Smith_Single-Leg_Split_Squat",
+      "db-Snatch",
+      "db-Snatch_Balance",
+      "db-Snatch_Deadlift",
+      "db-Snatch_Pull",
+      "db-Snatch_Shrug",
+      "db-Snatch_from_Blocks",
+      "db-Speed_Band_Overhead_Triceps",
+      "db-Speed_Box_Squat"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-076.json"
+  },
+  {
+    "batch": 77,
+    "exerciseIds": [
+      "db-Speed_Squats",
+      "db-Spell_Caster",
+      "db-Spider_Crawl",
+      "db-Spider_Curl",
+      "db-Spinal_Stretch",
+      "db-Split_Clean",
+      "db-Split_Jerk",
+      "db-Split_Jump",
+      "db-Split_Snatch",
+      "db-Split_Squat_with_Dumbbells"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-077.json"
+  },
+  {
+    "batch": 78,
+    "exerciseIds": [
+      "db-Split_Squats",
+      "db-Squat_Jerk",
+      "db-Squat_with_Bands",
+      "db-Squat_with_Chains",
+      "db-Squat_with_Plate_Movers",
+      "db-Squats_-_With_Bands",
+      "db-Stairmaster",
+      "db-Standing_Alternating_Dumbbell_Press",
+      "db-Standing_Barbell_Calf_Raise",
+      "db-Standing_Barbell_Press_Behind_Neck"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-078.json"
+  },
+  {
+    "batch": 79,
+    "exerciseIds": [
+      "db-Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension",
+      "db-Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension",
+      "db-Standing_Biceps_Cable_Curl",
+      "db-Standing_Biceps_Stretch",
+      "db-Standing_Bradford_Press",
+      "db-Standing_Cable_Chest_Press",
+      "db-Standing_Cable_Lift",
+      "db-Standing_Cable_Wood_Chop",
+      "db-Standing_Calf_Raises",
+      "db-Standing_Concentration_Curl"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-079.json"
+  },
+  {
+    "batch": 80,
+    "exerciseIds": [
+      "db-Standing_Dumbbell_Calf_Raise",
+      "db-Standing_Dumbbell_Press",
+      "db-Standing_Dumbbell_Reverse_Curl",
+      "db-Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head",
+      "db-Standing_Dumbbell_Triceps_Extension",
+      "db-Standing_Dumbbell_Upright_Row",
+      "db-Standing_Elevated_Quad_Stretch",
+      "db-Standing_Front_Barbell_Raise_Over_Head",
+      "db-Standing_Gastrocnemius_Calf_Stretch",
+      "db-Standing_Hamstring_and_Calf_Stretch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-080.json"
+  },
+  {
+    "batch": 81,
+    "exerciseIds": [
+      "db-Standing_Hip_Circles",
+      "db-Standing_Hip_Flexors",
+      "db-Standing_Inner-Biceps_Curl",
+      "db-Standing_Lateral_Stretch",
+      "db-Standing_Leg_Curl",
+      "db-Standing_Long_Jump",
+      "db-Standing_Low-Pulley_Deltoid_Raise",
+      "db-Standing_Low-Pulley_One-Arm_Triceps_Extension",
+      "db-Standing_Military_Press",
+      "db-Standing_Olympic_Plate_Hand_Squeeze"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-081.json"
+  },
+  {
+    "batch": 82,
+    "exerciseIds": [
+      "db-Standing_One-Arm_Cable_Curl",
+      "db-Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench",
+      "db-Standing_One-Arm_Dumbbell_Triceps_Extension",
+      "db-Standing_Overhead_Barbell_Triceps_Extension",
+      "db-Standing_Palm-In_One-Arm_Dumbbell_Press",
+      "db-Standing_Palms-In_Dumbbell_Press",
+      "db-Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl",
+      "db-Standing_Pelvic_Tilt",
+      "db-Standing_Rope_Crunch",
+      "db-Standing_Soleus_And_Achilles_Stretch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-082.json"
+  },
+  {
+    "batch": 83,
+    "exerciseIds": [
+      "db-Standing_Toe_Touches",
+      "db-Standing_Towel_Triceps_Extension",
+      "db-Standing_Two-Arm_Overhead_Throw",
+      "db-Star_Jump",
+      "db-Step-up_with_Knee_Raise",
+      "db-Step_Mill",
+      "db-Stiff-Legged_Barbell_Deadlift",
+      "db-Stiff-Legged_Dumbbell_Deadlift",
+      "db-Stiff_Leg_Barbell_Good_Morning",
+      "db-Stomach_Vacuum"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-083.json"
+  },
+  {
+    "batch": 84,
+    "exerciseIds": [
+      "db-Straight-Arm_Dumbbell_Pullover",
+      "db-Straight-Arm_Pulldown",
+      "db-Straight_Bar_Bench_Mid_Rows",
+      "db-Straight_Raises_on_Incline_Bench",
+      "db-Stride_Jump_Crossover",
+      "db-Sumo_Deadlift",
+      "db-Sumo_Deadlift_with_Bands",
+      "db-Sumo_Deadlift_with_Chains",
+      "db-Superman",
+      "db-Supine_Chest_Throw"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-084.json"
+  },
+  {
+    "batch": 85,
+    "exerciseIds": [
+      "db-Supine_One-Arm_Overhead_Throw",
+      "db-Supine_Two-Arm_Overhead_Throw",
+      "db-Suspended_Fallout",
+      "db-Suspended_Push-Up",
+      "db-Suspended_Reverse_Crunch",
+      "db-Suspended_Row",
+      "db-Suspended_Split_Squat",
+      "db-Svend_Press",
+      "db-T-Bar_Row_with_Handle",
+      "db-Tate_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-085.json"
+  },
+  {
+    "batch": 86,
+    "exerciseIds": [
+      "db-The_Straddle",
+      "db-Thigh_Abductor",
+      "db-Thigh_Adductor",
+      "db-Tire_Flip",
+      "db-Toe_Touchers",
+      "db-Torso_Rotation",
+      "db-Trail_Running_Walking",
+      "db-Trap_Bar_Deadlift",
+      "db-Tricep_Dumbbell_Kickback",
+      "db-Tricep_Side_Stretch"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-086.json"
+  },
+  {
+    "batch": 87,
+    "exerciseIds": [
+      "db-Triceps_Overhead_Extension_with_Rope",
+      "db-Triceps_Pushdown",
+      "db-Triceps_Pushdown_-_Rope_Attachment",
+      "db-Triceps_Pushdown_-_V-Bar_Attachment",
+      "db-Triceps_Stretch",
+      "db-Tuck_Crunch",
+      "db-Two-Arm_Dumbbell_Preacher_Curl",
+      "db-Two-Arm_Kettlebell_Clean",
+      "db-Two-Arm_Kettlebell_Jerk",
+      "db-Two-Arm_Kettlebell_Military_Press"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-087.json"
+  },
+  {
+    "batch": 88,
+    "exerciseIds": [
+      "db-Two-Arm_Kettlebell_Row",
+      "db-Underhand_Cable_Pulldowns",
+      "db-Upper_Back-Leg_Grab",
+      "db-Upper_Back_Stretch",
+      "db-Upright_Barbell_Row",
+      "db-Upright_Cable_Row",
+      "db-Upright_Row_-_With_Bands",
+      "db-Upward_Stretch",
+      "db-V-Bar_Pulldown",
+      "db-V-Bar_Pullup"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-088.json"
+  },
+  {
+    "batch": 89,
+    "exerciseIds": [
+      "db-Vertical_Swing",
+      "db-Walking_Treadmill",
+      "db-Weighted_Ball_Hyperextension",
+      "db-Weighted_Ball_Side_Bend",
+      "db-Weighted_Bench_Dip",
+      "db-Weighted_Crunches",
+      "db-Weighted_Jump_Squat",
+      "db-Weighted_Pull_Ups",
+      "db-Weighted_Sissy_Squat",
+      "db-Weighted_Sit-Ups_-_With_Bands"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-089.json"
+  },
+  {
+    "batch": 90,
+    "exerciseIds": [
+      "db-Weighted_Squat",
+      "db-Wide-Grip_Barbell_Bench_Press",
+      "db-Wide-Grip_Decline_Barbell_Bench_Press",
+      "db-Wide-Grip_Decline_Barbell_Pullover",
+      "db-Wide-Grip_Lat_Pulldown",
+      "db-Wide-Grip_Pulldown_Behind_The_Neck",
+      "db-Wide-Grip_Rear_Pull-Up",
+      "db-Wide-Grip_Standing_Barbell_Curl",
+      "db-Wide_Stance_Barbell_Squat",
+      "db-Wide_Stance_Stiff_Legs"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-090.json"
+  },
+  {
+    "batch": 91,
+    "exerciseIds": [
+      "db-Wind_Sprints",
+      "db-Windmills",
+      "db-Worlds_Greatest_Stretch",
+      "db-Wrist_Circles",
+      "db-Wrist_Roller",
+      "db-Wrist_Rotations_with_Straight_Bar",
+      "db-Yoke_Walk",
+      "db-Zercher_Squats",
+      "db-Zottman_Curl",
+      "db-Zottman_Preacher_Curl"
+    ],
+    "url": "https://raw.githubusercontent.com/mlwhite0907/body-atlas-workout-kit/main/batches/batch-091.json"
+  }
+]

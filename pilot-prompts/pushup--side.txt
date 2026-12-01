@@ -1,0 +1,22 @@
+BODY ATLAS / pushup / Push-up / SIDE VIEW
+
+Create one detailed exercise-demonstration video. This is a draft for review, not a certified coaching asset.
+
+One adult, gender-neutral athletic digital mannequin, realistic proportions, matte translucent graphite surface, restrained cyan contour lines. Premium dark teal studio with a fixed ground plane and soft rim light. Anatomically placed primary muscle regions are coral; supporting regions amber. These are illustrative regions, never measured activation or fatigue. No text, labels, logos, UI, music, narration, camera cuts, camera movement, or decorative motion. Keep the entire body, hands, feet and complete equipment visible with a safe margin. Exactly the same mannequin and equipment throughout. No extra limbs, fused fingers, sliding feet, changing weights, broken joints, floating equipment or self-intersection. Render physical contact and gravity consistently.
+
+Camera: Fixed true side view, approximately 90 degrees from front. Show joint alignment and the equipment path clearly. For asymmetric movements choose a side that keeps both moving limbs visible; no orbit or perspective change.
+
+Required equipment: Bodyweight. Never substitute another variant.
+
+Setup: Start in a high plank with palms just wider than shoulder-width and toes planted. Show a long line from head through shoulders, hips and ankles. Hands and toes do not slide.
+Movement: Bend the elbows and lower the whole body together until the chest approaches the floor within a controlled range. Elbows angle diagonally backward, not straight sideways. Press the floor away and return to the same high plank. The hips neither sag nor lead the upward motion. Knees stay off the floor. Do not replace this with a kneeling or wall push-up.
+
+Timing: 10 seconds: 0-1 s high plank; 1-3 s lower; 3-3.5 s settle; 3.5-5 s press; 5-7 s lower; 7-7.5 s settle; 7.5-9 s press; 9-10 s high plank. Exactly two complete repetitions with matching endpoints.
+
+Illustrative muscle regions: primary Pectoralis major, Triceps brachii; supporting Anterior deltoids, Trunk stabilizers. Keep anatomical regions registered to the body throughout. Highlight regions, not glowing bones or floating overlays. No numerical activation claim.
+
+Output target: 16:9 landscape, 1080p if included in the existing plan; otherwise preserve the best available included source. Smooth continuous movement. No crossfade disguised as a repetition or loop seam. Frame the subject large enough to study on a phone. Use no audio; playback controls and text cues are added separately in the app.
+
+Review checkpoints: Body rises and lowers as one unit; No hip sag, piking or neck craning; Hands and toes remain in contact with the floor; Chest clears the floor without body clipping.
+
+Keep this exact exercise ID with the output. A generated result remains unreviewed until its actual frames and movement have been checked.

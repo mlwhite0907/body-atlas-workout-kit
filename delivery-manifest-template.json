@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "project": "Body Atlas workout media",
+  "batchId": null,
+  "generatedAt": null,
+  "records": [
+    {
+      "exerciseId": "curl",
+      "title": "Biceps curl",
+      "equipment": "Dumbbells",
+      "view": "front",
+      "revision": 1,
+      "status": "pending",
+      "primaryMuscles": [],
+      "secondaryMuscles": [],
+      "cues": [],
+      "breathing": null,
+      "video": {"path": null, "sha256": null, "width": null, "height": null, "fps": null, "durationSeconds": null, "bytes": null},
+      "poster": {"path": null, "sha256": null},
+      "generation": {"provider": null, "model": null, "settings": null, "promptFile": null, "resultReference": null, "completedAt": null},
+      "review": {"reviewer": null, "reviewerType": null, "reviewedAt": null, "assetSha256": null, "outcome": null, "findings": []},
+      "references": [],
+      "sourceRights": null,
+      "missingReason": "Template only; no video supplied."
+    }
+  ]
+}
